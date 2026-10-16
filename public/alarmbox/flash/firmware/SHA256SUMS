@@ -1,4 +1,4 @@
-684f069785f91a6fd5b2996c1d2354a05c4ea2db9936b0ef98ce83898a4a8716  ./liftline-alarmbox-1.0.0-app.bin
-f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0  ./liftline-alarmbox-1.0.0-boot_app0.bin
-2a71d69b471e20c2bac7fb469f3c6a807b3ebee780e348e5889db0da849ca363  ./liftline-alarmbox-1.0.0-bootloader.bin
-bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce  ./liftline-alarmbox-1.0.0-partitions.bin
+5b638f4e174e8b7644d8fa4d4711650031b6dcc6f65e57fbb4a6671117942fc3  ./liftline-alarmbox-1.1.0-app.bin
+f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0  ./liftline-alarmbox-1.1.0-boot_app0.bin
+2a71d69b471e20c2bac7fb469f3c6a807b3ebee780e348e5889db0da849ca363  ./liftline-alarmbox-1.1.0-bootloader.bin
+bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce  ./liftline-alarmbox-1.1.0-partitions.bin

@@ -185,7 +185,7 @@
       <li>Power the box where it will live: USB-C (5 V), the <b>7–36 V DC</b> screw terminals, or a <b>PoE</b> network cable (802.3af). The LED blinks <b>blue</b> every 2 s: it is waiting to be paired.</li>
       <li>On the lift's iPad, open the LiftLine app's alarm-box setup and pick <b>LiftLine-XXXX</b> from the list. Press <b>Identify</b> if you need to check which box it is. That box will beep and flash.</li>
       <li>iPadOS shows <b>Bluetooth Pairing Request</b>. Type the 6-digit <b>passkey</b> from the label and tap <b>Pair</b>.</li>
-      <li>The LED turns <b>steady green</b>: paired and connected. Press the lift's emergency button once to test. The iPad opens its emergency-call flow and the box's LED flashes red until the iPad confirms.</li>
+      <li>The LED turns <b>steady green</b>: paired and connected. Press the lift's emergency button once to test. The iPad shows its confirm screen and the box's LED flashes red until the iPad confirms. Then press and hold for 5 s: the iPad should call straight away.</li>
     </ol>
     <p class="muted">A box pairs with <b>one</b> iPad only. To move it to another iPad, factory-reset the box (below), and on the old iPad use Settings › Bluetooth › LiftLine-XXXX › Forget This Device.</p>
   </div>
@@ -213,6 +213,7 @@
         <text x="220" y="166" text-anchor="middle" font-family="Manrope, sans-serif" font-size="13" fill="currentColor">emergency button (normally open)</text>
         <text x="30" y="90" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" fill="currentColor">empty</text>
       </svg>
+      <p class="lede"><b>For passengers:</b> press for help; press and hold 5 seconds to call immediately. A press opens the iPad's confirm screen (one beep). Holding for 5 s calls at once (three beeps).</p>
       <ul>
         <li>One wire to terminal <b>1</b> (DI1), the other to <b>GND</b> (printed DGND on the board).</li>
         <li><b>Leave COM empty.</b> COM is only for powered (5–36 V "wet") sensors. A plain button goes between DI1 and GND, as in Waveshare's dry-contact diagram.</li>
