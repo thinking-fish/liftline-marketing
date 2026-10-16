@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Alarm Box Flasher · LiftLine</title>
+<meta name="description" content="Install the LiftLine Alarm Box firmware from Google Chrome over USB-C." />
+<!-- An installer tool, not a marketing page. -->
+<meta name="robots" content="noindex, nofollow" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<meta name="theme-color" content="#0A1929" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<!--
+  ESP Web Tools, pinned. It writes the firmware over Web Serial, which only
+  Chromium browsers have; we go further and allow Google Chrome only (Andrew,
+  16 Oct 2026). Source of the firmware files: thinking-fish/liftline-alarmbox,
+  tools/build_release.sh --publish.
+-->
+<script type="module" src="https://unpkg.com/esp-web-tools@10.4.0/dist/web/install-button.js?module"></script>
+<style>
+  :root {
+    --ink: #0A1929;
+    --ink-2: #33455E;
+    --dim: #5B6B82;
+    --line: #E4E8EE;
+    --paper: #F5F8FC;
+    --card: #FFFFFF;
+    --accent: #2E80E0;
+    --accent-ink: #FFFFFF;
+    --bar-1: #1B4C7E;
+    --bar-2: #1E7BD6;
+    --bar-3: #35C8DD;
+    --warn-bg: #FFF4E5;
+    --warn-line: #F0A13A;
+    --warn-ink: #6B3B00;
+    --ok-bg: #E8F7F1;
+    --ok-line: #33B27F;
+    --code-bg: #EEF3F9;
+    --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #E9EEF5; --ink-2: #C3CDDA; --dim: #93A1B5; --line: #22364D;
+      --paper: #0A1929; --card: #0E2235; --code-bg: #12304A;
+      --warn-bg: #3A2A12; --warn-line: #F0A13A; --warn-ink: #FFD9A3;
+      --ok-bg: #0F3328; --ok-line: #33B27F;
+    }
+  }
+  :root[data-theme="dark"] {
+    --ink: #E9EEF5; --ink-2: #C3CDDA; --dim: #93A1B5; --line: #22364D;
+    --paper: #0A1929; --card: #0E2235; --code-bg: #12304A;
+    --warn-bg: #3A2A12; --warn-line: #F0A13A; --warn-ink: #FFD9A3;
+    --ok-bg: #0F3328; --ok-line: #33B27F;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    font-family: Manrope, system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--paper); color: var(--ink);
+    line-height: 1.55; font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .band { background: #0A1929; color: #fff; }
+  .band .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+  .brand { display: flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; }
+  .brand img { height: 34px; width: auto; display: block; }
+  .tag { font-size: 13px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: #9FB3CC; }
+  .wrap { max-width: 880px; margin: 0 auto; padding-left: 16px; padding-right: 16px; }
+  .hero { background: #0A1929; color: #fff; padding: 28px 0 56px; }
+  .hero h1 { font-size: clamp(28px, 5vw, 42px); line-height: 1.1; margin: 0 0 12px; font-weight: 800; letter-spacing: -0.02em; }
+  .hero p { color: #C3CDDA; margin: 0; max-width: 60ch; }
+  .fw { display: inline-flex; align-items: center; gap: 8px; margin-top: 18px; padding: 6px 12px; border-radius: 999px; background: #12304A; color: #DCE6F2; font-family: "Geist Mono", ui-monospace, monospace; font-size: 13px; }
+  .fw .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--bar-3); }
+  main { margin-top: -32px; padding-bottom: 64px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; margin-bottom: 20px; box-shadow: 0 1px 2px rgba(10,25,41,.04); }
+  .card h2 { font-size: 20px; margin: 0 0 12px; font-weight: 800; letter-spacing: -0.01em; }
+  .card h3 { font-size: 16px; margin: 20px 0 6px; font-weight: 700; }
+  .lede { color: var(--ink-2); margin: 0 0 16px; }
+  ol.steps { margin: 0; padding-left: 0; list-style: none; counter-reset: s; }
+  ol.steps > li { counter-increment: s; position: relative; padding-left: 44px; margin: 0 0 14px; }
+  ol.steps > li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--accent); color: #fff; font-weight: 800; font-size: 14px; display: grid; place-items: center; }
+  .btn { appearance: none; border: 0; cursor: pointer; font: inherit; font-weight: 700; font-size: 17px; padding: 14px 22px; border-radius: 12px; background: var(--accent); color: var(--accent-ink); display: inline-flex; align-items: center; gap: 10px; text-decoration: none; }
+  .btn:hover { filter: brightness(1.07); }
+  .btn:disabled { opacity: .5; cursor: not-allowed; }
+  .btn.secondary { background: transparent; color: var(--accent); border: 2px solid var(--accent); padding: 12px 20px; }
+  .install-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 8px 0 4px; }
+  .warn { border: 2px solid var(--warn-line); background: var(--warn-bg); color: var(--warn-ink); border-radius: var(--radius); padding: 20px; }
+  .warn strong.big { display: block; font-size: 22px; line-height: 1.25; margin-bottom: 8px; font-weight: 800; }
+  .warn p { margin: 6px 0; }
+  .warn a.btn { margin-top: 10px; }
+  .ok { border: 1px solid var(--ok-line); background: var(--ok-bg); border-radius: 12px; padding: 16px; margin-top: 14px; }
+  .idbox { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; font-size: 15px; }
+  .idbox dt { color: var(--dim); }
+  .idbox dd { margin: 0; font-family: "Geist Mono", ui-monospace, monospace; font-weight: 600; }
+  .idbox dd.passkey { font-size: 26px; letter-spacing: .12em; }
+  .muted { color: var(--dim); font-size: 14px; }
+  code, kbd { font-family: "Geist Mono", ui-monospace, monospace; font-size: .92em; background: var(--code-bg); padding: 1px 6px; border-radius: 6px; }
+  table.leds { width: 100%; border-collapse: collapse; font-size: 15px; }
+  table.leds td { padding: 8px 6px; border-top: 1px solid var(--line); vertical-align: top; }
+  table.leds td:first-child { width: 42%; font-weight: 600; }
+  .sw { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 8px; vertical-align: -1px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 720px) { .grid2 { grid-template-columns: 1fr; } .card { padding: 18px; } }
+  svg.wire { width: 100%; height: auto; max-width: 420px; display: block; margin: 8px 0; }
+  footer { color: var(--dim); font-size: 13px; text-align: center; padding: 24px 16px 40px; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+
+<div class="band">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="LiftLine home">
+      <img src="/assets/liftline-logo.png" alt="LiftLine" width="580" height="180" />
+    </a>
+    <span class="tag">Alarm box flasher</span>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>Install the LiftLine Alarm Box firmware</h1>
+    <p>Connect the alarm box to this computer with a USB-C cable and press Install. It takes about a minute. Nothing needs to be downloaded or installed on the computer.</p>
+    <span class="fw"><span class="dot"></span><span id="fw-version">Firmware …</span></span>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <!-- Shown when the browser is NOT Google Chrome on a desktop -->
+  <div class="card" id="not-chrome" hidden>
+    <div class="warn" role="alert">
+      <strong class="big">You MUST use Google Chrome to flash the alarm box.</strong>
+      <p id="not-chrome-why">This browser cannot talk to the box over USB.</p>
+      <p>Please open this page in <b>Google Chrome on a Mac or Windows PC</b>. Edge, Safari, Firefox, Brave, Opera and phones or tablets will not work.</p>
+      <a class="btn" href="https://www.google.com/chrome/" target="_blank" rel="noopener">Download Google Chrome</a>
+      <p class="muted" style="margin-top:12px">Once Chrome is installed, open it and go to <code>myliftline.com/alarmbox/flash</code></p>
+    </div>
+  </div>
+
+  <!-- Shown only in Google Chrome with Web Serial -->
+  <div class="card" id="installer" hidden>
+    <h2>1 · Flash the box</h2>
+    <ol class="steps">
+      <li>Plug the box into this computer with a <b>USB-C data cable</b> (a charge-only cable will not work). The box's USB-C socket is next to the network socket.</li>
+      <li>Press <b>Install</b>. Chrome asks you to choose a port: pick the one named <b>USB JTAG/serial debug unit</b> (on a Mac it may show as <code>cu.usbmodem…</code>) and press <b>Connect</b>.</li>
+      <li>Confirm <b>Install LiftLine Alarm Box</b>. Leave the cable alone while the bar runs (about a minute).</li>
+      <li>When it says <b>Installation complete</b>, close the dialog, then <b>unplug the USB-C cable and plug it back in</b> so the box restarts on the new firmware.</li>
+    </ol>
+    <div class="install-row">
+      <esp-web-install-button manifest="firmware/manifest.json">
+        <button slot="activate" class="btn" type="button">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          Install
+        </button>
+        <span slot="unsupported"><b>You MUST use Google Chrome to flash the alarm box.</b></span>
+        <span slot="not-allowed">This page must be opened over https.</span>
+      </esp-web-install-button>
+    </div>
+    <h3>No port appears, or it fails to connect?</h3>
+    <p class="lede">Put the box into download mode by hand: unplug every power source (USB-C, the 7–36 V terminals and the network cable if it is PoE). <b>Hold the BOOT button</b> (small button on the lid, next to the USB socket, marked BOOT), plug the USB-C cable in while still holding it, count to two, release, and press Install again. After flashing in this mode, unplug and replug the cable.</p>
+  </div>
+
+  <div class="card" id="after" hidden>
+    <h2>2 · Get the box's name and passkey</h2>
+    <p class="lede">Every box has its own Bluetooth name (<code>LiftLine-XXXX</code>) and a 6-digit pairing passkey. The passkey never changes when you re-flash, so <b>write both on a label and stick it inside the box lid</b>. With the box still plugged in by USB-C:</p>
+    <div class="install-row">
+      <button class="btn secondary" id="read-id" type="button">Show box name and passkey</button>
+      <span class="muted" id="read-status" aria-live="polite"></span>
+    </div>
+    <div class="ok" id="id-result" hidden>
+      <dl class="idbox">
+        <dt>Box name</dt><dd id="id-name"></dd>
+        <dt>Passkey</dt><dd class="passkey" id="id-passkey"></dd>
+        <dt>Firmware</dt><dd id="id-fw"></dd>
+        <dt>Pairing</dt><dd id="id-pairing"></dd>
+      </dl>
+    </div>
+    <p class="muted">Chrome asks for the port again, so pick the same <b>USB JTAG/serial debug unit</b>. The box restarts while it is read. That is harmless.</p>
+
+    <h3>3 · Pair it with the LiftLine iPad</h3>
+    <ol class="steps">
+      <li>Power the box where it will live: USB-C (5 V), the <b>7–36 V DC</b> screw terminals, or a <b>PoE</b> network cable (802.3af). The LED blinks <b>blue</b> every 2 s: it is waiting to be paired.</li>
+      <li>On the lift's iPad, open the LiftLine app's alarm-box setup and pick <b>LiftLine-XXXX</b> from the list. Press <b>Identify</b> if you need to check which box it is. That box will beep and flash.</li>
+      <li>iPadOS shows <b>Bluetooth Pairing Request</b>. Type the 6-digit <b>passkey</b> from the label and tap <b>Pair</b>.</li>
+      <li>The LED turns <b>steady green</b>: paired and connected. Press the lift's emergency button once to test. The iPad opens its emergency-call flow and the box's LED flashes red until the iPad confirms.</li>
+    </ol>
+    <p class="muted">A box pairs with <b>one</b> iPad only. To move it to another iPad, factory-reset the box (below), and on the old iPad use Settings › Bluetooth › LiftLine-XXXX › Forget This Device.</p>
+  </div>
+
+  <div class="grid2" id="reference" hidden>
+    <div class="card">
+      <h2>Wiring the emergency button</h2>
+      <p class="lede">Use a push button with a plain (voltage-free) contact. Wire it to the <b>Digital Inputs</b> block:</p>
+      <svg class="wire" viewBox="0 0 420 170" role="img" aria-label="Button wired between terminal 1 (DI1) and GND of the Digital Inputs block; COM left empty">
+        <rect x="10" y="20" width="400" height="44" rx="6" fill="#33B27F" opacity=".9"/>
+        <g font-family="Geist Mono, monospace" font-size="13" font-weight="600" fill="#0A1929" text-anchor="middle">
+          <text x="30" y="14">COM</text><text x="68" y="14">GND</text>
+          <text x="106" y="14">8</text><text x="144" y="14">7</text><text x="182" y="14">6</text><text x="220" y="14">5</text>
+          <text x="258" y="14">4</text><text x="296" y="14">3</text><text x="334" y="14">2</text><text x="372" y="14">1</text>
+        </g>
+        <g fill="#fff" stroke="#0A1929" stroke-width="1.5">
+          <circle cx="30" cy="42" r="10"/><circle cx="68" cy="42" r="10"/><circle cx="106" cy="42" r="10"/><circle cx="144" cy="42" r="10"/><circle cx="182" cy="42" r="10"/>
+          <circle cx="220" cy="42" r="10"/><circle cx="258" cy="42" r="10"/><circle cx="296" cy="42" r="10"/><circle cx="334" cy="42" r="10"/><circle cx="372" cy="42" r="10"/>
+        </g>
+        <path d="M68 52 V140 H190" stroke="#2E80E0" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M372 52 V140 H250" stroke="#2E80E0" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <circle cx="190" cy="140" r="5" fill="#2E80E0"/><circle cx="250" cy="140" r="5" fill="#2E80E0"/>
+        <path d="M196 132 L246 118" stroke="#0A1929" stroke-width="3" stroke-linecap="round"/>
+        <path d="M221 125 V104 M207 104 H235" stroke="#0A1929" stroke-width="3" stroke-linecap="round"/>
+        <text x="220" y="166" text-anchor="middle" font-family="Manrope, sans-serif" font-size="13" fill="currentColor">emergency button (normally open)</text>
+        <text x="30" y="90" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" fill="currentColor">empty</text>
+      </svg>
+      <ul>
+        <li>One wire to terminal <b>1</b> (DI1), the other to <b>GND</b> (printed DGND on the board).</li>
+        <li><b>Leave COM empty.</b> COM is only for powered (5–36 V "wet") sensors. A plain button goes between DI1 and GND, as in Waveshare's dry-contact diagram.</li>
+        <li>Do not connect mains or any voltage to a plain button circuit.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h2>What the light means</h2>
+      <table class="leds">
+        <tr><td><span class="sw" style="background:#2E80E0"></span>Blue blink every 2 s</td><td>Not paired yet; waiting for an iPad</td></tr>
+        <tr><td><span class="sw" style="background:#F0A13A"></span>Amber blink every 2 s</td><td>Paired; waiting for its iPad to reconnect</td></tr>
+        <tr><td><span class="sw" style="background:#33B27F"></span>Steady green</td><td>Connected to its iPad. All good.</td></tr>
+        <tr><td><span class="sw" style="background:#E5484D"></span>Fast red flashing</td><td>Button pressed, waiting for the iPad to confirm (3 s red flash on an unpaired box = wiring test OK)</td></tr>
+        <tr><td><span class="sw" style="background:#C77DFF"></span>White / magenta flicker + beeps</td><td>Identify, requested from the iPad</td></tr>
+        <tr><td><span class="sw" style="background:#9B59B6"></span>Steady purple</td><td>BOOT held for 10 s: release now to factory-reset</td></tr>
+        <tr><td><span class="sw" style="background:#E8D44D"></span>Yellow double blink</td><td>Internal output chip fault; the button still works. Report it.</td></tr>
+      </table>
+      <h3>Factory reset</h3>
+      <p class="lede">Hold <b>BOOT</b> for 10 seconds until the light is steady purple, then let go. It flashes purple three times and restarts, unpaired (blue blink). The passkey stays the same. Holding for more than 30 s cancels the reset.</p>
+    </div>
+  </div>
+
+</main>
+
+<footer>LiftLine · Thinking Fish Ltd · Firmware source: thinking-fish/liftline-alarmbox</footer>
+
+<script>
+  // ---- Browser gate: Google Chrome on desktop, with Web Serial ----------
+  // Detect Chrome specifically. userAgentData.brands lists "Google Chrome"
+  // only in real Chrome (Edge says "Microsoft Edge", Opera "Opera", Brave
+  // "Brave"); the user-agent string is the fallback where userAgentData is
+  // missing, excluding the Chromium-based browsers that announce themselves.
+  function browserCheck() {
+    const ua = navigator.userAgent || '';
+    const uad = navigator.userAgentData;
+    let chrome = false, mobile = /Mobi|Android|iPhone|iPad|iPod/i.test(ua);
+    if (uad && Array.isArray(uad.brands)) {
+      chrome = uad.brands.some(b => b.brand === 'Google Chrome');
+      mobile = mobile || uad.mobile === true;
+    } else {
+      chrome = /Chrome\/\d+/.test(ua) && !/Edg\/|EdgA\/|EdgiOS|OPR\/|Opera|Brave|SamsungBrowser|YaBrowser|Vivaldi|CriOS|DuckDuckGo/i.test(ua);
+    }
+    if (navigator.brave) chrome = false;  // Brave hides itself in the UA but exposes navigator.brave
+    const serial = 'serial' in navigator;
+    let why = 'This browser cannot talk to the box over USB.';
+    if (mobile) why = 'Phones and tablets cannot flash the box.';
+    else if (chrome && !serial) why = 'This copy of Chrome is too old or has USB serial access switched off. Update Chrome and try again.';
+    else if (/Edg\//.test(ua) || (uad && uad.brands && uad.brands.some(b => b.brand === 'Microsoft Edge'))) why = 'This is Microsoft Edge.';
+    else if (/Firefox\//.test(ua)) why = 'This is Firefox.';
+    else if (/Safari\//.test(ua) && !/Chrome|Chromium/.test(ua)) why = 'This is Safari.';
+    return { ok: chrome && serial && !mobile, why };
+  }
+
+  const check = browserCheck();
+  if (check.ok) {
+    document.getElementById('installer').hidden = false;
+    document.getElementById('after').hidden = false;
+  } else {
+    document.getElementById('not-chrome').hidden = false;
+    document.getElementById('not-chrome-why').textContent = check.why;
+  }
+  document.getElementById('reference').hidden = false;
+
+  // ---- Firmware version, from the same manifest ESP Web Tools uses -------
+  fetch('firmware/manifest.json', { cache: 'no-store' })
+    .then(r => r.ok ? r.json() : Promise.reject(r.status))
+    .then(m => { document.getElementById('fw-version').textContent = 'Firmware ' + m.version; })
+    .catch(() => { document.getElementById('fw-version').textContent = 'Firmware version unavailable'; });
+
+  // ---- Read name + passkey over USB serial --------------------------------
+  // The box prints "LIFTLINE name=… passkey=… fw=… mac=… pairing=…" at boot
+  // and every 10 s. We reset it (RTS pulse, DTR low = normal boot) so the
+  // line arrives at once, then read until we see it or 25 s pass.
+  const status = document.getElementById('read-status');
+  document.getElementById('read-id').addEventListener('click', async () => {
+    if (!('serial' in navigator)) return;
+    let port;
+    try {
+      // 0x303A = Espressif (the ESP32-S3's built-in USB).
+      port = await navigator.serial.requestPort({ filters: [{ usbVendorId: 0x303A }] });
+    } catch (e) {
+      status.textContent = 'No port chosen.';
+      return;
+    }
+    status.textContent = 'Reading from the box…';
+    let reader;
+    try {
+      await port.open({ baudRate: 115200 });
+      try {
+        await port.setSignals({ dataTerminalReady: false, requestToSend: true });
+        await new Promise(r => setTimeout(r, 120));
+        await port.setSignals({ dataTerminalReady: false, requestToSend: false });
+      } catch (_) { /* not fatal: the line repeats every 10 s anyway */ }
+      const decoder = new TextDecoderStream();
+      const closed = port.readable.pipeTo(decoder.writable).catch(() => {});
+      reader = decoder.readable.getReader();
+      let buf = '';
+      const deadline = Date.now() + 25000;
+      let found = null;
+      while (!found && Date.now() < deadline) {
+        const t = new Promise(r => setTimeout(() => r({ timeout: true }), Math.max(0, deadline - Date.now())));
+        const res = await Promise.race([reader.read(), t]);
+        if (res.timeout || res.done) break;
+        buf += res.value;
+        const m = buf.match(/LIFTLINE name=(\S+) passkey=(\d{6}) fw=(\S+) mac=(\S+) pairing=(\S+)/);
+        if (m) found = m;
+        if (buf.length > 20000) buf = buf.slice(-4000);
+      }
+      try { await reader.cancel(); } catch (_) {}
+      await closed;
+      if (found) {
+        document.getElementById('id-name').textContent = found[1];
+        document.getElementById('id-passkey').textContent = found[2];
+        document.getElementById('id-fw').textContent = found[3];
+        document.getElementById('id-pairing').textContent = found[5] === 'paired' ? 'Already paired to an iPad' : 'Not paired yet';
+        document.getElementById('id-result').hidden = false;
+        status.textContent = 'Done. Write these on the label.';
+      } else {
+        status.textContent = 'The box did not answer. Close the Install dialog if it is still open, unplug and replug the USB-C cable, then try again.';
+      }
+    } catch (e) {
+      status.textContent = 'Could not open the port (' + (e && e.message ? e.message : e) + '). Close the Install dialog and try again.';
+    } finally {
+      try { await port.close(); } catch (_) {}
+    }
+  });
+</script>
+</body>
+</html>
