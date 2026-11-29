@@ -173,6 +173,10 @@ FAQ = {
               "Yes. LiftLine has a native Android app for large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car."),
     "cost": ("How much does LiftLine cost?",
              "Pricing available on request. It depends on the number of lifts and which features you use, so book a demo or send an enquiry and we will quote for your building."),
+    "switchoff": ("Our lift phone line is being switched off. What are the options?",
+                  "BT and Openreach are switching off the old analogue (copper) telephone network, so lift emergency diallers that depend on a landline need a new way to connect. The usual options are: move the existing dialler onto a digital line, fit a mobile-network (GSM or 4G) autodialler, or use an internet-based intercom such as LiftLine. If you choose a mobile autodialler, check the signal inside the lift car and the shaft first, as it is often weak or absent, especially in tall buildings. LiftLine's two-way intercom runs over the building's internet connection from the screen in the lift, and its screens and alarm boxes are checked automatically around the clock, so a fault is reported to us rather than discovered when someone is trapped."),
+    "monitored": ("How do you know the LiftLine emergency intercom is working?",
+                  "Automated checks run around the clock. Every LiftLine screen reports in regularly; if one stops reporting for 20 minutes (screen off, app closed or no internet connection), our team is alerted automatically, and again when it comes back. A LiftLine alarm box sends a heartbeat every five seconds; if it is lost for a minute, the screen reports it and we are emailed. The console also shows each screen's last contact and warns if its volume is low or its microphone or camera is blocked, which would stop the call working properly."),
     "extras": ("Can LiftLine provide Wi-Fi or CCTV in the lift?",
                "Yes, as optional extras. Alongside the LiftLine screen we can bring Wi-Fi coverage into the lift car and communal areas, and fit an in-lift CCTV camera. Ask for them when you book a demo."),
     "signage": ("Do you provide signage for the emergency button and camera?",
@@ -418,7 +422,8 @@ PRODUCT_LD = {
     "operatingSystem": "iPadOS 17 or later; Android 11 or later (lobby totem); web console in any modern browser",
     "description": "LiftLine is a connected screen for the lifts of residential buildings: a digital information screen (news, weather, TfL status and departures, building notices), full-screen advertising that earns income for the building, and a two-way emergency intercom over the internet with spoken guidance, false-alarm protection, press photos and urgent email alerts. Optional background radio and a link to the lift's own alarm button. Managed from a multi-estate web console.",
     "featureList": [
-        "Two-way emergency intercom over the internet to a nominated phone number, with backup number",
+        "Two-way emergency intercom over the internet to a nominated phone number, with backup number; no phone line or GSM signal needed",
+        "Around-the-clock monitoring: alerts when a screen stops reporting or an alarm box goes offline",
         "Spoken guidance and false-alarm protection: confirm by tapping Confirm or holding the button for 5 seconds; unconfirmed presses cancel after 20 seconds",
         "Three still photos from the front camera on every emergency press, attached to an urgent email",
         "LiftLine alarm box: links the lift's own alarm button to the screen; hold 5 seconds to call",
@@ -532,7 +537,7 @@ def write(rel, text):
 pages = []  # (path, priority, changefreq)
 
 # ═══════════════════════════════ HOME ═══════════════════════════════
-faq_html, faq_ld = faq_block(["what", "who", "how_call", "info", "ads_income", "music", "install", "extras", "cost"])
+faq_html, faq_ld = faq_block(["what", "who", "how_call", "switchoff", "info", "ads_income", "music", "install", "extras", "cost"])
 PHOTO_STRIP = "" if not SHOW_PHOTO_PLACEHOLDERS else f'''<section class="section section--tight"><div class="wrap">
   <div class="section__head"><p class="eyebrow">In real buildings</p><h2>LiftLine in the lift car</h2></div>
   <div class="grid grid--3">{photo_slot("A LiftLine screen installed in a lift car")}{photo_slot("Residents reading the screen in the lift")}{photo_slot("Lobby totem in a building reception")}</div>
@@ -558,7 +563,7 @@ home = f'''
     <a class="pillar" href="/lift-advertising-screens"><div class="pillar__media" style="background:var(--navy-2);padding:18px">{ADMOCK.replace('class="admock"', 'class="admock" style="box-shadow:none;padding:0;max-width:220px"')}</div>
       <div class="pillar__body"><div class="pillar__num">02 · INCOME</div><h3>Advertising revenue for the building</h3><p>Full-screen adverts turn lift journeys into income. Let LiftLine sell the slots and share the revenue, or sell the space yourself and keep it all.</p><span class="pillar__more">Lift advertising &rarr;</span></div></a>
     <a class="pillar" href="/lift-emergency-intercom"><div class="pillar__media" style="background:#1a0b0b;padding:18px"><div style="width:220px">{EC_MINI}</div></div>
-      <div class="pillar__body"><div class="pillar__num">03 · SAFETY</div><h3>Two-way emergency intercom</h3><p>Press, confirm, and the screen calls your chosen number over the internet. Urgent email with photos, spoken guidance and false-alarm protection.</p><span class="pillar__more">Emergency intercom &rarr;</span></div></a>
+      <div class="pillar__body"><div class="pillar__num">03 · SAFETY</div><h3>Two-way emergency intercom</h3><p>Press, confirm, and the screen calls your chosen number over the internet: no phone line or mobile signal needed, and monitored around the clock. Urgent email with photos, spoken guidance and false-alarm protection.</p><span class="pillar__more">Emergency intercom &rarr;</span></div></a>
   </div>
 </div></section>
 
@@ -763,7 +768,7 @@ pages.append((page(P, "Lift advertising screens: income for your building | Lift
 # ═══════════════════════════════ PILLAR 3: EMERGENCY ═══════════════════════════════
 P = "/lift-emergency-intercom"
 bc_html, bc_ld = breadcrumbs([("/", "Home"), (P, "Emergency intercom")])
-faq_html, faq_ld = faq_block(["how_call", "who_answers", "false", "spoken", "internet", "recorded", "photos", "signage", "alarm_button", "test_mode", "cost"])
+faq_html, faq_ld = faq_block(["switchoff", "how_call", "monitored", "who_answers", "false", "spoken", "internet", "recorded", "photos", "signage", "alarm_button", "test_mode", "cost"])
 body = f'''{bc_html}
 <section class="hero hero--pillar"><div class="wrap hero__grid">
   <div>
@@ -771,7 +776,7 @@ body = f'''{bc_html}
     <h1>A two-way emergency intercom in the lift, over the internet</h1>
     <p class="hero__sub">A passenger presses the emergency button on the LiftLine screen, or the lift's own alarm button, confirms, and is put through by voice to the number you choose. At the same moment an urgent email with photos goes to your team.</p>
     <div class="btn-row"><a class="btn btn--primary" href="/contact" data-enquiry data-topic="Emergency intercom">Book a demo</a><a class="btn btn--ghost" href="#flow">How a call works</a></div>
-    {trust(["Calls any UK number you choose", "Spoken guidance", "False-alarm protection"])}
+    {trust(["No phone line or GSM signal needed", "Monitored around the clock", "Spoken guidance", "False-alarm protection"])}
   </div>
   <div class="hero__media"><div style="max-width:380px;margin:0 auto">{EC_CONFIRM}</div></div>
 </div></section>
@@ -785,6 +790,32 @@ body = f'''{bc_html}
     {card("shield", "False-alarm protection", "One press calls nobody. The passenger confirms by tapping Confirm or holding the button for five seconds; unconfirmed presses cancel after 20 seconds.", red=True)}
     {card("mail", "Urgent email alerts", "A high-priority email names the building, lift and time, who is being called, and attaches the photos from the press.", red=True)}
     {card("camera", "Press photos and signage", "Three still photos from the screen's front camera on every press, so you can see what is happening and trace misuse. We can supply customised lift signage on request, such as emergency-button and camera notices.", red=True)}
+  </div>
+</div></section>
+
+<section class="section section--navy" id="switch-off"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">The digital switchover and lifts</p>
+  <h2>Lift phone line switch-off: why a GSM lift dialler is not always the answer</h2>
+  <p class="lede">BT and Openreach are switching off the old analogue (copper) telephone network. Many lift emergency diallers depend on those lines, which has driven a rush to retrofit mobile-network (GSM and 4G) autodiallers into lifts.</p></div>
+  <div class="grid grid--3">
+    <div class="card"><h3>Mobile signal and lifts don't mix well</h3><p>Mobile autodiallers have proved unreliable in practice. A lift car is a metal box in a concrete shaft, and signal there is often weak or absent, especially in tall buildings and even in some smaller ones.</p></div>
+    <div class="card"><h3>Fitted and forgotten</h3><p>An autodialler is often installed and then left. In our surveys we have found that the existing emergency diallers in buildings where LiftLine has been fitted were unmonitored and unmanaged, and some had not worked since they were installed.</p></div>
+    <div class="card"><h3>Faults found before they matter</h3><p>LiftLine's two-way intercom runs over the building's internet connection, and we have tested it end to end and found it effective and reliable. Its screens and alarm boxes are checked automatically around the clock, so a fault is reported to us rather than discovered when someone is trapped.</p></div>
+  </div>
+  <div class="split" style="margin-top:44px;align-items:start">
+    <div>
+      <h3 style="font-size:1.4rem">Looking for a lift autodialler replacement?</h3>
+      <p>LiftLine puts a two-way emergency intercom on the screen already in the lift, so it does not depend on a phone line or on mobile signal inside the lift car. It works anywhere the building has an internet connection to the lift.</p>
+      <div class="btn-row"><a class="btn btn--light" href="/contact" data-enquiry data-topic="Emergency intercom">Ask about the switchover</a></div>
+    </div>
+    <div>
+      <h3 style="font-size:1.4rem">What is monitored, around the clock</h3>
+      <ul class="checks">
+        <li><strong>Each screen</strong> reports in regularly. If one stops reporting for 20 minutes (off, app closed or no internet connection), our team is alerted, and again when it is back.</li>
+        <li><strong>Each alarm box</strong> sends a heartbeat every five seconds. Lost for a minute, it is reported and we are emailed, then again on recovery.</li>
+        <li><strong>In the console:</strong> every screen's last contact, plus warnings if its volume is low or its microphone or camera is blocked.</li>
+      </ul>
+    </div>
   </div>
 </div></section>
 
@@ -823,7 +854,9 @@ body = f'''{bc_html}
     <tr><th scope="row">Signage</th><td>Customised lift signage on request, for example how to use the emergency button and a notice that the camera takes photos when it is pressed.</td></tr>
     <tr><th scope="row">Recording</th><td>Calls are not recorded. Presses, confirmations and call outcomes are kept in an audit log.</td></tr>
     <tr><th scope="row">Music</th><td>Any background music stops the moment the button is pressed and resumes a few seconds after the emergency ends.</td></tr>
+    <tr><th scope="row">Monitoring</th><td>Automated checks around the clock: our team is alerted if a screen stops reporting for 20 minutes or an alarm box is lost for a minute, and again when it recovers.</td></tr>
     <tr><th scope="row">Health checks</th><td>The console warns if a screen's volume is low, or its microphone or camera is blocked, and shows each alarm box's status.</td></tr>
+    <tr><th scope="row">Phone line</th><td>None needed. The call runs over the building's internet connection, so it does not depend on the analogue phone network or on mobile signal in the lift.</td></tr>
     <tr><th scope="row">Testing</th><td>Test mode marks calls and emails as a test. The on-screen button can be hidden where an alarm box is fitted.</td></tr>
   </table>
   <div class="grid grid--2" style="margin:28px 0">{photo_slot("Emergency button on a real lift screen")}{photo_slot("Lift alarm button with LiftLine signage")}</div>
@@ -834,7 +867,7 @@ body = f'''{bc_html}
 {cta("Add a way to call for help to every lift", "Book a demo and we will place a test call from a LiftLine screen, show you the alert email and photos, and talk through who should answer for your building.", topic="Emergency intercom")}
 '''
 pages.append((page(P, "Lift emergency intercom over the internet | LiftLine",
-                   "A two-way emergency intercom in the lift over the internet: the LiftLine screen calls your chosen number, sends an urgent email with photos, with spoken guidance and false-alarm protection.",
+                   "A two-way lift emergency intercom over the internet, monitored around the clock: no phone line or GSM signal needed. Spoken guidance, false-alarm protection, urgent alerts with photos.",
                    body, [bc_ld, faq_ld, service_ld(P, "LiftLine emergency intercom", "A two-way emergency voice call over the internet from the lift's LiftLine screen to a nominated UK phone number, with backup number, spoken guidance, confirmation to prevent false alarms, press photos and urgent email alerts.", "Lift emergency communication")],
                    og_image="og-emergency.jpg"), "0.9", "monthly"))
 
@@ -1032,7 +1065,7 @@ P = "/faq"
 bc_html, bc_ld = breadcrumbs([("/", "Home"), (P, "FAQ")])
 groups = [
     ("About LiftLine", ["what", "who", "cost", "install", "hardware", "totem", "extras"]),
-    ("Emergency intercom", ["how_call", "who_answers", "false", "spoken", "internet", "recorded", "photos", "signage", "alarm_button", "test_mode"]),
+    ("Emergency intercom", ["switchoff", "how_call", "monitored", "who_answers", "false", "spoken", "internet", "recorded", "photos", "signage", "alarm_button", "test_mode"]),
     ("Information and notices", ["info", "outside_london", "notice_speed", "notice_target", "offline"]),
     ("Advertising", ["ads_income", "ads_how", "ads_tracking"]),
     ("Music", ["music", "music_licence"]),
@@ -1189,7 +1222,7 @@ Audience: building owners and freeholders, managing agents, estate and building 
 
 - [Digital information screen]({SITE}/digital-information-screen): live news with a scrolling ticker, weather with a seven-day forecast, London Underground/Overground/Elizabeth line/DLR status, live train and bus departures, and building notices, in a cloud-controlled rotation.
 - [Lift advertising]({SITE}/lift-advertising-screens): full-screen image adverts scheduled per lift with start and end dates, one per rotation, no tracking of residents. Two income models: revenue share (LiftLine sells the advert slots and shares the revenue with the building) or the building sells the space itself and keeps all the revenue.
-- [Emergency intercom]({SITE}/lift-emergency-intercom): press the on-screen button (or the lift's own alarm button via the LiftLine alarm box), hear a spoken instruction, confirm by tapping Confirm or holding the button for 5 seconds, and the screen places a two-way voice call over the internet to the estate's main number (backup number if no answer within about 25 seconds). An urgent email with three press photos goes to the alert list. Unconfirmed presses cancel automatically after 20 seconds. Calls are not recorded; photos are deleted after 90 days.
+- [Emergency intercom]({SITE}/lift-emergency-intercom): press the on-screen button (or the lift's own alarm button via the LiftLine alarm box), hear a spoken instruction, confirm by tapping Confirm or holding the button for 5 seconds, and the screen places a two-way voice call over the internet to the estate's main number (backup number if no answer within about 25 seconds). An urgent email with three press photos goes to the alert list. Unconfirmed presses cancel automatically after 20 seconds. Calls are not recorded; photos are deleted after 90 days. Runs over the building's internet connection, so it needs no phone line and no mobile signal in the lift: relevant to the BT/Openreach analogue phone line switch-off (digital switchover) that is pushing buildings towards GSM lift diallers, which often struggle with signal inside lift cars and shafts. Screens and alarm boxes are monitored around the clock: a screen silent for 20 minutes or an alarm box lost for a minute is reported automatically to the LiftLine team.
 
 ## Supporting features
 
@@ -1203,7 +1236,7 @@ Audience: building owners and freeholders, managing agents, estate and building 
 
 ## Questions and answers
 
-{faq_md(["what", "how_call", "false", "who_answers", "internet", "recorded", "photos", "signage", "info", "outside_london", "ads_income", "ads_how", "music", "alarm_button", "multi", "extras", "cost"])}
+{faq_md(["what", "switchoff", "monitored", "how_call", "false", "who_answers", "internet", "recorded", "photos", "signage", "info", "outside_london", "ads_income", "ads_how", "music", "alarm_button", "multi", "extras", "cost"])}
 ## Contact
 
 - Website: {SITE}/
