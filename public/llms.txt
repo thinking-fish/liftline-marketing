@@ -1,0 +1,73 @@
+# LiftLine
+
+> LiftLine is a connected screen for the lifts of UK residential buildings, made by Thinking Fish Ltd (London, company number 03637036). A wall-mounted portrait iPad in the lift car is three things at once: a digital information screen (news, weather, TfL line status and departures, and the building's own notices), advertising space that earns income for the building, and a two-way emergency intercom that calls a nominated phone number over the internet. It is managed from a multi-estate web console at app.myliftline.com.
+
+Audience: building owners and freeholders, managing agents, estate and building managers, and lift maintenance companies in the UK.
+
+Important accuracy note: LiftLine's emergency intercom is an addition to the lift's own alarm and emergency communication system, not a replacement. LiftLine is not certified to BS EN 81-28 and its call needs the building's internet connection and power.
+
+## The three main products
+
+- [Digital information screen](https://myliftline.com/digital-information-screen): live news with a scrolling ticker, weather with a seven-day forecast, London Underground/Overground/Elizabeth line/DLR status, live train and bus departures, and building notices, in a cloud-controlled rotation.
+- [Lift advertising](https://myliftline.com/lift-advertising-screens): full-screen image adverts scheduled per lift with start and end dates, one per rotation, no tracking of residents. Income for the building.
+- [Emergency intercom](https://myliftline.com/lift-emergency-intercom): press the on-screen button (or the lift's own alarm button via the LiftLine alarm box), hear a spoken instruction, confirm by tapping Confirm or holding the button for 5 seconds, and the screen places a two-way voice call over the internet to the estate's main number (backup number if no answer within about 25 seconds). An urgent email with three press photos goes to the alert list. Unconfirmed presses cancel automatically after 20 seconds. Calls are not recorded; photos are deleted after 90 days.
+
+## Supporting features
+
+- [Building notices](https://myliftline.com/features/notices): categories (Important in red, Estate Manager, Building Works, Safety, Community, Other), inline pictures, start/end dates, per-lift targeting, live within about two minutes.
+- [Background music](https://myliftline.com/features/music): a radio station per estate from a centrally managed list of UK stations, with volume, hours and days, per-screen override; stops instantly when the emergency button is pressed. Buildings normally need TheMusicLicence (PPL PRS).
+- [Lift alarm button link](https://myliftline.com/features/alarm-button): the LiftLine alarm box connects the lift's alarm button contact to the lift's iPad over encrypted Bluetooth; press starts the emergency flow, hold 5 seconds calls; heartbeat every 5 seconds; offline alerts.
+- [Management console](https://myliftline.com/features/console): organisations, estates, lifts and screens; tenancy so each organisation sees only its own buildings; roles (organisation admin, estate manager); notices, adverts, transport, weather, emergency and music settings; device health; audit log; remote pairing.
+- [Screens and hardware](https://myliftline.com/features/hardware): portrait iPads locked to the app via Apple device management; native Android app for large portrait lobby totems (not touchscreen, no emergency call); pairing by on-screen code; offline card and automatic recovery.
+
+## Questions and answers
+
+### What is LiftLine?
+LiftLine is a connected screen for the lifts of residential buildings, made by Thinking Fish Ltd in London. A wall-mounted iPad in the lift car shows live local information (news, weather, Tube status and departures) and the building's own notices, can carry adverts that earn income for the building, and doubles as a two-way emergency intercom that calls a nominated phone number over the internet. Everything is managed from a web console at app.myliftline.com.
+
+### Does LiftLine replace the lift's emergency phone or alarm?
+No. LiftLine is an additional way for a passenger to call for help; it does not replace the lift's own alarm and emergency communication system, which must stay in place and be maintained by your lift contractor. LiftLine is not certified to BS EN 81-28 (the standard for remote alarms on lifts) and its call depends on the building's internet connection and power. Treat it as an extra layer alongside the existing alarm, not a substitute.
+
+### How does the LiftLine emergency intercom work?
+A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the iPad places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.
+
+### How does LiftLine reduce false alarms?
+One press does not call anyone. The screen plays a spoken instruction and waits for the passenger to confirm, by tapping Confirm or holding the emergency button for at least five seconds. If nobody confirms within 20 seconds the alert cancels itself automatically and no call is made. Every press is logged with three still photos from the screen's front camera, so repeated misuse can be traced.
+
+### Who answers a LiftLine emergency call?
+Whoever you choose. Each estate has a main emergency number and an optional backup number: a concierge desk, a managing agent's out-of-hours line, your lift maintenance company or a 24-hour monitoring centre. Any UK mobile or landline number can be used; premium-rate numbers are refused. The person who answers first hears a short announcement naming the building and the lift, then is connected to the passenger.
+
+### What happens to the emergency call if the internet is down?
+The LiftLine call travels over the building's internet connection, so without a connection it cannot connect and the alert email cannot be sent. The screen tells the passenger the call did not connect and directs them to the lift's own alarm button. This is one of the reasons LiftLine is an addition to the lift's existing alarm system and not a replacement for it.
+
+### Are LiftLine emergency calls recorded?
+No. LiftLine does not record emergency calls. It logs that a press happened, whether it was confirmed, and how the call ended. When the emergency button is pressed, the screen's front camera takes three still photos (not video), which are attached to the urgent email and deleted automatically after 90 days.
+
+### What information does a LiftLine screen show?
+A LiftLine screen rotates through live news headlines with a scrolling news ticker, local weather with a seven-day forecast, the status of London Underground, Overground, Elizabeth line and DLR lines, live departures from the nearest station, bus departures from chosen stops, and the building's own notices. The order of screens is set in the cloud and empty screens are skipped automatically.
+
+### Does LiftLine work outside London?
+Yes for news, weather, notices, adverts, music and the emergency intercom, which work anywhere in the UK with an internet connection. The live transport screens use Transport for London data, so line status and departures are available for buildings served by TfL stations and bus stops; elsewhere those screens are simply left out of the rotation.
+
+### How do adverts work on LiftLine screens?
+Adverts are full-screen images uploaded in the LiftLine console. Each advert has a start date, an optional end date and a choice of lifts. Screens show one advert per rotation, after the information screens and notices, and adverts take turns so no single advertiser takes over. Nothing about residents is tracked or shared with advertisers.
+
+### Can LiftLine play background music in the lift?
+Yes. Each estate can switch on background radio, choose a station from a list of UK radio stations managed centrally by LiftLine, and set the volume, the hours and the days it plays. Individual screens can be switched on or off. The music stops the instant the emergency button is pressed and resumes a few seconds after the emergency ends. Playing radio in communal areas normally requires the building to hold TheMusicLicence from PPL PRS.
+
+### Can LiftLine connect to the lift's existing alarm button?
+Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine iPad over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The iPad checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
+
+### Can one company manage many buildings in LiftLine?
+Yes. LiftLine is multi-estate and multi-tenant: an organisation such as a managing agent holds many estates, each with its own lifts and screens, and users only see their own organisation's buildings. Users can be organisation admins or estate managers.
+
+### How much does LiftLine cost?
+Pricing depends on the number of lifts and which features you use. Book a demo or send an enquiry and we will quote for your building.
+
+## Contact
+
+- Website: https://myliftline.com/
+- Book a demo: https://myliftline.com/contact
+- Email: hello@liftline.co.uk
+- Phone: 020 7100 2222
+- Full FAQ: https://myliftline.com/faq

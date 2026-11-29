@@ -1,5 +1,7 @@
-# LiftLine — myliftline.com
+# LiftLine: myliftline.com
+# Search engines and AI answer engines are welcome to read the whole site.
 User-agent: *
 Allow: /
+Disallow: /alarmbox/flash
 
 Sitemap: https://myliftline.com/sitemap.xml

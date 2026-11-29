@@ -1,443 +1,336 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>LiftLine — The modern building noticeboard for lifts</title>
-<meta name="description" content="LiftLine turns a wall-mounted iPad in residential and commercial lifts into a live noticeboard — news, Tube status, departures, weather, building notices and local adverts." />
-<link rel="canonical" href="https://myliftline.com/" />
-
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<meta name="theme-color" content="#0A1929" />
-
-<!-- Open Graph / social sharing -->
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="LiftLine" />
-<meta property="og:title" content="LiftLine — The modern building noticeboard for lifts" />
-<meta property="og:description" content="A wall-mounted iPad display for building lifts — live news, Tube status, departures, weather and notices, plus revenue-generating local adverts." />
-<meta property="og:url" content="https://myliftline.com/" />
-<meta property="og:image" content="https://myliftline.com/assets/og-image.png" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:locale" content="en_GB" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="LiftLine — The modern building noticeboard for lifts" />
-<meta name="twitter:description" content="A wall-mounted iPad display for building lifts — live news, Tube status, departures, weather and notices, plus revenue-generating local adverts." />
-<meta name="twitter:image" content="https://myliftline.com/assets/og-image.png" />
-
-<!-- Structured data -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LiftLine: lift screens, advertising and emergency intercom</title>
+<meta name="description" content="LiftLine puts a connected screen in your building&#x27;s lifts: live local information and notices, advertising income for the building, and a two-way emergency intercom over the internet.">
+<link rel="canonical" href="https://myliftline.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="theme-color" content="#0A1929">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiftLine">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="LiftLine: lift screens, advertising and emergency intercom">
+<meta property="og:description" content="LiftLine puts a connected screen in your building&#x27;s lifts: live local information and notices, advertising income for the building, and a two-way emergency intercom over the internet.">
+<meta property="og:url" content="https://myliftline.com/">
+<meta property="og:image" content="https://myliftline.com/assets/og/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LiftLine: lift screens, advertising and emergency intercom">
+<meta name="twitter:description" content="LiftLine puts a connected screen in your building&#x27;s lifts: live local information and notices, advertising income for the building, and a two-way emergency intercom over the internet.">
+<meta name="twitter:image" content="https://myliftline.com/assets/og/og-default.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://myliftline.com/#org",
+   "name": "LiftLine",
+   "legalName": "Thinking Fish Ltd",
+   "url": "https://myliftline.com/",
+   "logo": "https://myliftline.com/assets/liftline-logo-dark.png",
+   "email": "hello@liftline.co.uk",
+   "telephone": "+442071002222",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "Companies House number",
+    "value": "03637036"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4.01 The Tea Building, 56 Shoreditch High Street",
+    "addressLocality": "London",
+    "postalCode": "E1 6JJ",
+    "addressCountry": "GB"
+   },
+   "areaServed": "GB",
+   "description": "LiftLine makes connected screens for the lifts of UK residential buildings: a digital information screen, lift advertising and a two-way emergency intercom over the internet, managed from one web console."
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://myliftline.com/#website",
+   "url": "https://myliftline.com/",
+   "name": "LiftLine",
+   "inLanguage": "en-GB",
+   "publisher": {
+    "@id": "https://myliftline.com/#org"
+   }
+  },
+  {
+   "@type": [
+    "Product",
+    "SoftwareApplication"
+   ],
+   "@id": "https://myliftline.com/#product",
+   "name": "LiftLine",
+   "url": "https://myliftline.com/",
+   "image": "https://myliftline.com/assets/og/og-default.jpg",
+   "brand": {
+    "@id": "https://myliftline.com/#org"
+   },
+   "manufacturer": {
+    "@id": "https://myliftline.com/#org"
+   },
+   "category": "Lift digital signage and emergency communication",
+   "applicationCategory": "BusinessApplication",
+   "operatingSystem": "iPadOS 17 or later; Android 11 or later (lobby totem); web console in any modern browser",
+   "description": "LiftLine is a connected screen for the lifts of residential buildings: a digital information screen (news, weather, TfL status and departures, building notices), full-screen advertising that earns income for the building, and a two-way emergency intercom over the internet with spoken guidance, false-alarm protection, press photos and urgent email alerts. Optional background radio and a link to the lift's own alarm button. Managed from a multi-estate web console.",
+   "featureList": [
+    "Two-way emergency intercom over the internet to a nominated phone number, with backup number",
+    "Spoken guidance and false-alarm protection: confirm by tapping Confirm or holding the button for 5 seconds; unconfirmed presses cancel after 20 seconds",
+    "Three still photos from the front camera on every emergency press, attached to an urgent email",
+    "LiftLine alarm box: links the lift's own alarm button to the screen; hold 5 seconds to call",
+    "Live news headlines and scrolling news ticker",
+    "Local weather with seven-day forecast",
+    "London Underground, Overground, Elizabeth line and DLR line status",
+    "Live train and bus departures from nearby TfL stations and stops",
+    "Building notices with pictures, categories, schedules and per-lift targeting",
+    "Full-screen adverts scheduled per lift",
+    "Background radio per estate with hours, days and volume, stopping instantly in an emergency",
+    "Screen order and timing controlled from the cloud",
+    "Multi-estate web console with organisations, roles and audit log",
+    "Remote pairing by code; kiosk iPads locked to the app via Apple device management",
+    "Offline card and automatic recovery; alerts when a screen goes offline",
+    "Native Android app for portrait lobby totems"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
     {
-      "@type": "Organization",
-      "@id": "https://myliftline.com/#org",
-      "name": "LiftLine",
-      "legalName": "Thinking Fish Ltd",
-      "url": "https://myliftline.com/",
-      "logo": "https://myliftline.com/assets/og-image.png",
-      "email": "hello@liftline.co.uk",
-      "description": "LiftLine turns wall-mounted iPads in residential and commercial building lifts into a live noticeboard with news, transport, weather, notices and local advertising."
+     "@type": "Question",
+     "name": "What is LiftLine?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "LiftLine is a connected screen for the lifts of residential buildings, made by Thinking Fish Ltd in London. A wall-mounted iPad in the lift car shows live local information (news, weather, Tube status and departures) and the building's own notices, can carry adverts that earn income for the building, and doubles as a two-way emergency intercom that calls a nominated phone number over the internet. Everything is managed from a web console at app.myliftline.com."
+     }
     },
     {
-      "@type": "WebSite",
-      "@id": "https://myliftline.com/#website",
-      "url": "https://myliftline.com/",
-      "name": "LiftLine",
-      "publisher": { "@id": "https://myliftline.com/#org" }
+     "@type": "Question",
+     "name": "Who is LiftLine for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "LiftLine is for UK residential building owners and freeholders, managing agents, estate and building managers, and lift maintenance companies. One console handles many estates, so a managing agent can run every building it looks after from one login."
+     }
     },
     {
-      "@type": "Product",
-      "name": "LiftLine",
-      "url": "https://myliftline.com/",
-      "image": "https://myliftline.com/assets/og-image.png",
-      "category": "Digital signage",
-      "brand": { "@id": "https://myliftline.com/#org" },
-      "description": "A wall-mounted iPad display for residential and commercial building lifts showing live news, Tube line status, next departures, weather and building notices — with revenue-generating local adverts. Lift Wi-Fi and CCTV available on request."
+     "@type": "Question",
+     "name": "Does LiftLine replace the lift's emergency phone or alarm?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. LiftLine is an additional way for a passenger to call for help; it does not replace the lift's own alarm and emergency communication system, which must stay in place and be maintained by your lift contractor. LiftLine is not certified to BS EN 81-28 (the standard for remote alarms on lifts) and its call depends on the building's internet connection and power. Treat it as an extra layer alongside the existing alarm, not a substitute."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How does the LiftLine emergency intercom work?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the iPad places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What information does a LiftLine screen show?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A LiftLine screen rotates through live news headlines with a scrolling news ticker, local weather with a seven-day forecast, the status of London Underground, Overground, Elizabeth line and DLR lines, live departures from the nearest station, bus departures from chosen stops, and the building's own notices. The order of screens is set in the cloud and empty screens are skipped automatically."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do adverts work on LiftLine screens?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Adverts are full-screen images uploaded in the LiftLine console. Each advert has a start date, an optional end date and a choice of lifts. Screens show one advert per rotation, after the information screens and notices, and adverts take turns so no single advertiser takes over. Nothing about residents is tracked or shared with advertisers."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can LiftLine play background music in the lift?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Each estate can switch on background radio, choose a station from a list of UK radio stations managed centrally by LiftLine, and set the volume, the hours and the days it plays. Individual screens can be switched on or off. The music stops the instant the emergency button is pressed and resumes a few seconds after the emergency ends. Playing radio in communal areas normally requires the building to hold TheMusicLicence from PPL PRS."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is LiftLine installed?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A wall-mounted iPad is fitted in the lift car with power and a network connection (usually the building's Wi-Fi). The screen is then paired remotely: it shows a short code, and a manager types that code into the console. Nothing is typed on the screen itself. The alarm box, if used, is connected to the lift's alarm button by your lift contractor."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does LiftLine cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pricing depends on the number of lifts and which features you use. Book a demo or send an enquiry and we will quote for your building."
+     }
     }
-  ]
+   ]
+  }
+ ]
 }
 </script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-
-<link rel="stylesheet" href="liftline.css" />
-<link rel="stylesheet" href="marketing.css" />
-
-<!-- Production React UMD (local). Replaces the dev React + in-browser @babel/standalone
-     compiler that was loaded just for the device-screen demos — the JSX is now precompiled
-     to liftline-screens.js, so the page is far lighter and faster (better Core Web Vitals/SEO). -->
-<script src="vendor/react.production.min.js"></script>
-<script src="vendor/react-dom.production.min.js"></script>
 </head>
 <body>
-
-<!-- ░░ NAV ░░ -->
-<nav class="nav">
-  <div class="nav__inner">
-    <a class="nav__brand" href="#top">
-      <img src="/assets/liftline-logo.png" alt="LiftLine" width="580" height="180" decoding="async">
-    </a>
-    <div class="nav__links">
-      <a href="#features">Features</a>
-      <a href="#screens">Screens</a>
-      <a href="#revenue">Advertising</a>
-      <a href="#addons">Wi-Fi &amp; CCTV</a>
-      <a href="#how">How it works</a>
-    </div>
-    <div class="nav__cta">
-      <a class="btn btn--ghost" href="https://app.myliftline.com/" target="_blank" rel="noopener">Sign in</a>
-      <a class="btn btn--primary" href="#contact" data-enquiry>Book a demo</a>
-    </div>
-  </div>
-</nav>
-
-<!-- ░░ HERO ░░ -->
-<header class="hero" id="top">
-  <div class="hero__inner">
-    <div class="hero__copy">
-      <span class="hero__eyebrow mono">For residential or commercial buildings</span>
-      <h1>The lift just became your building's <span class="grad-text">noticeboard</span>.</h1>
-      <p class="hero__sub">LiftLine turns a wall-mounted iPad into a live, useful display for residents — and a new revenue stream for the building.</p>
-      <div class="hero__cta">
-        <a class="btn btn--primary btn--lg" href="#contact" data-enquiry>Book a demo</a>
-        <a class="btn btn--ghost btn--lg" href="#screens">See the screens</a>
-      </div>
-      <p class="hero__note">Live news · Tube status · Departures · Weather · Building notices · Local adverts</p>
-    </div>
-    <div class="hero__stage">
-      <div class="hero__glow"></div>
-      <figure class="hero__photo">
-        <img src="assets/lift-hero.jpg" alt="Residents in a lift looking at a wall-mounted LiftLine display showing live Tube line status" />
-      </figure>
-    </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__in">
+    <a class="brand" href="/" aria-label="LiftLine home"><img src="/assets/liftline-logo-dark.png" alt="LiftLine" width="580" height="180"></a>
+    <nav class="nav" aria-label="Main"><a href="/digital-information-screen">Information screen</a><a href="/lift-advertising-screens">Advertising</a><a href="/lift-emergency-intercom">Emergency intercom</a><a href="/features">All features</a><a href="/faq">FAQ</a>
+      <span class="nav__cta"><a class="btn btn--ghost btn--sm" href="https://app.myliftline.com/" rel="noopener">Sign in</a><a class="btn btn--primary btn--sm" href="/contact" data-enquiry>Book a demo</a></span>
+    </nav>
+    <details class="menu"><summary aria-label="Open menu">Menu</summary>
+      <div class="menu__panel"><a href="/digital-information-screen">Information screen</a><a href="/lift-advertising-screens">Advertising</a><a href="/lift-emergency-intercom">Emergency intercom</a><a href="/features">All features</a><a href="/faq">FAQ</a><a href="/contact">Contact</a><a href="https://app.myliftline.com/" rel="noopener">Sign in to the console</a><a class="btn btn--primary" href="/contact" data-enquiry>Book a demo</a></div>
+    </details>
   </div>
 </header>
+<main id="main">
 
-<!-- ░░ FEATURES ░░ -->
-<section class="section" id="features">
-  <div class="wrap">
-    <div class="section__head reveal">
-      <div class="section__eyebrow mono">One screen, everything residents need</div>
-      <h2 class="section__title">Useful from the ground floor up</h2>
-      <p class="section__lede">Content refreshes automatically and rotates through the journey — no app to download, nothing for residents to do but glance.</p>
-    </div>
-    <div class="features">
-      <div class="feature reveal">
-        <div class="feature__icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h13v16H4z"/><path d="M17 8h3v10a2 2 0 0 1-2 2"/><path d="M8 8h5M8 12h5M8 16h3"/></svg>
-        </div>
-        <h3>Live news</h3>
-        <p>National and local headlines with imagery, plus a continuous news ticker along the bottom of every screen.</p>
-      </div>
-      <div class="feature reveal">
-        <div class="feature__icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 9h14"/><circle cx="8.5" cy="13" r="1"/><circle cx="15.5" cy="13" r="1"/><path d="M8 17l-2 4M16 17l2 4"/></svg>
-        </div>
-        <h3>Tube line status</h3>
-        <p>Every Underground line at a glance — disruptions surfaced first, good service confirmed for the rest.</p>
-      </div>
-      <div class="feature reveal">
-        <div class="feature__icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-        </div>
-        <h3>Next departures</h3>
-        <p>Live times from the nearest station, with platforms and calling points — so residents leave at the right minute.</p>
-      </div>
-      <div class="feature reveal">
-        <div class="feature__icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 17a4 4 0 0 0 0-8 5.5 5.5 0 0 0-10.6-1.4A3.5 3.5 0 0 0 6 17z"/><path d="M12 13v6M9 16l3 3 3-3"/></svg>
-        </div>
-        <h3>Local weather</h3>
-        <p>Current conditions and a seven-day forecast, sized to read across the lift in a second.</p>
-      </div>
-      <div class="feature reveal">
-        <div class="feature__icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l16-7v16L3 13z"/><path d="M3 11v2a2 2 0 0 0 2 2h2"/><path d="M19 9a3 3 0 0 1 0 6"/></svg>
-        </div>
-        <h3>Local adverts</h3>
-        <p>Sell screen time to nearby businesses. Each advert can carry a QR code straight to an offer — and revenue back to the building.</p>
-      </div>
-      <div class="feature reveal">
-        <div class="feature__icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg>
-        </div>
-        <h3>Building notices</h3>
-        <p>Estate-manager messages, scheduled maintenance, safety guidance and new Wi-Fi details — published in seconds.</p>
-      </div>
-    </div>
+<section class="hero"><div class="wrap hero__grid">
+  <div>
+    <p class="eyebrow">Connected lift screens for UK residential buildings</p>
+    <h1>One screen in the lift. Live information, <span class="grad-text">advertising income</span> and a way to call for help.</h1>
+    <p class="hero__sub">LiftLine puts a wall-mounted screen in every lift car. Residents get live local information and the building's notices; the building gets advertising space it can earn from; and passengers get a two-way emergency intercom that works over the internet.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="/contact" data-enquiry>Book a demo</a><a class="btn btn--ghost" href="#pillars">See what it does</a></div>
+    <div class="trust"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Managed from one web console</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Many estates, one login</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>Updates without a site visit</span></div>
   </div>
-</section>
+  <div class="hero__media"><img src="/assets/lift-hero.webp" srcset="/assets/lift-hero-800.webp 800w, /assets/lift-hero.webp 1200w" sizes="(max-width: 900px) 100vw, 560px" width="1200" height="800" alt="Residents in a lift reading a wall-mounted LiftLine screen showing Tube line status" fetchpriority="high"></div>
+</div></section>
 
-<!-- ░░ SCREENS GALLERY ░░ -->
-<section class="section section--paper" id="screens">
-  <div class="wrap">
-    <div class="section__head reveal">
-      <div class="section__eyebrow mono">Real screens</div>
-      <h2 class="section__title">Designed to be read at a glance</h2>
-      <p class="section__lede">Calm, high-contrast layouts with a live clock and rolling news on every screen. Here's what residents actually see.</p>
-    </div>
-    <div class="gallery">
-      <div class="gallery__item reveal">
-        <div class="device"><div class="device__screen" data-ll-screen="news"></div></div>
-        <div class="gallery__cap"><div class="gallery__cap-t">Headlines</div><div class="gallery__cap-s">Lead story + secondary news</div></div>
-      </div>
-      <div class="gallery__item reveal">
-        <div class="device"><div class="device__screen" data-ll-screen="weather"></div></div>
-        <div class="gallery__cap"><div class="gallery__cap-t">Weather</div><div class="gallery__cap-s">Today + 7-day forecast</div></div>
-      </div>
-      <div class="gallery__item reveal">
-        <div class="device"><div class="device__screen" data-ll-screen="tube"></div></div>
-        <div class="gallery__cap"><div class="gallery__cap-t">Tube status</div><div class="gallery__cap-s">Disruptions first</div></div>
-      </div>
-      <div class="gallery__item reveal">
-        <div class="device"><div class="device__screen" data-ll-screen="dep"></div></div>
-        <div class="gallery__cap"><div class="gallery__cap-t">Departures</div><div class="gallery__cap-s">Nearest station, live</div></div>
-      </div>
-    </div>
+<section class="section section--paper" id="pillars"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">Three jobs, one screen</p><h2>What LiftLine does for your building</h2>
+  <p class="lede">Each LiftLine screen does three things at once. Use all three, or start with the one your building needs most.</p></div>
+  <div class="pillars">
+    <a class="pillar" href="/digital-information-screen"><div class="pillar__media"><img src="/assets/screens/screen-tube.webp" alt="LiftLine screen showing Tube line status, disruptions first" width="600" height="800" loading="lazy" decoding="async"></div>
+      <div class="pillar__body"><div class="pillar__num">01 · INFORMATION</div><h3>Digital information screen</h3><p>News, weather, Tube status and live departures, with the estate manager's notices in between. Residents glance; nobody downloads anything.</p><span class="pillar__more">Information screens &rarr;</span></div></a>
+    <a class="pillar" href="/lift-advertising-screens"><div class="pillar__media" style="background:var(--navy-2);padding:18px"><div class="admock" style="box-shadow:none;padding:0;max-width:220px"><div class="admock__screen" role="img" aria-label="Illustration of a full-screen local advert on a LiftLine lift screen, with a QR code offer">
+  <span class="admock__tag">ADVERT · FULL SCREEN</span>
+  <div class="admock__brand">TANNER STREET COFFEE</div>
+  <div class="admock__head">A flat white, three minutes away.</div>
+  <div class="admock__sub">Roasted round the corner. Open from 06:30 on weekdays.</div>
+  <div class="admock__qr"><i></i><span>Scan for 10% off your first coffee</span></div>
+</div></div></div>
+      <div class="pillar__body"><div class="pillar__num">02 · INCOME</div><h3>Advertising revenue for the building</h3><p>Full-screen adverts from local businesses, scheduled per lift in the console, turn lift journeys into income for the estate.</p><span class="pillar__more">Lift advertising &rarr;</span></div></a>
+    <a class="pillar" href="/lift-emergency-intercom"><div class="pillar__media" style="background:#1a0b0b;padding:18px"><div style="width:220px"><div class="device" style="padding:8px;border-radius:18px"><div class="ec" role="img" aria-label="Illustration of the LiftLine emergency confirm screen">
+  <div class="ec__tag">EMERGENCY BUTTON PRESSED</div>
+  <div class="ec__q" style="font-size:11cqw">Are you trapped in the lift?</div>
+  <div class="ec__confirm"><b>Confirm</b><span>Call for emergency assistance</span></div>
+  <div><div class="ec__cancel">Cancel</div><div class="ec__count">Cancelling automatically in <b>18s</b></div></div>
+</div></div></div></div>
+      <div class="pillar__body"><div class="pillar__num">03 · SAFETY</div><h3>Two-way emergency intercom</h3><p>Press, confirm, and the screen calls your chosen number over the internet. Urgent email with photos, spoken guidance and false-alarm protection.</p><span class="pillar__more">Emergency intercom &rarr;</span></div></a>
   </div>
-</section>
+</div></section>
 
-<!-- ░░ REVENUE / ADVERTISING ░░ -->
-<section class="section section--navy" id="revenue">
-  <div class="wrap">
-    <div class="split">
-      <div class="reveal">
-        <div class="section__eyebrow mono">Revenue, not just running costs</div>
-        <h2 class="split__title">Turn lift time into local advertising income</h2>
-        <p class="split__lede">Every journey is attention. LiftLine sells full-screen slots to vetted local businesses — cafés, gyms, estate agents, restaurants — and shares the revenue with the building.</p>
-        <div class="split__list">
-          <div class="split__li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Full-screen, brand-safe adverts curated to the neighbourhood</span></div>
-          <div class="split__li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>QR codes drive residents straight to offers and bookings</span></div>
-          <div class="split__li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg><span>Transparent revenue share that can offset service charges</span></div>
-        </div>
-        <div class="split__stat-row">
-          <div><div class="split__stat-n grad-text">24/7</div><div class="split__stat-l">Always-on placement</div></div>
-          <div><div class="split__stat-n grad-text">100%</div><div class="split__stat-l">Local, vetted advertisers</div></div>
-        </div>
-      </div>
-      <div class="reveal">
-        <div class="admock">
-          <div class="admock__bar">
-            <span class="admock__dot"></span><span class="admock__dot"></span><span class="admock__dot"></span>
-            <span class="admock__tag mono">Sponsored · full screen</span>
-          </div>
-          <div class="admock__body">
-            <div class="admock__photo"><span>Advertiser imagery</span></div>
-            <div class="admock__brand">TANNER STREET COFFEE</div>
-            <div class="admock__head">A flat white, three minutes away.</div>
-            <div class="admock__sub">Independently roasted in Bermondsey. Open from 06:30, weekdays.</div>
-            <div class="admock__cta">
-              <div class="admock__qr"></div>
-              <div>
-                <div class="admock__cta-t">Scan for 10% off</div>
-                <div class="admock__cta-s">For residents · 4 min walk</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+<section class="section"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">Also included</p><h2>Everything else a lift screen should do</h2></div>
+  <div class="grid grid--3">
+    <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div><h3>Background music</h3><p>A radio station per estate, chosen centrally, with volume, hours and days. It stops the instant the emergency button is pressed.</p><p><a class="card__link" href="/features/music">Background music &rarr;</a></p></div>
+    <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></div><h3>Lift alarm button link</h3><p>The LiftLine alarm box connects the lift's own alarm button to the screen. Press to start the emergency flow; hold for five seconds to call.</p><p><a class="card__link" href="/features/alarm-button">Alarm button link &rarr;</a></p></div>
+    <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg></div><h3>Building notices</h3><p>Notices with pictures, categories and schedules, shown in every lift or just the ones you pick. Important notices appear in red.</p><p><a class="card__link" href="/features/notices">Building notices &rarr;</a></p></div>
+    <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>Multi-estate console</h3><p>Organisations, estates, lifts and screens in one web console, with roles, device health and an audit log of emergency presses.</p><p><a class="card__link" href="/features/console">The console &rarr;</a></p></div>
+    <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>Managed kiosk screens</h3><p>Wall-mounted iPads locked to LiftLine, paired remotely by code. A native Android app runs the same content on lobby totems.</p><p><a class="card__link" href="/features/hardware">Screens and hardware &rarr;</a></p></div>
+    <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.5 9a9 9 0 0 1 14.8-3.4L23 10M1 14l4.7 4.4A9 9 0 0 0 20.5 15"/></svg></div><h3>Controlled from the cloud</h3><p>Screen order, timings, stations and settings are changed centrally and reach every screen within minutes, without an app update or a visit.</p><p><a class="card__link" href="/features">All features &rarr;</a></p></div>
   </div>
-</section>
+</div></section>
 
-<!-- ░░ ADD-ONS ░░ -->
-<section class="section" id="addons">
-  <div class="wrap">
-    <div class="section__head reveal">
-      <div class="section__eyebrow mono">Available on request</div>
-      <h2 class="section__title">More than a screen</h2>
-      <p class="section__lede">As part of installation, LiftLine can bring connectivity and safety hardware to the lift itself.</p>
-    </div>
-    <div class="addons">
-      <div class="addon reveal">
-        <div class="addon__glow"></div>
-        <span class="addon__pill">On request</span>
-        <div class="addon__icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a16 16 0 0 1 20 0"/><path d="M5 12a11 11 0 0 1 14 0"/><path d="M8.5 15.5a6 6 0 0 1 7 0"/><circle cx="12" cy="19" r="1"/></svg>
-        </div>
-        <h3>Lift Wi-Fi</h3>
-        <p>Extend reliable connectivity into the lift car and communal areas, so the display stays live and residents stay connected between floors.</p>
-      </div>
-      <div class="addon reveal">
-        <div class="addon__glow"></div>
-        <span class="addon__pill">On request</span>
-        <div class="addon__icon">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l13 0a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M18 10l3-2v8l-3-2"/><circle cx="9" cy="12" r="2.2"/></svg>
-        </div>
-        <h3>Lift CCTV</h3>
-        <p>Optional in-lift camera for resident safety and peace of mind, integrated cleanly with the display install.</p>
-      </div>
-    </div>
+<section class="section section--navy"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">How it works</p><h2>From survey to live screens</h2></div>
+  <div class="steps" style="--n:4">
+    <div class="step"><h3>We fit the screen</h3><p>A wall-mounted iPad goes in each lift car, with power and a network connection. Optional alarm box wired to the lift's alarm button by your lift contractor.</p></div>
+    <div class="step"><h3>Pair it remotely</h3><p>The screen shows a code; a manager types it into the console. Nothing is typed in the lift.</p></div>
+    <div class="step"><h3>Set up the estate</h3><p>Weather location, nearest station, bus stops, notices, adverts, emergency numbers and music, all in the console.</p></div>
+    <div class="step"><h3>It runs itself</h3><p>Content refreshes automatically, screens recover from dropped connections, and we are alerted if one goes offline.</p></div>
   </div>
-</section>
+</div></section>
 
-<!-- ░░ HOW IT WORKS ░░ -->
-<section class="section section--paper" id="how">
-  <div class="wrap">
-    <div class="section__head reveal">
-      <div class="section__eyebrow mono">Simple to roll out</div>
-      <h2 class="section__title">Live in a single visit</h2>
-    </div>
-    <div class="steps">
-      <div class="step reveal">
-        <div class="step__n">STEP 01</div>
-        <div class="step__bar"></div>
-        <h3>We install</h3>
-        <p>A wall-mounted iPad is fitted in the lift car and connected. No wiring projects, no disruption to residents.</p>
-      </div>
-      <div class="step reveal">
-        <div class="step__n">STEP 02</div>
-        <div class="step__bar"></div>
-        <h3>We configure</h3>
-        <p>Your building name, nearest station, local feeds and notices are set up centrally — and managed for you ongoing.</p>
-      </div>
-      <div class="step reveal">
-        <div class="step__n">STEP 03</div>
-        <div class="step__bar"></div>
-        <h3>You earn</h3>
-        <p>We bring local advertisers to your screens and share the revenue, helping offset building costs from day one.</p>
-      </div>
-    </div>
+<section class="section section--paper"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">Who it is for</p><h2>Built for the people who run residential buildings</h2></div>
+  <div class="grid grid--4">
+    <div class="card"><h3>Building owners</h3><p>A better resident experience in every lift, advertising space the building can earn from, and an extra way to call for help.</p></div>
+    <div class="card"><h3>Managing agents</h3><p>Every estate you manage in one console, with each client's buildings kept separate and their own managers given access.</p></div>
+    <div class="card"><h3>Estate managers</h3><p>Post a notice from your desk and see it in the lifts within minutes. No more paper notices taped to the wall.</p></div>
+    <div class="card"><h3>Lift maintenance companies</h3><p>Emergency calls straight to your line, photos with every press to trace false alarms, and alarm box health monitoring.</p></div>
   </div>
-</section>
-
-<!-- ░░ KEYWORD / EXPLAINER + INTERNAL LINKS ░░ -->
-<section class="section section--paper" id="what-it-is">
-  <div class="wrap">
-    <div class="section__head reveal">
-      <div class="section__eyebrow mono">Lift &amp; elevator screens</div>
-      <h2 class="section__title">Lift digital advertising screens and notice boards, in one</h2>
-      <p class="section__lede">LiftLine is a wall-mounted iPad fitted in your building's lift — part live digital notice board, part local advertising screen. Residents get genuinely useful information; the building gets a new revenue stream. It works the same whether you call it a lift screen or an elevator screen.</p>
-    </div>
-    <div class="features">
-      <div class="feature reveal">
-        <h3>Lift digital advertising screens</h3>
-        <p>Turn captive lift time into local advertising income, with vetted adverts and revenue shared back to the building.</p>
-        <p><a href="/lift-advertising-screens" style="color:#3ee0d6;font-weight:600">How lift advertising screens work →</a></p>
-      </div>
-      <div class="feature reveal">
-        <h3>Lift digital notice boards</h3>
-        <p>Replace paper notices with a live digital notice board — building announcements, news, Tube status, departures and weather, updated in seconds.</p>
-        <p><a href="/lift-noticeboard" style="color:#3ee0d6;font-weight:600">More on lift notice boards →</a></p>
-      </div>
-    </div>
+</div></section>
+<section class="section" id="faq"><div class="wrap narrow">
+  <h2>Frequently asked questions</h2>
+  <div class="faq"><details><summary>What is LiftLine?</summary><div class="faq__a"><p>LiftLine is a connected screen for the lifts of residential buildings, made by Thinking Fish Ltd in London. A wall-mounted iPad in the lift car shows live local information (news, weather, Tube status and departures) and the building's own notices, can carry adverts that earn income for the building, and doubles as a two-way emergency intercom that calls a nominated phone number over the internet. Everything is managed from a web console at app.myliftline.com.</p></div></details><details><summary>Who is LiftLine for?</summary><div class="faq__a"><p>LiftLine is for UK residential building owners and freeholders, managing agents, estate and building managers, and lift maintenance companies. One console handles many estates, so a managing agent can run every building it looks after from one login.</p></div></details><details><summary>Does LiftLine replace the lift's emergency phone or alarm?</summary><div class="faq__a"><p>No. LiftLine is an additional way for a passenger to call for help; it does not replace the lift's own alarm and emergency communication system, which must stay in place and be maintained by your lift contractor. LiftLine is not certified to BS EN 81-28 (the standard for remote alarms on lifts) and its call depends on the building's internet connection and power. Treat it as an extra layer alongside the existing alarm, not a substitute.</p></div></details><details><summary>How does the LiftLine emergency intercom work?</summary><div class="faq__a"><p>A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the iPad places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.</p></div></details><details><summary>What information does a LiftLine screen show?</summary><div class="faq__a"><p>A LiftLine screen rotates through live news headlines with a scrolling news ticker, local weather with a seven-day forecast, the status of London Underground, Overground, Elizabeth line and DLR lines, live departures from the nearest station, bus departures from chosen stops, and the building's own notices. The order of screens is set in the cloud and empty screens are skipped automatically.</p></div></details><details><summary>How do adverts work on LiftLine screens?</summary><div class="faq__a"><p>Adverts are full-screen images uploaded in the LiftLine console. Each advert has a start date, an optional end date and a choice of lifts. Screens show one advert per rotation, after the information screens and notices, and adverts take turns so no single advertiser takes over. Nothing about residents is tracked or shared with advertisers.</p></div></details><details><summary>Can LiftLine play background music in the lift?</summary><div class="faq__a"><p>Yes. Each estate can switch on background radio, choose a station from a list of UK radio stations managed centrally by LiftLine, and set the volume, the hours and the days it plays. Individual screens can be switched on or off. The music stops the instant the emergency button is pressed and resumes a few seconds after the emergency ends. Playing radio in communal areas normally requires the building to hold TheMusicLicence from PPL PRS.</p></div></details><details><summary>How is LiftLine installed?</summary><div class="faq__a"><p>A wall-mounted iPad is fitted in the lift car with power and a network connection (usually the building's Wi-Fi). The screen is then paired remotely: it shows a short code, and a manager types that code into the console. Nothing is typed on the screen itself. The alarm box, if used, is connected to the lift's alarm button by your lift contractor.</p></div></details><details><summary>How much does LiftLine cost?</summary><div class="faq__a"><p>Pricing depends on the number of lifts and which features you use. Book a demo or send an enquiry and we will quote for your building.</p></div></details></div>
+</div></section>
+<section class="section section--tight"><div class="wrap">
+  <div class="cta"><h2>See LiftLine in your building</h2><p>Book a 20-minute demo. We will show you the live screens, the console and the emergency call, and talk through installation for your lifts.</p>
+    <div class="btn-row"><a class="btn btn--light" href="/contact" data-enquiry>Book a demo</a><a class="btn btn--onnavy" href="mailto:hello@liftline.co.uk">hello@liftline.co.uk</a></div>
   </div>
-</section>
+</div></section>
 
-<!-- ░░ FAQ ░░ -->
-<section class="section" id="faq">
+</main>
+<footer class="site-footer">
   <div class="wrap">
-    <div class="section__head reveal">
-      <div class="section__eyebrow mono">Questions</div>
-      <h2 class="section__title">Lift screens &amp; notice boards — FAQs</h2>
-    </div>
-    <div class="faq">
-      <details class="faq__item reveal" open><summary>What is a lift digital advertising screen?</summary><p>A wall-mounted display fitted inside a building's lift (or elevator) that shows useful resident content — news, Tube status, weather — alongside full-screen adverts from vetted local businesses, turning lift journeys into advertising airtime. <a href="/lift-advertising-screens">Read more</a>.</p></details>
-      <details class="faq__item reveal"><summary>What is a lift digital notice board?</summary><p>A live screen in the lift that replaces paper notices — building announcements, maintenance, safety guidance and new Wi-Fi details, plus news, transport and weather, all updated remotely in seconds. <a href="/lift-noticeboard">Read more</a>.</p></details>
-      <details class="faq__item reveal"><summary>Does it cost the building money?</summary><p>It's designed to pay for itself. LiftLine sells the advertising slots to vetted local businesses and shares the revenue with the building, helping offset service charges.</p></details>
-      <details class="faq__item reveal"><summary>How is it installed?</summary><p>In a single visit. A wall-mounted iPad is fitted in the lift car and connected — no wiring projects and no disruption to residents. Lift Wi-Fi and CCTV are available on request.</p></details>
-      <details class="faq__item reveal"><summary>Do you cover elevators as well as lifts?</summary><p>Yes — "lift" (UK) and "elevator" are the same thing. LiftLine works in residential and commercial building lifts of either name.</p></details>
-    </div>
-  </div>
-</section>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    { "@type": "Question", "name": "What is a lift digital advertising screen?", "acceptedAnswer": { "@type": "Answer", "text": "A wall-mounted display fitted inside a building's lift or elevator that shows useful resident content — news, Tube status, weather — alongside full-screen adverts from vetted local businesses, turning lift journeys into advertising airtime." } },
-    { "@type": "Question", "name": "What is a lift digital notice board?", "acceptedAnswer": { "@type": "Answer", "text": "A live screen in the lift that replaces paper notices — building announcements, maintenance, safety guidance and new Wi-Fi details, plus news, transport and weather, all updated remotely in seconds." } },
-    { "@type": "Question", "name": "Does a LiftLine screen cost the building money?", "acceptedAnswer": { "@type": "Answer", "text": "It is designed to pay for itself. LiftLine sells the advertising slots to vetted local businesses and shares the revenue with the building, helping offset service charges." } },
-    { "@type": "Question", "name": "How is LiftLine installed?", "acceptedAnswer": { "@type": "Answer", "text": "In a single visit. A wall-mounted iPad is fitted in the lift car and connected — no wiring projects and no disruption to residents. Lift Wi-Fi and CCTV are available on request." } },
-    { "@type": "Question", "name": "Do you cover elevators as well as lifts?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — lift (UK) and elevator are the same thing. LiftLine works in residential and commercial building lifts of either name." } }
-  ]
-}
-</script>
-
-<!-- ░░ CTA ░░ -->
-<section class="section" id="contact">
-  <div class="wrap">
-    <div class="cta reveal">
-      <div class="cta__inner">
-        <h2>Bring LiftLine to your building</h2>
-        <p>Book a 20-minute demo and we'll show you the live screens, the advertising model, and what installation looks like for your lifts.</p>
-        <div class="cta__row">
-          <a class="btn btn--primary btn--lg" href="#contact" data-enquiry>Book a demo</a>
-          <a class="btn btn--ghost btn--lg" href="mailto:hello@liftline.co.uk">hello@liftline.co.uk</a>
-        </div>
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="/assets/liftline-logo.png" alt="LiftLine" width="580" height="180" decoding="async">
+        <p style="margin-top:14px">Connected screens for the lifts of UK residential buildings: information, advertising income and a two-way emergency intercom.</p>
+        <p><a href="mailto:hello@liftline.co.uk">hello@liftline.co.uk</a><br><a href="tel:+442071002222">020 7100 2222</a></p>
       </div>
+      <div><h2>Product</h2><ul>
+        <li><a href="/digital-information-screen">Digital information screen</a></li>
+        <li><a href="/lift-advertising-screens">Lift advertising</a></li>
+        <li><a href="/lift-emergency-intercom">Emergency intercom</a></li>
+        <li><a href="/features">All features</a></li>
+      </ul></div>
+      <div><h2>Features</h2><ul>
+        <li><a href="/features/notices">Building notices</a></li>
+        <li><a href="/features/music">Background music</a></li>
+        <li><a href="/features/alarm-button">Lift alarm button link</a></li>
+        <li><a href="/features/console">Management console</a></li>
+        <li><a href="/features/hardware">Screens and hardware</a></li>
+      </ul></div>
+      <div><h2>Company</h2><ul>
+        <li><a href="/contact">Contact</a></li>
+        <li><a href="/faq">FAQ</a></li>
+        <li><a href="/support">Support</a></li>
+        <li><a href="/privacy">Privacy</a></li>
+        <li><a href="https://app.myliftline.com/" rel="noopener">Console sign-in</a></li>
+      </ul></div>
     </div>
-  </div>
-</section>
-
-<!-- ░░ FOOTER ░░ -->
-<footer class="footer">
-  <div class="footer__inner">
-    <div class="footer__brand">
-      <img src="/assets/liftline-logo.png" alt="LiftLine" width="580" height="180" decoding="async">
-    </div>
-    <div class="footer__links">
-      <a href="#features">Features</a>
-      <a href="#screens">Screens</a>
-      <a href="#revenue">Advertising</a>
-      <a href="#addons">Wi-Fi &amp; CCTV</a>
-      <a href="#contact" data-enquiry>Contact</a>
-    </div>
-    <div class="footer__copy">© 2026 LiftLine, a trading name of Thinking Fish Ltd. The modern building noticeboard for residential lifts. Live data shown is illustrative.</div>
+    <div class="footer__legal">&copy; 2026 LiftLine is a trading name of Thinking Fish Ltd, registered in England &amp; Wales, company number 03637036. Registered office: 4.01 The Tea Building, 56 Shoreditch High Street, London E1 6JJ. Screen images are illustrations.</div>
   </div>
 </footer>
-
-<!-- ░░ ENQUIRY MODAL ░░ -->
 <div class="modal" id="enquiry" hidden>
   <div class="modal__overlay" data-close></div>
   <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="enq-title">
-    <button class="modal__x" type="button" data-close aria-label="Close">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
-    </button>
-    <div class="modal__head">
-      <div class="section__eyebrow mono">Book a demo</div>
-      <h2 id="enq-title" class="modal__title">Let's get LiftLine in your building</h2>
-      <p class="modal__sub">Tell us a little about your building and we'll be in touch to arrange a 20-minute demo.</p>
-    </div>
-    <form class="enq" id="enq-form" novalidate>
-      <label class="enq__field">
-        <span class="enq__label">Name</span>
-        <input class="enq__input" name="name" type="text" autocomplete="name" required placeholder="Your full name" />
-      </label>
-      <div class="enq__row">
-        <label class="enq__field">
-          <span class="enq__label">Email</span>
-          <input class="enq__input" name="email" type="email" autocomplete="email" required placeholder="you@company.com" />
-        </label>
-        <label class="enq__field">
-          <span class="enq__label">Phone number</span>
-          <input class="enq__input" name="phone" type="tel" autocomplete="tel" placeholder="07700 900000" />
-        </label>
-      </div>
-      <label class="enq__field">
-        <span class="enq__label">Enquiry details</span>
-        <textarea class="enq__input enq__textarea" name="details" rows="4" placeholder="How many lifts, building type, and anything else we should know."></textarea>
-      </label>
-      <button class="btn btn--primary btn--lg enq__submit" type="submit">Send enquiry</button>
-      <p class="enq__note">We'll only use your details to respond to your enquiry.</p>
-    </form>
-    <div class="enq__success" id="enq-success" hidden>
-      <div class="enq__success-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
-      </div>
-      <h3>Thank you — enquiry received.</h3>
-      <p>We'll be in touch shortly to arrange your demo.</p>
-      <button class="btn btn--dark" type="button" data-close>Close</button>
-    </div>
+    <button class="modal__x" type="button" data-close aria-label="Close">&times;</button>
+    <p class="eyebrow">Book a demo</p>
+    <h2 id="enq-title">Bring LiftLine to your building</h2>
+    <p class="muted">Tell us a little about your building and we will arrange a 20-minute demo.</p>
+    <form class="form" data-enquiry-form novalidate>
+  <div class="form__row">
+    <label class="field"><span>Name</span><input name="name" type="text" autocomplete="name" required maxlength="80"></label>
+    <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+  </div>
+  <div class="form__row">
+    <label class="field"><span>Phone (optional)</span><input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+    <label class="field"><span>Building or company (optional)</span><input name="building" type="text" autocomplete="organization" maxlength="120"></label>
+  </div>
+  <label class="field"><span>Most interested in</span><select name="interest"><option value="" selected>Choose one (optional)</option><option value="Digital information screen">Digital information screen</option><option value="Advertising income">Advertising income</option><option value="Emergency intercom">Emergency intercom</option><option value="Background music">Background music</option><option value="Alarm button link">Alarm button link</option><option value="Everything">Everything</option></select></label>
+  <label class="field"><span>Anything we should know?</span><textarea name="details" rows="4" maxlength="1800" placeholder="How many buildings and lifts, and what you would like the screens to do."></textarea></label>
+  <button class="btn btn--primary" type="submit">Send enquiry</button>
+  <p class="form__note">We use your details only to reply to your enquiry. See our <a href="/privacy">privacy notice</a>.</p>
+</form>
+<div class="form__ok" data-ok hidden role="status"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Thank you, your enquiry has arrived.</h3><p>We will be in touch shortly to arrange a demo.</p></div>
   </div>
 </div>
-
-<script src="liftline-screens.js"></script>
-<script src="marketing.js"></script>
-
+<script src="/site.js" defer></script>
 </body>
 </html>

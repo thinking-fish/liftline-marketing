@@ -1,0 +1,76 @@
+/* LiftLine site: enquiry modal + enquiry forms. No framework; ~2 KB.
+   Every form[data-enquiry-form] posts JSON to the Worker's POST /contact,
+   which forwards it to Telegram (see worker.js). */
+(function () {
+  var modal = document.getElementById("enquiry");
+  var lastFocus = null;
+
+  function openModal(e) {
+    if (!modal) return;
+    if (e) e.preventDefault();
+    lastFocus = document.activeElement;
+    var topic = e && e.currentTarget && e.currentTarget.getAttribute("data-topic");
+    var sel = modal.querySelector("select[name=interest]");
+    if (topic && sel) sel.value = topic;
+    modal.hidden = false;
+    document.body.style.overflow = "hidden";
+    var first = modal.querySelector("input");
+    if (first) setTimeout(function () { first.focus(); }, 50);
+  }
+  function closeModal() {
+    if (!modal) return;
+    modal.hidden = true;
+    document.body.style.overflow = "";
+    var f = modal.querySelector("form");
+    var ok = modal.querySelector("[data-ok]");
+    if (f) { f.hidden = false; f.reset(); }
+    if (ok) ok.hidden = true;
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  document.querySelectorAll("[data-enquiry]").forEach(function (a) {
+    a.addEventListener("click", openModal);
+  });
+  if (modal) {
+    modal.querySelectorAll("[data-close]").forEach(function (el) { el.addEventListener("click", closeModal); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !modal.hidden) closeModal(); });
+  }
+
+  document.querySelectorAll("form[data-enquiry-form]").forEach(function (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!form.reportValidity()) return;
+      var fd = new FormData(form);
+      var details = (fd.get("details") || "").toString().trim();
+      var interest = (fd.get("interest") || "").toString();
+      var lines = [];
+      if (interest) lines.push("Interested in: " + interest);
+      lines.push(details || "(no details supplied)");
+      lines.push("", "Sent from: " + location.pathname);
+      var payload = {
+        name: fd.get("name"),
+        email: fd.get("email"),
+        phone: fd.get("phone") || "",
+        building: fd.get("building") || "",
+        message: lines.join("\n").slice(0, 2000)
+      };
+      var btn = form.querySelector("button[type=submit]");
+      if (btn) { btn.disabled = true; btn.textContent = "Sending…"; }
+      fetch("/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) })
+        .then(function (r) { return r.ok; }, function () { return false; })
+        .then(function (ok) {
+          if (btn) { btn.disabled = false; btn.textContent = "Send enquiry"; }
+          var err = form.querySelector(".form__err");
+          if (ok) {
+            form.hidden = true;
+            var done = form.parentNode.querySelector("[data-ok]");
+            if (done) done.hidden = false;
+            if (err) err.remove();
+          } else {
+            if (!err) { err = document.createElement("p"); err.className = "form__err"; err.setAttribute("role", "alert"); form.prepend(err); }
+            err.textContent = "Sorry, that did not send. Please email hello@liftline.co.uk instead.";
+          }
+        });
+    });
+  });
+})();
