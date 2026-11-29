@@ -79,6 +79,19 @@ Yes, as optional extras. Alongside the LiftLine screen we can bring Wi-Fi covera
 ### How much does LiftLine cost?
 Pricing available on request. It depends on the number of lifts and which features you use, so book a demo or send an enquiry and we will quote for your building.
 
+## Guides
+
+- [What to do about your lift emergency phone line when the analogue line is switched off](https://myliftline.com/guides/lift-emergency-phone-line-analogue-switch-off): The UK's analogue phone network is being retired. What that means for the emergency phone in your lift, the options for keeping it working, and how to choose between them.
+- [Why lift GSM and 4G autodiallers lose signal, and what to check](https://myliftline.com/guides/lift-gsm-autodialler-signal-problems): Mobile-network lift autodiallers often struggle with signal inside lift cars and shafts. Why it happens, how to test it properly, and what to do if the signal is not good enough.
+- [How to tell if your lift's emergency phone actually works: testing and monitoring](https://myliftline.com/guides/how-to-test-lift-emergency-phone): A practical checklist for testing a lift emergency phone or intercom from inside the car, keeping numbers and records up to date, and making sure failures are reported automatically.
+- [How to communicate building notices to residents: lifts, noticeboards or email?](https://myliftline.com/guides/communicating-building-notices-to-residents): Comparing paper noticeboards, email, apps and lift screens for building notices, and how to make sure residents actually see maintenance, safety and community messages.
+- [How residential buildings can earn income from lift advertising](https://myliftline.com/guides/residential-lift-advertising-income): How lift advertising works in residential buildings, the two common ways to sell it, what makes it worth paying for, and how to keep it respectful to residents.
+- [Digital screens in residential lifts: power, connectivity, mounting and management](https://myliftline.com/guides/digital-screens-in-residential-lifts): What to think about before fitting digital screens in residential lifts: power, network connection, mounting, content, remote management, resilience and who looks after them.
+- [Reducing false alarms from lift emergency buttons](https://myliftline.com/guides/reducing-false-alarms-lift-emergency-buttons): Why lift emergency buttons are pressed by mistake, what false alarms cost, and practical ways to reduce them: spoken guidance, confirm or hold to call, automatic cancel, photos and signage.
+- [Background music in communal areas and lifts: licensing and practicalities](https://myliftline.com/guides/background-music-communal-areas-lifts): Playing radio or music in lifts, lobbies and communal areas of residential buildings: music licences, choosing stations, volume and hours, and making sure music never gets in the way of an emergency.
+
+Full text of the key pages and every guide: https://myliftline.com/llms-full.txt
+
 ## Contact
 
 - Website: https://myliftline.com/

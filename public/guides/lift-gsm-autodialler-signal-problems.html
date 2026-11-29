@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why lift GSM and 4G autodiallers lose signal (and what to check)</title>
+<meta name="description" content="Mobile-network lift autodiallers often struggle with signal inside lift cars and shafts. Why it happens, how to test it properly, and what to do if the signal is not good enough.">
+<link rel="canonical" href="https://myliftline.com/guides/lift-gsm-autodialler-signal-problems">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="theme-color" content="#0A1929">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="LiftLine">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Why lift GSM and 4G autodiallers lose signal (and what to check)">
+<meta property="og:description" content="Mobile-network lift autodiallers often struggle with signal inside lift cars and shafts. Why it happens, how to test it properly, and what to do if the signal is not good enough.">
+<meta property="og:url" content="https://myliftline.com/guides/lift-gsm-autodialler-signal-problems">
+<meta property="og:image" content="https://myliftline.com/assets/og/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Why lift GSM and 4G autodiallers lose signal (and what to check)">
+<meta name="twitter:description" content="Mobile-network lift autodiallers often struggle with signal inside lift cars and shafts. Why it happens, how to test it properly, and what to do if the signal is not good enough.">
+<meta name="twitter:image" content="https://myliftline.com/assets/og/og-default.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<script>window.LL_ADS={"id": "", "conv": {"form": "", "phone": "", "email": ""}, "early": false, "days": 182};window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});gtag('set','ads_data_redaction',true);(function(){var c=null;try{var r=JSON.parse(localStorage.getItem('ll_consent')||'null');if(r&&r.t&&Date.now()-r.t<LL_ADS.days*864e5)c=r.v;}catch(e){}window.LL_CONSENT=c;if(c==='granted'){gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});gtag('set','ads_data_redaction',false);}window.llLoadGtag=function(){var A=window.LL_ADS;if(!A.id||window.llGtagLoaded)return;window.llGtagLoaded=1;var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(A.id);document.head.appendChild(s);gtag('js',new Date());gtag('config',A.id);};if(LL_ADS.id&&(c==='granted'||LL_ADS.early))llLoadGtag();})();</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://myliftline.com/#org",
+   "name": "LiftLine",
+   "legalName": "Thinking Fish Ltd",
+   "url": "https://myliftline.com/",
+   "logo": "https://myliftline.com/assets/liftline-logo-dark.png",
+   "email": "hello@myliftline.com",
+   "telephone": "+442071002222",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "Companies House number",
+    "value": "03637036"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4.01 The Tea Building, 56 Shoreditch High Street",
+    "addressLocality": "London",
+    "postalCode": "E1 6JJ",
+    "addressCountry": "GB"
+   },
+   "areaServed": "GB",
+   "description": "LiftLine makes connected screens for the lifts of UK residential buildings: a digital information screen, lift advertising and a two-way emergency intercom over the internet, managed from one web console."
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://myliftline.com/#website",
+   "url": "https://myliftline.com/",
+   "name": "LiftLine",
+   "inLanguage": "en-GB",
+   "publisher": {
+    "@id": "https://myliftline.com/#org"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://myliftline.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://myliftline.com/guides"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Why lift GSM and 4G autodiallers lose signal, and what to check",
+     "item": "https://myliftline.com/guides/lift-gsm-autodialler-signal-problems"
+    }
+   ]
+  },
+  {
+   "@type": "Article",
+   "@id": "https://myliftline.com/guides/lift-gsm-autodialler-signal-problems#article",
+   "headline": "Why lift GSM and 4G autodiallers lose signal, and what to check",
+   "description": "Mobile-network lift autodiallers often struggle with signal inside lift cars and shafts. Why it happens, how to test it properly, and what to do if the signal is not good enough.",
+   "author": {
+    "@type": "Organization",
+    "name": "LiftLine",
+    "url": "https://myliftline.com/"
+   },
+   "publisher": {
+    "@id": "https://myliftline.com/#org"
+   },
+   "datePublished": "2026-11-29",
+   "dateModified": "2026-11-29",
+   "mainEntityOfPage": "https://myliftline.com/guides/lift-gsm-autodialler-signal-problems",
+   "inLanguage": "en-GB",
+   "image": "https://myliftline.com/assets/og/og-default.jpg",
+   "wordCount": 997,
+   "isPartOf": {
+    "@id": "https://myliftline.com/guides#hub"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why does my lift GSM autodialler have poor signal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Lift cars are usually steel and shafts are concrete or masonry, both of which weaken mobile signal. Signal also varies by floor, by network and over time, and depends heavily on where the dialler's antenna is mounted."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I test a lift GSM autodialler?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Press the emergency button from inside the lift car on several floors, including the top and bottom, at different times of day. Check the call connects, is clear enough to understand, reaches the right person, and that they can tell which building and lift it came from. Record every test."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a GSM lift dialler stop working without anyone noticing?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Expired SIM contracts, deactivated pay-as-you-go SIMs, failed batteries, changed numbers and retired network services can all stop a dialler working with no visible sign in the lift, unless the system is monitored."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there an alternative to a GSM autodialler in a lift?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. An intercom that runs over the building's internet connection, such as LiftLine, does not depend on mobile signal in the shaft. LiftLine's screens and alarm boxes are also monitored around the clock."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__in">
+    <a class="brand" href="/" aria-label="LiftLine home"><img src="/assets/liftline-logo-dark.png" alt="LiftLine" width="580" height="180"></a>
+    <nav class="nav" aria-label="Main"><a href="/digital-information-screen">Information screen</a><a href="/lift-advertising-screens">Advertising</a><a href="/lift-emergency-intercom">Emergency intercom</a><a href="/features">All features</a><a href="/guides">Guides</a><a href="/faq">FAQ</a>
+      <span class="nav__cta"><a class="btn btn--ghost btn--sm" href="https://app.myliftline.com/" rel="noopener">Sign in</a><a class="btn btn--primary btn--sm" href="/contact" data-enquiry>Book a demo</a></span>
+    </nav>
+    <details class="menu"><summary aria-label="Open menu">Menu</summary>
+      <div class="menu__panel"><a href="/digital-information-screen">Information screen</a><a href="/lift-advertising-screens">Advertising</a><a href="/lift-emergency-intercom">Emergency intercom</a><a href="/features">All features</a><a href="/guides">Guides</a><a href="/faq">FAQ</a><a href="/contact">Contact</a><a href="https://app.myliftline.com/" rel="noopener">Sign in to the console</a><a class="btn btn--primary" href="/contact" data-enquiry>Book a demo</a></div>
+    </details>
+  </div>
+</header>
+<main id="main">
+<nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/guides">Guides</a></li><li aria-current="page">Why lift GSM and 4G autodiallers lose signal, and what to check</li></ol></nav>
+<article>
+<header class="section section--tight"><div class="wrap narrow">
+  <p class="eyebrow">Guide</p>
+  <h1 class="guide__h1">Why lift GSM and 4G autodiallers lose signal, and what to check</h1>
+  <p class="muted small">By LiftLine · Updated <time datetime="2026-11-29">29 November 2026</time> · 5 min read</p>
+  <div class="answer"><p class="answer__label">Short answer</p><p>A GSM or 4G autodialler needs a usable mobile signal where its antenna is, and lift shafts are one of the hardest places in a building to get one: steel cars, concrete shafts, basements and tall buildings all weaken or block signal. Test a mobile autodialler with real calls from inside the car on several floors, check where its antenna is, keep an eye on its SIM and battery, and make sure someone is told when it cannot connect.</p></div>
+  <h2 class="h-small">Key points</h2>
+  <ul class="checks"><li>Lift cars are metal boxes in concrete shafts: mobile signal there is often weak or absent.</li><li>Signal varies by floor, network and time; one good test call proves little.</li><li>Antenna position matters more than the dialler itself.</li><li>SIM contracts, credit and network changes can silently break a dialler.</li><li>Without monitoring, a dialler that has lost signal is found only in an emergency.</li></ul>
+</div></header>
+<div class="section section--tight" style="padding-top:0"><div class="wrap narrow prose guide"><h2>Why lifts are hard places for mobile signal</h2>
+<p>Mobile signal is radio, and radio is weakened by the materials a lift is made from. The lift car is usually steel, the shaft is concrete or masonry, and the machinery may sit in a basement or a roof-top motor room surrounded by more concrete. In a tall building the signal at the top of the shaft can be very different from the signal at the bottom, and the car itself moves through those differences all day.</p>
+<p>Signal also depends on the network. A building can have good coverage on one network and poor coverage on another, and coverage can change when a nearby mast is altered, when new buildings go up around you, or when networks retire older services. Mobile networks are retiring older 2G and 3G services over time, so a dialler that only supports those may need replacing.</p>
+<p>None of this means a mobile autodialler cannot work. It means you cannot assume it works because it was fine on the day it was installed.</p>
+<h2>Where the antenna is matters</h2>
+<p>A mobile autodialler connects wherever its antenna is, not wherever the emergency button is. Ask your lift contractor where the antenna for each lift sits: on top of the car, in the shaft, in the motor room, or outside the building on a cable. An antenna mounted where signal is good can make an otherwise unreliable installation workable; one left inside a steel enclosure in a basement will struggle.</p>
+<h2>How to test it properly</h2>
+<ul>
+<li><strong>Test from inside the car.</strong> Press the emergency button as a passenger would, not from a test switch in the motor room.</li>
+<li><strong>Test on several floors.</strong> Include the lowest and highest floors and any floor where the car tends to park.</li>
+<li><strong>Test at different times.</strong> Mobile networks are busier at some times of day than others.</li>
+<li><strong>Listen to the call quality.</strong> A call that connects but is too broken to understand is not a working call.</li>
+<li><strong>Check who answered.</strong> Confirm the call reached the right person, and that they could tell which building and which lift it came from.</li>
+<li><strong>Write it down.</strong> Keep a dated record of every test and its result for each lift.</li>
+</ul>
+<p>Your lift maintenance contractor and insurer can advise how often your lifts' emergency communication should be tested.</p>
+<h2>The quieter ways a mobile dialler stops working</h2>
+<p>Signal is not the only risk. A mobile autodialler can stop working because its SIM contract has ended, a pay-as-you-go SIM has run out of credit or been deactivated for lack of use, the number it calls has changed, its backup battery has failed, or the network it uses has switched off an older service. Many of these happen without any visible sign in the lift.</p>
+<p>Keep a register of every SIM: the network, who pays for it, the contract end date, and the number it calls. Put the renewal dates in someone's diary, not just the contractor's.</p>
+<h2>What to do if the signal is not good enough</h2>
+<p>If testing shows weak or unreliable signal, the options include moving the antenna, trying a different network, fitting an external antenna, or using a connection that does not depend on mobile signal in the shaft at all. An intercom that runs over the building's internet connection, such as <a href="/lift-emergency-intercom">LiftLine's emergency intercom</a>, avoids the mobile-signal question entirely by using the building's broadband or Wi-Fi to the lift instead, so the practical check becomes whether the lift car has a reliable network connection.</p>
+<h2>Monitoring, not just installing</h2>
+<p>Whatever technology you use, ask what happens when it stops working. Does anyone get told, and how quickly? A system that reports its own faults turns a hidden risk into a maintenance task. LiftLine screens report in regularly and the LiftLine team is alerted automatically when one stops reporting; alarm boxes send a heartbeat every few seconds and are reported if lost. See <a href="/guides/how-to-test-lift-emergency-phone">how to tell if your lift's emergency phone actually works</a> for a fuller checklist.</p>
+</div></div>
+</article>
+<section class="section section--tight" id="faq"><div class="wrap narrow"><h2>Questions and answers</h2><div class="faq"><details><summary>Why does my lift GSM autodialler have poor signal?</summary><div class="faq__a"><p>Lift cars are usually steel and shafts are concrete or masonry, both of which weaken mobile signal. Signal also varies by floor, by network and over time, and depends heavily on where the dialler&#x27;s antenna is mounted.</p></div></details><details><summary>How do I test a lift GSM autodialler?</summary><div class="faq__a"><p>Press the emergency button from inside the lift car on several floors, including the top and bottom, at different times of day. Check the call connects, is clear enough to understand, reaches the right person, and that they can tell which building and lift it came from. Record every test.</p></div></details><details><summary>Can a GSM lift dialler stop working without anyone noticing?</summary><div class="faq__a"><p>Yes. Expired SIM contracts, deactivated pay-as-you-go SIMs, failed batteries, changed numbers and retired network services can all stop a dialler working with no visible sign in the lift, unless the system is monitored.</p></div></details><details><summary>Is there an alternative to a GSM autodialler in a lift?</summary><div class="faq__a"><p>Yes. An intercom that runs over the building&#x27;s internet connection, such as LiftLine, does not depend on mobile signal in the shaft. LiftLine&#x27;s screens and alarm boxes are also monitored around the clock.</p></div></details></div></div></section>
+<section class="section section--tight"><div class="wrap narrow">
+  <div class="card"><h2 class="h-small" style="margin-bottom:10px">Related</h2><ul><li><a href="/lift-emergency-intercom">LiftLine emergency intercom</a></li><li><a href="/guides/lift-emergency-phone-line-analogue-switch-off">The analogue switch-off and your lift phone line</a></li><li><a href="/guides/how-to-test-lift-emergency-phone">How to test your lift's emergency phone</a></li><li><a href="/guides">All guides</a></li></ul></div>
+</div></section>
+<section class="section section--tight"><div class="wrap">
+  <div class="cta"><h2>Want to see how LiftLine handles this?</h2><p>Book a 20-minute demo and we will show you the screens, the console and the emergency intercom, and talk through your buildings.</p>
+    <div class="btn-row"><a class="btn btn--light" href="/contact" data-enquiry>Book a demo</a><a class="btn btn--onnavy" href="mailto:hello@myliftline.com">hello@myliftline.com</a></div>
+  </div>
+</div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="/assets/liftline-logo.png" alt="LiftLine" width="580" height="180" decoding="async">
+        <p style="margin-top:14px">Connected screens for the lifts of UK residential buildings: information, advertising income and a two-way emergency intercom.</p>
+        <p><a href="mailto:hello@myliftline.com">hello@myliftline.com</a><br><a href="tel:+442071002222">020 7100 2222</a></p>
+      </div>
+      <div><h2>Product</h2><ul>
+        <li><a href="/digital-information-screen">Digital information screen</a></li>
+        <li><a href="/lift-advertising-screens">Lift advertising</a></li>
+        <li><a href="/lift-emergency-intercom">Emergency intercom</a></li>
+        <li><a href="/features">All features</a></li>
+      </ul></div>
+      <div><h2>Features</h2><ul>
+        <li><a href="/features/notices">Building notices</a></li>
+        <li><a href="/features/music">Background music</a></li>
+        <li><a href="/features/alarm-button">Lift alarm button link</a></li>
+        <li><a href="/features/console">Management console</a></li>
+        <li><a href="/features/hardware">Screens and hardware</a></li>
+      </ul></div>
+      <div><h2>Company</h2><ul>
+        <li><a href="/contact">Contact</a></li>
+        <li><a href="/guides">Guides</a></li>
+        <li><a href="/faq">FAQ</a></li>
+        <li><a href="/support">Support</a></li>
+        <li><a href="/privacy">Privacy</a></li>
+        <li><a href="https://app.myliftline.com/" rel="noopener">Console sign-in</a></li>
+        <li><button type="button" class="linkbtn" data-cookie-settings>Cookie settings</button></li>
+      </ul></div>
+    </div>
+    <div class="footer__legal">&copy; 2026 LiftLine is a trading name of Thinking Fish Ltd, registered in England &amp; Wales, company number 03637036. Registered office: 4.01 The Tea Building, 56 Shoreditch High Street, London E1 6JJ. Screen images are illustrations.</div>
+  </div>
+</footer>
+<div class="modal" id="enquiry" hidden>
+  <div class="modal__overlay" data-close></div>
+  <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="enq-title">
+    <button class="modal__x" type="button" data-close aria-label="Close">&times;</button>
+    <p class="eyebrow">Book a demo</p>
+    <h2 id="enq-title">Bring LiftLine to your building</h2>
+    <p class="muted">Tell us a little about your building and we will arrange a 20-minute demo.</p>
+    <form class="form" data-enquiry-form novalidate>
+  <div class="form__row">
+    <label class="field"><span>Name</span><input name="name" type="text" autocomplete="name" required maxlength="80"></label>
+    <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+  </div>
+  <div class="form__row">
+    <label class="field"><span>Phone (optional)</span><input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+    <label class="field"><span>Building or company (optional)</span><input name="building" type="text" autocomplete="organization" maxlength="120"></label>
+  </div>
+  <label class="field"><span>Most interested in</span><select name="interest"><option value="" selected>Choose one (optional)</option><option value="Digital information screen">Digital information screen</option><option value="Advertising income">Advertising income</option><option value="Emergency intercom">Emergency intercom</option><option value="Background music">Background music</option><option value="Alarm button link">Alarm button link</option><option value="Everything">Everything</option></select></label>
+  <label class="field"><span>Anything we should know?</span><textarea name="details" rows="4" maxlength="1800" placeholder="How many buildings and lifts, and what you would like the screens to do."></textarea></label>
+  <button class="btn btn--primary" type="submit">Send enquiry</button>
+  <p class="form__note">We use your details only to reply to your enquiry. See our <a href="/privacy">privacy notice</a>.</p>
+</form>
+<div class="form__ok" data-ok hidden role="status"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Thank you, your enquiry has arrived.</h3><p>We will be in touch shortly to arrange a demo.</p></div>
+  </div>
+</div>
+<div class="cookie" id="cookie" role="region" aria-labelledby="cookie-title" aria-describedby="cookie-text" hidden>
+  <p class="cookie__title" id="cookie-title">Cookies</p>
+  <p class="cookie__text" id="cookie-text">We would like to use cookies to measure whether our Google adverts bring people to this site. Nothing is set unless you accept. <a href="/privacy#cookies">Privacy notice</a></p>
+  <div class="cookie__btns"><button type="button" class="cookie__btn" data-consent="denied">Reject</button><button type="button" class="cookie__btn" data-consent="granted">Accept</button></div>
+</div>
+<script src="/site.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "8c70d5efa7494b6aa4f6fd979276fe50"}'></script>
+</body>
+</html>

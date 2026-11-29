@@ -48,6 +48,8 @@ GOOGLE_ADS_CONVERSIONS = {
 # all consent denied, sending cookieless pings until they accept.
 GOOGLE_TAG_BEFORE_CONSENT = False
 CONSENT_DAYS = 182  # remember the choice for about 6 months
+# IndexNow (Bing, and search engines that share it): key file served at /<key>.txt
+INDEXNOW_KEY = "bbc97409ea17f9cc77f72f1620e70807"
 # Cloudflare Web Analytics (cookieless page-view stats). Empty = no beacon.
 CF_ANALYTICS_TOKEN = "8c70d5efa7494b6aa4f6fd979276fe50"
 
@@ -197,6 +199,7 @@ NAV = [
     ("/lift-advertising-screens", "Advertising"),
     ("/lift-emergency-intercom", "Emergency intercom"),
     ("/features", "All features"),
+    ("/guides", "Guides"),
     ("/faq", "FAQ"),
 ]
 
@@ -243,6 +246,7 @@ FOOTER = f'''<footer class="site-footer">
       </ul></div>
       <div><h2>Company</h2><ul>
         <li><a href="/contact">Contact</a></li>
+        <li><a href="/guides">Guides</a></li>
         <li><a href="/faq">FAQ</a></li>
         <li><a href="/support">Support</a></li>
         <li><a href="/privacy">Privacy</a></li>
@@ -1200,20 +1204,91 @@ page("/404", "Page not found | LiftLine", "That page does not exist on myliftlin
 <div class="btn-row"><a class="btn btn--primary" href="/">Back to home</a></div></div></section>''',
      out="404.html", noindex=True)
 
+
+# ═══════════════════════════════ GUIDES ═══════════════════════════════
+import sys as _sys
+_sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from guides import GUIDES  # noqa: E402
+
+
+def faq_pairs_block(pairs, heading="Questions and answers"):
+    items = "".join(f'<details><summary>{html.escape(q)}</summary><div class="faq__a"><p>{html.escape(a)}</p></div></details>' for q, a in pairs)
+    ld = {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in pairs]}
+    return f'<section class="section section--tight" id="faq"><div class="wrap narrow"><h2>{heading}</h2><div class="faq">{items}</div></div></section>', ld
+
+
+def _words(h):
+    import re as _re
+    return len(_re.sub(r"<[^>]+>", " ", h).split())
+
+
+def nice_date(iso):
+    import datetime as _dt
+    return _dt.date.fromisoformat(iso).strftime("%-d %B %Y")
+
+
+for g in GUIDES:
+    P = f"/guides/{g['slug']}"
+    bc_html, bc_ld = breadcrumbs([("/", "Home"), ("/guides", "Guides"), (P, html.escape(g["h1"]))])
+    sections = "".join(f"<h2>{h}</h2>{b}" for h, b in g["sections"])
+    words = _words(g["summary"]) + sum(_words(x) for x in g["points"]) + _words(sections) + sum(_words(q) + _words(a) for q, a in g["faq"])
+    g["words"] = words
+    mins = max(3, round(words / 220))
+    fh, fl = faq_pairs_block(g["faq"])
+    rel = "".join(f'<li><a href="{h}">{t}</a></li>' for h, t in g["related"])
+    pub = g.get("published", "2026-11-29"); mod = g.get("modified", pub)
+    body = f"""{bc_html}
+<article>
+<header class="section section--tight"><div class="wrap narrow">
+  <p class="eyebrow">Guide</p>
+  <h1 class="guide__h1">{html.escape(g["h1"])}</h1>
+  <p class="muted small">By LiftLine · Updated <time datetime="{mod}">{nice_date(mod)}</time> · {mins} min read</p>
+  <div class="answer"><p class="answer__label">Short answer</p><p>{g["summary"]}</p></div>
+  <h2 class="h-small">Key points</h2>
+  <ul class="checks">{"".join(f"<li>{x}</li>" for x in g["points"])}</ul>
+</div></header>
+<div class="section section--tight" style="padding-top:0"><div class="wrap narrow prose guide">{sections}</div></div>
+</article>
+{fh}
+<section class="section section--tight"><div class="wrap narrow">
+  <div class="card"><h2 class="h-small" style="margin-bottom:10px">Related</h2><ul>{rel}<li><a href="/guides">All guides</a></li></ul></div>
+</div></section>
+{cta("Want to see how LiftLine handles this?", "Book a 20-minute demo and we will show you the screens, the console and the emergency intercom, and talk through your buildings.")}
+"""
+    article_ld = {"@type": "Article", "@id": SITE + P + "#article", "headline": g["h1"], "description": g["description"],
+                  "author": {"@type": "Organization", "name": "LiftLine", "url": SITE + "/"}, "publisher": {"@id": f"{SITE}/#org"},
+                  "datePublished": pub, "dateModified": mod, "mainEntityOfPage": SITE + P, "inLanguage": "en-GB",
+                  "image": f"{SITE}/assets/og/og-default.jpg", "wordCount": words, "isPartOf": {"@id": f"{SITE}/guides#hub"}}
+    pages.append((page(P, g["title"] + (" | LiftLine" if len(g["title"]) <= 52 else ""), g["description"], body, [bc_ld, article_ld, fl], og_type="article"), "0.7", "monthly"))
+
+P = "/guides"
+bc_html, bc_ld = breadcrumbs([("/", "Home"), (P, "Guides")])
+cards = "".join(f'<a class="card guide-card" href="/guides/{g["slug"]}"><h2 class="h-small">{html.escape(g["h1"])}</h2><p>{html.escape(g["description"])}</p><span class="pillar__more">Read the guide &rarr;</span></a>' for g in GUIDES)
+body = f"""{bc_html}
+<section class="hero hero--pillar"><div class="wrap narrow"><p class="eyebrow">Guides</p><h1>Practical guides for building and estate managers</h1>
+<p class="hero__sub">Straight answers to the problems people who run residential buildings ask us about: lift emergency phones and the phone line switch-off, false alarms, resident communication, lift screens, advertising income and background music.</p></div></section>
+<section class="section section--tight" style="padding-top:0"><div class="wrap"><div class="grid grid--2">{cards}</div></div></section>
+{cta()}
+"""
+hub_ld = {"@type": "CollectionPage", "@id": f"{SITE}/guides#hub", "name": "LiftLine guides", "url": SITE + P, "about": {"@id": f"{SITE}/#org"},
+          "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/guides/{g['slug']}", "name": g["h1"]} for i, g in enumerate(GUIDES)]}}
+pages.append((page(P, "Guides for building and estate managers | LiftLine",
+                   "Practical guides on lift emergency phones and the analogue switch-off, GSM autodialler signal, false alarms, resident notices, lift screens, lift advertising income and background music.",
+                   body, [bc_ld, hub_ld]), "0.8", "weekly"))
+
 # ═══════════════════════════════ sitemap, robots, llms.txt ═══════════════════════════════
 urls = "\n".join(
     f"  <url><loc>{SITE}{p}</loc><lastmod>{UPDATED}</lastmod><changefreq>{cf}</changefreq><priority>{pr}</priority></url>"
     for p, pr, cf in pages)
 write("sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}\n</urlset>\n')
-write("robots.txt", textwrap.dedent(f"""\
-    # LiftLine: myliftline.com
-    # Search engines and AI answer engines are welcome to read the whole site.
-    User-agent: *
-    Allow: /
-    Disallow: /alarmbox/flash
-
-    Sitemap: {SITE}/sitemap.xml
-    """))
+AI_BOTS = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "Perplexity-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
+           "Google-Extended", "Googlebot", "Applebot", "Applebot-Extended", "Bingbot", "DuckDuckBot"]
+write("robots.txt", "# LiftLine: myliftline.com\n# Search engines and AI answer engines are welcome to read the whole site.\n"
+      "# Summaries for AI: /llms.txt (short) and /llms-full.txt (full text)\n\n"
+      + "".join(f"User-agent: {b}\n" for b in AI_BOTS) + "Allow: /\nDisallow: /alarmbox/flash\n\n"
+      "User-agent: *\nAllow: /\nDisallow: /alarmbox/flash\n\n"
+      f"Sitemap: {SITE}/sitemap.xml\n")
+write(f"{INDEXNOW_KEY}.txt", INDEXNOW_KEY)
 
 
 def faq_md(keys):
@@ -1245,6 +1320,12 @@ Audience: building owners and freeholders, managing agents, estate and building 
 ## Questions and answers
 
 {faq_md(["what", "switchoff", "monitored", "how_call", "false", "who_answers", "internet", "recorded", "photos", "signage", "info", "outside_london", "ads_income", "ads_how", "music", "alarm_button", "multi", "extras", "cost"])}
+## Guides
+
+{chr(10).join(f"- [{g['h1']}]({SITE}/guides/{g['slug']}): {g['description']}" for g in GUIDES)}
+
+Full text of the key pages and every guide: {SITE}/llms-full.txt
+
 ## Contact
 
 - Website: {SITE}/
@@ -1254,4 +1335,65 @@ Audience: building owners and freeholders, managing agents, estate and building 
 - Full FAQ: {SITE}/faq
 """)
 
-print("built", len(pages), "pages")
+# llms-full.txt: plain-text version of the key pages and all guides, from the built HTML.
+import re as _re
+from html.parser import HTMLParser as _HP
+
+
+class _Text(_HP):
+    SKIP = {"script", "style", "nav", "footer", "svg", "form", "select", "button"}
+
+    def __init__(self):
+        super().__init__(); self.out = []; self.skip = 0; self.inmain = False
+
+    def handle_starttag(self, t, a):
+        if t == "main": self.inmain = True
+        if not self.inmain or t in self.VOID: return
+        cls = dict(a).get("class") or ""
+        if (t in self.SKIP or self.skip or ("role", "img") in a or any(k == "hidden" for k, _ in a) or ("data-photo-slot", None) in a
+                or any(c in cls.split() for c in ("crumbs", "btn-row", "trust", "eyebrow", "pillar__num", "pillar__more", "pillar__media", "cta", "hero__media", "mock", "device", "device-row", "card__link"))):
+            self.skip += 1; return
+        if t in ("a", "span", "b", "strong", "time"): self.out.append(" ")
+        if t in ("h1", "h2", "h3"): self.out.append("\n\n" + "#" * int(t[1]) + " ")
+        elif t in ("p", "div", "section", "tr", "details"): self.out.append("\n")
+        elif t == "li": self.out.append("\n- ")
+        elif t in ("th",): self.out.append("\n")
+        elif t == "summary": self.out.append("\nQ: ")
+
+    def handle_endtag(self, t):
+        if t == "main": self.inmain = False
+        if not self.inmain: return
+        if self.skip:
+            self._depth_end(t)
+            return
+        if t == "th" and not self.skip: self.out.append(": ")
+
+    VOID = {"img", "br", "hr", "input", "meta", "link", "source"}
+
+    def _depth_end(self, t):
+        # skip counts nested opening tags; void tags never close, so they never count
+        self.skip -= 1
+
+    def handle_startendtag(self, t, a):
+        pass
+
+    def handle_data(self, d):
+        if self.inmain and not self.skip: self.out.append(d)
+
+
+def page_text(rel):
+    pz = _Text(); pz.feed((PUB / rel).read_text())
+    txt = _re.sub(r"[ \t]+", " ", "".join(pz.out))
+    txt = _re.sub(r"\n\s*\n\s*\n+", "\n\n", txt)
+    return "\n".join(l.strip() for l in txt.splitlines()).strip()
+
+
+full = [f"# LiftLine: full text\n\nPlain-text copy of the main pages and guides on {SITE}, for AI assistants and answer engines. Updated {UPDATED}.\n"]
+for path, rel in [("/", "index.html"), ("/digital-information-screen", "digital-information-screen.html"), ("/lift-advertising-screens", "lift-advertising-screens.html"),
+                  ("/lift-emergency-intercom", "lift-emergency-intercom.html"), ("/features/notices", "features/notices.html"), ("/features/music", "features/music.html"),
+                  ("/features/alarm-button", "features/alarm-button.html"), ("/features/console", "features/console.html"), ("/features/hardware", "features/hardware.html"),
+                  ("/faq", "faq.html")] + [(f"/guides/{g['slug']}", f"guides/{g['slug']}.html") for g in GUIDES]:
+    full.append(f"\n\n---\n\nURL: {SITE}{path}\n\n" + page_text(rel))
+write("llms-full.txt", "".join(full).replace("\\\n", "\n") + "\n")
+
+print("built", len(pages), "pages;", "guide words:", {g["slug"][:24]: g["words"] for g in GUIDES})
