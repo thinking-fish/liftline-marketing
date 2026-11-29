@@ -48,6 +48,8 @@ GOOGLE_ADS_CONVERSIONS = {
 # all consent denied, sending cookieless pings until they accept.
 GOOGLE_TAG_BEFORE_CONSENT = False
 CONSENT_DAYS = 182  # remember the choice for about 6 months
+# Cloudflare Web Analytics (cookieless page-view stats). Empty = no beacon.
+CF_ANALYTICS_TOKEN = "8c70d5efa7494b6aa4f6fd979276fe50"
 
 ORG = {
     "@type": "Organization",
@@ -293,6 +295,10 @@ CONSENT_HEAD = '<script>' + (
     "if(LL_ADS.id&&(c==='granted'||LL_ADS.early))llLoadGtag();})();"
 ) + '</script>'
 
+# Cloudflare Web Analytics: cookieless, so not gated by the consent banner (Andrew approved 29 Nov)
+CF_BEACON = (f'<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon=\'{{"token": "{CF_ANALYTICS_TOKEN}"}}\'></script>'
+             if CF_ANALYTICS_TOKEN else "")
+
 COOKIE_BANNER = '''<div class="cookie" id="cookie" role="region" aria-labelledby="cookie-title" aria-describedby="cookie-text" hidden>
   <p class="cookie__title" id="cookie-title">Cookies</p>
   <p class="cookie__text" id="cookie-text">We would like to use cookies to measure whether our Google adverts bring people to this site. Nothing is set unless you accept. <a href="/privacy#cookies">Privacy notice</a></p>
@@ -394,6 +400,7 @@ def page(path, title, desc, body, ld=None, og_image="og-default.jpg", out=None, 
 {MODAL}
 {COOKIE_BANNER}
 <script src="/site.js" defer></script>
+{CF_BEACON}
 </body>
 </html>
 '''
@@ -1166,6 +1173,7 @@ body = f'''{bc_html}
 <li><strong>What they are for:</strong> if you accept, we use Google Ads conversion measurement (Google Ireland Ltd) to see whether our adverts led to a visit and an enquiry, such as sending the contact form or tapping our phone number or email address. We do not use them to build profiles of you.</li>
 <li><strong>Remembering your choice:</strong> your Accept or Reject choice is stored in your browser for about six months, so the banner does not ask again on every page.</li>
 <li><strong>Changing your mind:</strong> use <strong>Cookie settings</strong> at the bottom of any page to change your choice at any time. You can also clear cookies and site data in your browser.</li>
+<li><strong>Website statistics:</strong> we use Cloudflare Web Analytics to count page views. It sets no cookies, does not track you across sites and collects only anonymous page-view statistics, so it runs whatever you choose in the banner.</li>
 <li><strong>The screens in the lift</strong> do not use cookies or advertising trackers.</li>
 </ul>
 <h2>What we don't do</h2>
