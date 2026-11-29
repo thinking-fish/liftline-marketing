@@ -406,3 +406,32 @@ li { margin: .3em 0; }
 .quote { margin: 0; text-align: center; }
 .quote blockquote { margin: 0 0 16px; font-size: clamp(1.3rem, 2.4vw, 1.7rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.35; }
 .quote figcaption { color: var(--dim); }
+
+/* ── Cookie banner: small card bottom-left (desktop), bottom sheet (mobile).
+   position: fixed, so it never shifts the layout. Accept and Reject are
+   identical in size and weight (UK ICO: equal prominence). ── */
+.cookie[hidden] { display: none; }
+.cookie {
+  position: fixed; z-index: 70; left: 20px; bottom: 20px; width: 360px; max-width: calc(100vw - 40px);
+  background: var(--navy); color: #C9D6E5; border: 1px solid rgba(255,255,255,.1);
+  border-radius: 18px; padding: 18px 18px 16px; box-shadow: 0 18px 50px rgba(10,25,41,.35);
+  font-size: 14.5px; line-height: 1.5; animation: cookie-in .25s ease-out;
+}
+.cookie::before { content: ""; position: absolute; left: 18px; top: 0; width: 44px; height: 3px; border-radius: 0 0 3px 3px; background: var(--grad); }
+@keyframes cookie-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .cookie { animation: none; } }
+.cookie__title { margin: 4px 0 4px; color: #fff; font-weight: 800; font-size: 15.5px; letter-spacing: -0.01em; }
+.cookie__text { margin: 0 0 14px; }
+.cookie__text a { color: var(--cyan); }
+.cookie__btns { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cookie__btn {
+  font: 700 15px/1 "Manrope", sans-serif; padding: 12px 10px; border-radius: 999px; cursor: pointer;
+  background: #fff; color: var(--navy); border: 1px solid #fff;
+}
+.cookie__btn:hover { background: var(--paper-2); }
+.cookie__btn:focus-visible, .linkbtn:focus-visible { outline: 3px solid var(--cyan); outline-offset: 2px; }
+@media (max-width: 560px) {
+  .cookie { left: 0; right: 0; bottom: 0; width: auto; max-width: none; border-radius: 18px 18px 0 0; padding: 18px 16px calc(16px + env(safe-area-inset-bottom)); }
+}
+.linkbtn { background: none; border: 0; padding: 0; font: inherit; color: #DCE6F2; cursor: pointer; }
+.linkbtn:hover { color: #fff; text-decoration: underline; }

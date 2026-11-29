@@ -62,6 +62,7 @@
           if (btn) { btn.disabled = false; btn.textContent = "Send enquiry"; }
           var err = form.querySelector(".form__err");
           if (ok) {
+            if (window.llConversion) window.llConversion("form");
             form.hidden = true;
             var done = form.parentNode.querySelector("[data-ok]");
             if (done) done.hidden = false;
@@ -72,5 +73,64 @@
           }
         });
     });
+  });
+
+  /* ── Cookie consent (Google Consent Mode v2) ───────────────────────
+     Defaults (all denied) are set inline in <head> before any tag. This
+     only shows the banner, stores the choice and updates consent. */
+  var banner = document.getElementById("cookie");
+  var GRANT = { ad_storage: "granted", ad_user_data: "granted", ad_personalization: "granted", analytics_storage: "granted" };
+  var DENY = { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied" };
+  var opener = null;
+
+  function showBanner(fromSettings) {
+    if (!banner) return;
+    opener = fromSettings ? document.activeElement : null;
+    banner.hidden = false;
+    banner.classList.toggle("cookie--reopened", !!fromSettings);
+    if (fromSettings) { var b = banner.querySelector("button"); if (b) b.focus(); }
+  }
+  function hideBanner() {
+    if (!banner) return;
+    banner.hidden = true;
+    if (opener && opener.focus) opener.focus();
+    opener = null;
+  }
+  function choose(v) {
+    try { localStorage.setItem("ll_consent", JSON.stringify({ v: v, t: Date.now() })); } catch (e) {}
+    var was = window.LL_CONSENT;
+    window.LL_CONSENT = v;
+    if (typeof gtag === "function") {
+      gtag("consent", "update", v === "granted" ? GRANT : DENY);
+      gtag("set", "ads_data_redaction", v !== "granted");
+    }
+    if (v === "granted" && window.llLoadGtag) window.llLoadGtag();
+    hideBanner();
+    // Withdrawing consent after the tag ran: reload so nothing keeps running.
+    if (v === "denied" && was === "granted" && window.llGtagLoaded) location.reload();
+  }
+  if (banner) {
+    banner.querySelectorAll("[data-consent]").forEach(function (b) {
+      b.addEventListener("click", function () { choose(b.getAttribute("data-consent")); });
+    });
+    banner.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && banner.classList.contains("cookie--reopened")) hideBanner();
+    });
+    if (window.LL_CONSENT !== "granted" && window.LL_CONSENT !== "denied") showBanner(false);
+  }
+  document.querySelectorAll("[data-cookie-settings]").forEach(function (b) {
+    b.addEventListener("click", function () { showBanner(true); });
+  });
+
+  /* ── Conversion hook: fires only with consent AND a configured send_to ── */
+  window.llConversion = function (kind) {
+    var A = window.LL_ADS || {};
+    var to = A.conv && A.conv[kind];
+    if (!to || !A.id || window.LL_CONSENT !== "granted" || typeof gtag !== "function") return;
+    gtag("event", "conversion", { send_to: to });
+  };
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href^='tel:'], a[href^='mailto:']");
+    if (a) window.llConversion(a.getAttribute("href").indexOf("tel:") === 0 ? "phone" : "email");
   });
 })();

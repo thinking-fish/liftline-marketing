@@ -32,6 +32,23 @@ SHOW_PHOTO_PLACEHOLDERS = True
 # Never invent a quote: fill with the real text, name and role when received.
 TESTIMONIAL = None  # e.g. {"quote": "...", "name": "...", "role": "...", "org": "Avantgarde Place"}
 
+# ── Google Ads conversion tracking (consent-gated) ──────────────────────
+# Empty GOOGLE_ADS_ID = no Google script is ever loaded; the cookie banner
+# still works. Fill these from Google Ads > Goals > Conversions > (action) >
+# Tag setup > "Use Google tag": the ID is "AW-123456789" and each send_to
+# is "AW-123456789/AbCdEfGhIjK" (one conversion action per kind, or reuse one).
+GOOGLE_ADS_ID = ""
+GOOGLE_ADS_CONVERSIONS = {
+    "form": "",   # contact / demo form sent successfully
+    "phone": "",  # click on a tel: link
+    "email": "",  # click on a mailto: link
+}
+# False (default, UK ICO-friendly "basic" consent mode): gtag.js is loaded only
+# AFTER the visitor accepts. True ("advanced" mode): loaded on every page with
+# all consent denied, sending cookieless pings until they accept.
+GOOGLE_TAG_BEFORE_CONSENT = False
+CONSENT_DAYS = 182  # remember the choice for about 6 months
+
 ORG = {
     "@type": "Organization",
     "@id": f"{SITE}/#org",
@@ -224,6 +241,7 @@ FOOTER = f'''<footer class="site-footer">
         <li><a href="/support">Support</a></li>
         <li><a href="/privacy">Privacy</a></li>
         <li><a href="{CONSOLE}" rel="noopener">Console sign-in</a></li>
+        <li><button type="button" class="linkbtn" data-cookie-settings>Cookie settings</button></li>
       </ul></div>
     </div>
     <div class="footer__legal">&copy; 2026 LiftLine is a trading name of Thinking Fish Ltd, registered in England &amp; Wales, company number 03637036. Registered office: 4.01 The Tea Building, 56 Shoreditch High Street, London E1 6JJ. Screen images are illustrations.</div>
@@ -250,6 +268,32 @@ def enquiry_form(id_prefix, topic=""):
 </form>
 <div class="form__ok" data-ok hidden role="status">{icon("check")}<h3>Thank you, your enquiry has arrived.</h3><p>We will be in touch shortly to arrange a demo.</p></div>'''
 
+
+ADS_CFG = json.dumps({"id": GOOGLE_ADS_ID, "conv": GOOGLE_ADS_CONVERSIONS, "early": GOOGLE_TAG_BEFORE_CONSENT, "days": CONSENT_DAYS})
+
+# Runs in <head> BEFORE any tag: Consent Mode v2 defaults to everything denied,
+# then re-applies a stored choice so a returning visitor who accepted is
+# measured from the first page view. Kept tiny and inline on purpose.
+CONSENT_HEAD = '<script>' + (
+    "window.LL_ADS=" + ADS_CFG + ";"
+    "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}"
+    "gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});"
+    "gtag('set','ads_data_redaction',true);"
+    "(function(){var c=null;try{var r=JSON.parse(localStorage.getItem('ll_consent')||'null');"
+    "if(r&&r.t&&Date.now()-r.t<LL_ADS.days*864e5)c=r.v;}catch(e){}"
+    "window.LL_CONSENT=c;"
+    "if(c==='granted'){gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});gtag('set','ads_data_redaction',false);}"
+    "window.llLoadGtag=function(){var A=window.LL_ADS;if(!A.id||window.llGtagLoaded)return;window.llGtagLoaded=1;"
+    "var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(A.id);"
+    "document.head.appendChild(s);gtag('js',new Date());gtag('config',A.id);};"
+    "if(LL_ADS.id&&(c==='granted'||LL_ADS.early))llLoadGtag();})();"
+) + '</script>'
+
+COOKIE_BANNER = '''<div class="cookie" id="cookie" role="region" aria-labelledby="cookie-title" aria-describedby="cookie-text" hidden>
+  <p class="cookie__title" id="cookie-title">Cookies</p>
+  <p class="cookie__text" id="cookie-text">We would like to use cookies to measure whether our Google adverts bring people to this site. Nothing is set unless you accept. <a href="/privacy#cookies">Privacy notice</a></p>
+  <div class="cookie__btns"><button type="button" class="cookie__btn" data-consent="denied">Reject</button><button type="button" class="cookie__btn" data-consent="granted">Accept</button></div>
+</div>'''
 
 MODAL = f'''<div class="modal" id="enquiry" hidden>
   <div class="modal__overlay" data-close></div>
@@ -332,6 +376,7 @@ def page(path, title, desc, body, ld=None, og_image="og-default.jpg", out=None, 
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
+{CONSENT_HEAD}
 <script type="application/ld+json">
 {ldjson}
 </script>
@@ -343,6 +388,7 @@ def page(path, title, desc, body, ld=None, og_image="og-default.jpg", out=None, 
 </main>
 {FOOTER}
 {MODAL}
+{COOKIE_BANNER}
 <script src="/site.js" defer></script>
 </body>
 </html>
@@ -1081,10 +1127,18 @@ body = f'''{bc_html}
 <li><strong>What reaches us:</strong> to show the weather we receive an approximate location for your place, rounded to about a kilometre, and the station and bus stop codes you chose, to fetch their live departures. These are not linked to you or your device, and are kept only as a short-lived cache (about an hour for weather, a minute for departures).</li>
 <li><strong>Transport for London:</strong> while you set up, the app asks TfL's public service which stations and stops are near your place.</li>
 </ul>
+<h2 id="cookies">Cookies and advertising measurement</h2>
+<ul>
+<li><strong>Only after you agree:</strong> this website sets no advertising or analytics cookies unless you choose Accept in the cookie banner. If you choose Reject, or make no choice, none are set.</li>
+<li><strong>What they are for:</strong> if you accept, we use Google Ads conversion measurement (Google Ireland Ltd) to see whether our adverts led to a visit and an enquiry, such as sending the contact form or tapping our phone number or email address. We do not use them to build profiles of you.</li>
+<li><strong>Remembering your choice:</strong> your Accept or Reject choice is stored in your browser for about six months, so the banner does not ask again on every page.</li>
+<li><strong>Changing your mind:</strong> use <strong>Cookie settings</strong> at the bottom of any page to change your choice at any time. You can also clear cookies and site data in your browser.</li>
+<li><strong>The screens in the lift</strong> do not use cookies or advertising trackers.</li>
+</ul>
 <h2>What we don't do</h2>
 <ul>
 <li>We don't sell, rent or trade personal data.</li>
-<li>We don't use advertising trackers or analytics on this site or on the screens.</li>
+<li>We don't use advertising trackers or analytics on the screens, and on this site only with your consent (see above).</li>
 <li>We don't share resident data with advertisers. Adverts are images scheduled in the console.</li>
 </ul>
 <h2>Your rights</h2>

@@ -26,6 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/site.css">
+<script>window.LL_ADS={"id": "", "conv": {"form": "", "phone": "", "email": ""}, "early": false, "days": 182};window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});gtag('set','ads_data_redaction',true);(function(){var c=null;try{var r=JSON.parse(localStorage.getItem('ll_consent')||'null');if(r&&r.t&&Date.now()-r.t<LL_ADS.days*864e5)c=r.v;}catch(e){}window.LL_CONSENT=c;if(c==='granted'){gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});gtag('set','ads_data_redaction',false);}window.llLoadGtag=function(){var A=window.LL_ADS;if(!A.id||window.llGtagLoaded)return;window.llGtagLoaded=1;var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(A.id);document.head.appendChild(s);gtag('js',new Date());gtag('config',A.id);};if(LL_ADS.id&&(c==='granted'||LL_ADS.early))llLoadGtag();})();</script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -149,6 +150,7 @@
         <li><a href="/support">Support</a></li>
         <li><a href="/privacy">Privacy</a></li>
         <li><a href="https://app.myliftline.com/" rel="noopener">Console sign-in</a></li>
+        <li><button type="button" class="linkbtn" data-cookie-settings>Cookie settings</button></li>
       </ul></div>
     </div>
     <div class="footer__legal">&copy; 2026 LiftLine is a trading name of Thinking Fish Ltd, registered in England &amp; Wales, company number 03637036. Registered office: 4.01 The Tea Building, 56 Shoreditch High Street, London E1 6JJ. Screen images are illustrations.</div>
@@ -177,6 +179,11 @@
 </form>
 <div class="form__ok" data-ok hidden role="status"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Thank you, your enquiry has arrived.</h3><p>We will be in touch shortly to arrange a demo.</p></div>
   </div>
+</div>
+<div class="cookie" id="cookie" role="region" aria-labelledby="cookie-title" aria-describedby="cookie-text" hidden>
+  <p class="cookie__title" id="cookie-title">Cookies</p>
+  <p class="cookie__text" id="cookie-text">We would like to use cookies to measure whether our Google adverts bring people to this site. Nothing is set unless you accept. <a href="/privacy#cookies">Privacy notice</a></p>
+  <div class="cookie__btns"><button type="button" class="cookie__btn" data-consent="denied">Reject</button><button type="button" class="cookie__btn" data-consent="granted">Accept</button></div>
 </div>
 <script src="/site.js" defer></script>
 </body>
