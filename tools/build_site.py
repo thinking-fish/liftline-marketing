@@ -19,11 +19,18 @@ import textwrap
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUB = ROOT / "public"
 SITE = "https://myliftline.com"
-EMAIL = "hello@liftline.co.uk"
+EMAIL = "hello@myliftline.com"
 PHONE_DISPLAY = "020 7100 2222"
 PHONE_TEL = "+442071002222"
 CONSOLE = "https://app.myliftline.com/"
 UPDATED = "2026-11-29"
+
+# Real lift photos: Andrew will supply them. Until then each slot renders a
+# clearly marked dashed placeholder (set False to hide every slot instead).
+SHOW_PHOTO_PLACEHOLDERS = True
+# Testimonial (Avantgarde Place has been asked). None = section hidden.
+# Never invent a quote: fill with the real text, name and role when received.
+TESTIMONIAL = None  # e.g. {"quote": "...", "name": "...", "role": "...", "org": "Avantgarde Place"}
 
 ORG = {
     "@type": "Organization",
@@ -103,8 +110,6 @@ FAQ = {
              "LiftLine is a connected screen for the lifts of residential buildings, made by Thinking Fish Ltd in London. A wall-mounted iPad in the lift car shows live local information (news, weather, Tube status and departures) and the building's own notices, can carry adverts that earn income for the building, and doubles as a two-way emergency intercom that calls a nominated phone number over the internet. Everything is managed from a web console at app.myliftline.com."),
     "who": ("Who is LiftLine for?",
             "LiftLine is for UK residential building owners and freeholders, managing agents, estate and building managers, and lift maintenance companies. One console handles many estates, so a managing agent can run every building it looks after from one login."),
-    "replace": ("Does LiftLine replace the lift's emergency phone or alarm?",
-                "No. LiftLine is an additional way for a passenger to call for help; it does not replace the lift's own alarm and emergency communication system, which must stay in place and be maintained by your lift contractor. LiftLine is not certified to BS EN 81-28 (the standard for remote alarms on lifts) and its call depends on the building's internet connection and power. Treat it as an extra layer alongside the existing alarm, not a substitute."),
     "how_call": ("How does the LiftLine emergency intercom work?",
                  "A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the iPad places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list."),
     "who_answers": ("Who answers a LiftLine emergency call?",
@@ -112,7 +117,7 @@ FAQ = {
     "false": ("How does LiftLine reduce false alarms?",
               "One press does not call anyone. The screen plays a spoken instruction and waits for the passenger to confirm, by tapping Confirm or holding the emergency button for at least five seconds. If nobody confirms within 20 seconds the alert cancels itself automatically and no call is made. Every press is logged with three still photos from the screen's front camera, so repeated misuse can be traced."),
     "internet": ("What happens to the emergency call if the internet is down?",
-                 "The LiftLine call travels over the building's internet connection, so without a connection it cannot connect and the alert email cannot be sent. The screen tells the passenger the call did not connect and directs them to the lift's own alarm button. This is one of the reasons LiftLine is an addition to the lift's existing alarm system and not a replacement for it."),
+                 "The LiftLine call travels over the building's internet connection, so without a connection it cannot connect and the alert email cannot be sent. The screen tells the passenger the call did not connect and directs them to the lift's own alarm button."),
     "recorded": ("Are LiftLine emergency calls recorded?",
                  "No. LiftLine does not record emergency calls. It logs that a press happened, whether it was confirmed, and how the call ended. When the emergency button is pressed, the screen's front camera takes three still photos (not video), which are attached to the urgent email and deleted automatically after 90 days."),
     "music": ("Can LiftLine play background music in the lift?",
@@ -132,7 +137,7 @@ FAQ = {
     "ads_how": ("How do adverts work on LiftLine screens?",
                 "Adverts are full-screen images uploaded in the LiftLine console. Each advert has a start date, an optional end date and a choice of lifts. Screens show one advert per rotation, after the information screens and notices, and adverts take turns so no single advertiser takes over. Nothing about residents is tracked or shared with advertisers."),
     "ads_income": ("How does a building earn money from LiftLine adverts?",
-                   "The building's lift screens become advertising space that can be sold to local businesses such as cafés, gyms, estate agents and restaurants. Speak to us about how advertising is sold for your building and how the income is shared."),
+                   "There are two ways, and the building chooses. Revenue share: LiftLine sells the advert slots on the building's lift screens and shares the revenue with the building. Or sell it yourself: the building sells the advertising space directly, for example to local cafés, gyms, estate agents and restaurants, and keeps all of the revenue. Either way, adverts are scheduled in the LiftLine console."),
     "ads_tracking": ("Do LiftLine adverts track residents?",
                      "No. LiftLine screens have no advertising trackers and collect no data about the people who travel in the lift. Adverts are images scheduled in the console, the same way notices are."),
     "offline": ("What happens if the screen loses its internet connection?",
@@ -150,9 +155,13 @@ FAQ = {
     "totem": ("Does LiftLine work on lobby screens as well as in lifts?",
               "Yes. LiftLine has a native Android app for large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car."),
     "cost": ("How much does LiftLine cost?",
-             "Pricing depends on the number of lifts and which features you use. Book a demo or send an enquiry and we will quote for your building."),
+             "Pricing available on request. It depends on the number of lifts and which features you use, so book a demo or send an enquiry and we will quote for your building."),
+    "extras": ("Can LiftLine provide Wi-Fi or CCTV in the lift?",
+               "Yes, as optional extras. Alongside the LiftLine screen we can bring Wi-Fi coverage into the lift car and communal areas, and fit an in-lift CCTV camera. Ask for them when you book a demo."),
+    "signage": ("Do you provide signage for the emergency button and camera?",
+                "Yes. We can provide customised lift signage on request, for example notices explaining how to use the emergency button and that the screen's camera takes photos when the emergency button is pressed."),
     "photos": ("Why does LiftLine take photos when the emergency button is pressed?",
-               "So that whoever receives the alert can see what is happening in the lift, and so that false alarms which call out the lift company can be traced. The screen's front camera takes three still photos in the first few seconds after a press. They are attached to the urgent email and deleted automatically after 90 days. LiftLine does not record video."),
+               "So that whoever receives the alert can see what is happening in the lift, and so that false alarms which call out the lift company can be traced. The screen's front camera takes three still photos in the first few seconds after a press. They are attached to the urgent email and deleted automatically after 90 days. LiftLine does not record video. We can provide customised lift signage on request, including a notice that the camera takes photos when the emergency button is pressed."),
     "spoken": ("What does the passenger hear when they press the LiftLine emergency button?",
                "A short spoken instruction tells them to press and hold the button for at least five seconds, or press Confirm on the screen, to call for help. Once they confirm, a second message tells them the call is being made. Any background music stops the moment the button is pressed."),
     "test_mode": ("Can we test the LiftLine emergency call without alarming anyone?",
@@ -372,7 +381,8 @@ PRODUCT_LD = {
         "London Underground, Overground, Elizabeth line and DLR line status",
         "Live train and bus departures from nearby TfL stations and stops",
         "Building notices with pictures, categories, schedules and per-lift targeting",
-        "Full-screen adverts scheduled per lift",
+        "Full-screen adverts scheduled per lift; revenue share with LiftLine or the building sells the space and keeps all revenue",
+        "Optional extras: lift Wi-Fi, in-lift CCTV and customised lift signage",
         "Background radio per estate with hours, days and volume, stopping instantly in an emergency",
         "Screen order and timing controlled from the cloud",
         "Multi-estate web console with organisations, roles and audit log",
@@ -434,6 +444,24 @@ def console_mock(rows, url="app.myliftline.com/devices"):
     return f'<div class="mock" role="img" aria-label="Illustration of the LiftLine web console"><div class="mock__bar"><span class="mock__dot"></span><span class="mock__dot"></span><span class="mock__dot"></span><span class="mock__url">{url}</span></div><div class="mock__body">{r}</div></div>'
 
 
+def photo_slot(what, ratio="4 / 3"):
+    """Dashed placeholder where a real photo will go (Andrew to supply)."""
+    if not SHOW_PHOTO_PLACEHOLDERS:
+        return ""
+    return (f'<figure class="slot" style="aspect-ratio:{ratio}" data-photo-slot>'
+            f'<span class="slot__tag">PHOTO PLACEHOLDER</span><span>{what}</span></figure>')
+
+
+def testimonial_block():
+    if not TESTIMONIAL:
+        return ""  # hidden until Avantgarde Place's real words arrive
+    t = TESTIMONIAL
+    return (f'<section class="section section--tight"><div class="wrap narrow"><figure class="quote">'
+            f'<blockquote><p>&ldquo;{html.escape(t["quote"])}&rdquo;</p></blockquote>'
+            f'<figcaption><b>{html.escape(t["name"])}</b>, {html.escape(t["role"])}, {html.escape(t["org"])}</figcaption>'
+            f'</figure></div></section>')
+
+
 def shot(name, alt):
     return f'<img src="/assets/screens/screen-{name}.webp" alt="{alt}" width="600" height="800" loading="lazy" decoding="async">'
 
@@ -458,7 +486,11 @@ def write(rel, text):
 pages = []  # (path, priority, changefreq)
 
 # ═══════════════════════════════ HOME ═══════════════════════════════
-faq_html, faq_ld = faq_block(["what", "who", "replace", "how_call", "info", "ads_how", "music", "install", "cost"])
+faq_html, faq_ld = faq_block(["what", "who", "how_call", "info", "ads_income", "music", "install", "extras", "cost"])
+PHOTO_STRIP = "" if not SHOW_PHOTO_PLACEHOLDERS else f'''<section class="section section--tight"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">In real buildings</p><h2>LiftLine in the lift car</h2></div>
+  <div class="grid grid--3">{photo_slot("A LiftLine screen installed in a lift car")}{photo_slot("Residents reading the screen in the lift")}{photo_slot("Lobby totem in a building reception")}</div>
+</div></section>'''
 home = f'''
 <section class="hero"><div class="wrap hero__grid">
   <div>
@@ -478,7 +510,7 @@ home = f'''
     <a class="pillar" href="/digital-information-screen"><div class="pillar__media">{shot("tube", "LiftLine screen showing Tube line status, disruptions first")}</div>
       <div class="pillar__body"><div class="pillar__num">01 · INFORMATION</div><h3>Digital information screen</h3><p>News, weather, Tube status and live departures, with the estate manager's notices in between. Residents glance; nobody downloads anything.</p><span class="pillar__more">Information screens &rarr;</span></div></a>
     <a class="pillar" href="/lift-advertising-screens"><div class="pillar__media" style="background:var(--navy-2);padding:18px">{ADMOCK.replace('class="admock"', 'class="admock" style="box-shadow:none;padding:0;max-width:220px"')}</div>
-      <div class="pillar__body"><div class="pillar__num">02 · INCOME</div><h3>Advertising revenue for the building</h3><p>Full-screen adverts from local businesses, scheduled per lift in the console, turn lift journeys into income for the estate.</p><span class="pillar__more">Lift advertising &rarr;</span></div></a>
+      <div class="pillar__body"><div class="pillar__num">02 · INCOME</div><h3>Advertising revenue for the building</h3><p>Full-screen adverts turn lift journeys into income. Let LiftLine sell the slots and share the revenue, or sell the space yourself and keep it all.</p><span class="pillar__more">Lift advertising &rarr;</span></div></a>
     <a class="pillar" href="/lift-emergency-intercom"><div class="pillar__media" style="background:#1a0b0b;padding:18px"><div style="width:220px">{EC_MINI}</div></div>
       <div class="pillar__body"><div class="pillar__num">03 · SAFETY</div><h3>Two-way emergency intercom</h3><p>Press, confirm, and the screen calls your chosen number over the internet. Urgent email with photos, spoken guidance and false-alarm protection.</p><span class="pillar__more">Emergency intercom &rarr;</span></div></a>
   </div>
@@ -494,8 +526,11 @@ home = f'''
     {card("tablet", "Managed kiosk screens", "Wall-mounted iPads locked to LiftLine, paired remotely by code. A native Android app runs the same content on lobby totems.", ("/features/hardware", "Screens and hardware"))}
     {card("refresh", "Controlled from the cloud", "Screen order, timings, stations and settings are changed centrally and reach every screen within minutes, without an app update or a visit.", ("/features", "All features"))}
   </div>
+  <div class="callout" style="margin-top:28px"><strong>Optional extras: lift Wi-Fi and CCTV</strong><p>Add Wi-Fi coverage in the lift car and communal areas, and an in-lift CCTV camera, as part of your LiftLine installation. We can also supply customised lift signage, such as emergency-button and camera notices.</p></div>
 </div></section>
 
+{PHOTO_STRIP}
+{testimonial_block()}
 <section class="section section--navy"><div class="wrap">
   <div class="section__head"><p class="eyebrow">How it works</p><h2>From survey to live screens</h2></div>
   <div class="steps" style="--n:4">
@@ -566,6 +601,8 @@ body = f'''{bc_html}
   </div>
 </div></section>
 
+<section class="section section--tight"><div class="wrap"><div class="grid grid--2">{photo_slot("Information screen on the wall of a real lift car")}{photo_slot("Close-up of a building notice on a lift screen")}</div></div></section>
+
 <section class="section section--paper"><div class="wrap narrow">
   <h2>What is on a LiftLine information screen</h2>
   <p class="lede">Plain facts about each screen, where it comes from and how often it updates.</p>
@@ -607,9 +644,9 @@ body = f'''{bc_html}
   <div>
     <p class="eyebrow">Pillar 02 · Advertising revenue</p>
     <h1>Lift advertising screens that earn income for your building</h1>
-    <p class="hero__sub">Every lift journey is a few seconds of undivided attention. LiftLine shows full-screen adverts from local businesses between the information residents rely on, so the screens can help pay their way.</p>
+    <p class="hero__sub">Every lift journey is a few seconds of undivided attention. LiftLine shows full-screen adverts between the information residents rely on. Choose a revenue share, where LiftLine sells the slots and shares the revenue with the building, or sell the space yourself and keep all of it.</p>
     <div class="btn-row"><a class="btn btn--primary" href="/contact" data-enquiry data-topic="Advertising income">Talk about advertising</a><a class="btn btn--ghost" href="#how">How adverts work</a></div>
-    {trust(["Full-screen adverts", "Scheduled per lift", "No tracking of residents"])}
+    {trust(["Revenue share or keep 100%", "Scheduled per lift", "No tracking of residents"])}
   </div>
   <div class="hero__media" style="background:var(--navy);border-radius:24px;padding:28px">{ADMOCK}</div>
 </div></section>
@@ -617,7 +654,7 @@ body = f'''{bc_html}
 <section class="section section--paper"><div class="wrap">
   <div class="section__head"><p class="eyebrow">Benefits</p><h2>Why advertise in the lift?</h2></div>
   <div class="grid grid--3">
-    {card("pound", "New income for the estate", "Screen time becomes advertising space the building can sell to nearby businesses, helping to offset the cost of the screens and the service charge.")}
+    {card("pound", "New income for the estate", "Screen time becomes advertising income: through a revenue share with LiftLine, or by selling the space yourself and keeping all of it. Either helps offset the cost of the screens and the service charge.")}
     {card("users", "A local, repeat audience", "The same residents ride the lift several times a day. That is exactly who a café, gym, dry cleaner or estate agent round the corner wants to reach.")}
     {card("image", "Full screen, nothing else", "Each advert fills the whole screen for its turn, with no competing content. Artwork can include a QR code that takes residents straight to the offer.")}
     {card("calendar", "Scheduled campaigns", "Every advert has a start date and an optional end date, so campaigns begin and end on their own.")}
@@ -649,30 +686,38 @@ body = f'''{bc_html}
 <section class="section section--navy"><div class="wrap split">
   <div>
     <p class="eyebrow">How the income works</p>
-    <h2>Your screens, your advertising space</h2>
-    <p>Every LiftLine screen can carry adverts. The building can sell the space directly to local businesses it already knows, and we can talk to you about bringing advertisers to your screens.</p>
+    <h2>Two ways to earn from your lift screens</h2>
+    <p>Every LiftLine screen can carry adverts, and the building chooses how the advertising is sold.</p>
     <p>Because residents keep seeing the news, transport and notices in between, the screen stays something people want to look at, which is what makes the advertising worth paying for.</p>
     <div class="btn-row"><a class="btn btn--light" href="/contact" data-enquiry data-topic="Advertising income">Discuss advertising for your building</a></div>
   </div>
-  <div class="grid grid--2">
+  <div class="grid" style="gap:16px">
+    <div class="card"><p class="eyebrow">Option A</p><h3>Revenue share</h3><p>LiftLine sells the advert slots on your lift screens and shares the revenue with the building. You do not need to find advertisers yourself.</p></div>
+    <div class="card"><p class="eyebrow">Option B</p><h3>Sell it yourself, keep it all</h3><p>The building sells the advertising space directly, for example to local businesses it already knows, and keeps all of the revenue. You upload and schedule the adverts in the console.</p></div>
+  </div>
+</div></section>
+
+<section class="section section--tight"><div class="wrap">
+  <div class="grid grid--4">
     <div class="card"><h3>Lift screens</h3><p>Portrait iPads in each lift car. Adverts appear once per rotation.</p></div>
     <div class="card"><h3>Lobby totems</h3><p>On large portrait lobby screens, adverts play full bleed, edge to edge.</p></div>
     <div class="card"><h3>Images</h3><p>Adverts are still images. Artwork sizes are supplied for your screens.</p></div>
     <div class="card"><h3>Your control</h3><p>Nothing appears unless it has been added in your estate's console.</p></div>
   </div>
+  <div class="grid grid--2" style="margin-top:20px">{photo_slot("A real advert playing on a lift screen")}{photo_slot("Advert on a lobby totem")}</div>
 </div></section>
 {faq_html}
 {cta("Turn lift journeys into income for the building", "Tell us about your building and we will show you how adverts look on the screens and how advertising could work for your estate.", topic="Advertising income")}
 '''
 pages.append((page(P, "Lift advertising screens: income for your building | LiftLine",
-                   "Earn income from your building's lifts. LiftLine shows full-screen adverts from local businesses between live information and notices, scheduled per lift in the console.",
-                   body, [bc_ld, faq_ld, service_ld(P, "LiftLine lift advertising", "Full-screen adverts on lift screens in residential buildings, scheduled per lift with start and end dates, providing advertising income for the building.", "Lift advertising")],
+                   "Earn income from your building's lifts: LiftLine sells the advert slots and shares the revenue, or you sell the space and keep it all. Full-screen adverts, scheduled per lift.",
+                   body, [bc_ld, faq_ld, service_ld(P, "LiftLine lift advertising", "Full-screen adverts on lift screens in residential buildings, scheduled per lift with start and end dates. Two income models: revenue share (LiftLine sells the slots and shares the revenue with the building) or the building sells the space itself and keeps all the revenue.", "Lift advertising")],
                    og_image="og-advertising.jpg"), "0.9", "monthly"))
 
 # ═══════════════════════════════ PILLAR 3: EMERGENCY ═══════════════════════════════
 P = "/lift-emergency-intercom"
 bc_html, bc_ld = breadcrumbs([("/", "Home"), (P, "Emergency intercom")])
-faq_html, faq_ld = faq_block(["how_call", "replace", "who_answers", "false", "spoken", "internet", "recorded", "photos", "alarm_button", "test_mode"])
+faq_html, faq_ld = faq_block(["how_call", "who_answers", "false", "spoken", "internet", "recorded", "photos", "signage", "alarm_button", "test_mode", "cost"])
 body = f'''{bc_html}
 <section class="hero hero--pillar"><div class="wrap hero__grid">
   <div>
@@ -693,7 +738,7 @@ body = f'''{bc_html}
     {card("voice", "Spoken guidance", "A calm spoken instruction tells the passenger exactly what to do, and a second message confirms the call is being made.", red=True)}
     {card("shield", "False-alarm protection", "One press calls nobody. The passenger confirms by tapping Confirm or holding the button for five seconds; unconfirmed presses cancel after 20 seconds.", red=True)}
     {card("mail", "Urgent email alerts", "A high-priority email names the building, lift and time, who is being called, and attaches the photos from the press.", red=True)}
-    {card("camera", "Press photos", "Three still photos from the screen's front camera on every press, so you can see what is happening and trace misuse.", red=True)}
+    {card("camera", "Press photos and signage", "Three still photos from the screen's front camera on every press, so you can see what is happening and trace misuse. We can supply customised lift signage on request, such as emergency-button and camera notices.", red=True)}
   </div>
 </div></section>
 
@@ -729,20 +774,22 @@ body = f'''{bc_html}
     <tr><th scope="row">Spoken guidance</th><td>A spoken instruction on press, and a spoken confirmation when the call is being made. English.</td></tr>
     <tr><th scope="row">Alerts</th><td>Urgent, high-priority email to the estate's alert list when a call is confirmed, with building, lift, time, who is being called and the photos.</td></tr>
     <tr><th scope="row">Photos</th><td>Three still photos from the front camera on every press (not video). Attached to the email; deleted after 90 days.</td></tr>
+    <tr><th scope="row">Signage</th><td>Customised lift signage on request, for example how to use the emergency button and a notice that the camera takes photos when it is pressed.</td></tr>
     <tr><th scope="row">Recording</th><td>Calls are not recorded. Presses, confirmations and call outcomes are kept in an audit log.</td></tr>
     <tr><th scope="row">Music</th><td>Any background music stops the moment the button is pressed and resumes a few seconds after the emergency ends.</td></tr>
     <tr><th scope="row">Health checks</th><td>The console warns if a screen's volume is low, or its microphone or camera is blocked, and shows each alarm box's status.</td></tr>
     <tr><th scope="row">Testing</th><td>Test mode marks calls and emails as a test. The on-screen button can be hidden where an alarm box is fitted.</td></tr>
   </table>
-  <div class="callout callout--warn"><strong>An addition to the lift alarm, not a replacement</strong>
-  <p>LiftLine does not replace the lift's own alarm and emergency communication system, which must stay in place and be maintained by your lift contractor. LiftLine is not certified to BS EN 81-28, and its call needs the building's internet connection and power. If the connection is down, the screen tells the passenger the call did not connect and to use the lift's alarm button.</p></div>
+  <div class="grid grid--2" style="margin:28px 0">{photo_slot("Emergency button on a real lift screen")}{photo_slot("Lift alarm button with LiftLine signage")}</div>
+  <div class="callout"><strong>If the internet connection is down</strong>
+  <p>The call travels over the building's internet connection. Without one, the screen tells the passenger the call did not connect and directs them to the lift's alarm button.</p></div>
 </div></section>
 {faq_html}
 {cta("Add a way to call for help to every lift", "Book a demo and we will place a test call from a LiftLine screen, show you the alert email and photos, and talk through who should answer for your building.", topic="Emergency intercom")}
 '''
 pages.append((page(P, "Lift emergency intercom over the internet | LiftLine",
                    "A two-way emergency intercom in the lift over the internet: the LiftLine screen calls your chosen number, sends an urgent email with photos, with spoken guidance and false-alarm protection.",
-                   body, [bc_ld, faq_ld, service_ld(P, "LiftLine emergency intercom", "A two-way emergency voice call over the internet from the lift's LiftLine screen to a nominated UK phone number, with backup number, spoken guidance, confirmation to prevent false alarms, press photos and urgent email alerts. An addition to, not a replacement for, the lift's own alarm system.", "Lift emergency communication")],
+                   body, [bc_ld, faq_ld, service_ld(P, "LiftLine emergency intercom", "A two-way emergency voice call over the internet from the lift's LiftLine screen to a nominated UK phone number, with backup number, spoken guidance, confirmation to prevent false alarms, press photos and urgent email alerts.", "Lift emergency communication")],
                    og_image="og-emergency.jpg"), "0.9", "monthly"))
 
 # ═══════════════════════════════ FEATURES INDEX ═══════════════════════════════
@@ -766,7 +813,7 @@ body = f'''{bc_html}
   </div>
   <h2>Advertising</h2>
   <div class="grid grid--3" style="margin-bottom:56px">
-    {card("image", "Full-screen adverts", "Image adverts that fill the screen for their turn, one per rotation.", ("/lift-advertising-screens", "Advertising"))}
+    {card("image", "Full-screen adverts", "Image adverts that fill the screen for their turn, one per rotation. Revenue share with LiftLine, or sell the space yourself and keep it all.", ("/lift-advertising-screens", "Advertising"))}
     {card("calendar", "Scheduling", "Start and end dates for every advert.", ("/lift-advertising-screens", "Advertising"))}
     {card("target", "Per-lift targeting", "All lifts or chosen lifts on the estate.", ("/lift-advertising-screens", "Advertising"))}
   </div>
@@ -784,6 +831,12 @@ body = f'''{bc_html}
     {card("music", "Background radio", "A station per estate from a centrally managed list, with volume, hours and days.", ("/features/music", "Background music"))}
     {card("speaker", "Stops for emergencies", "Music stops the instant the emergency button is pressed.", ("/features/music", "Background music"))}
     {card("tablet", "Per-screen override", "Switch music on or off for individual screens.", ("/features/music", "Background music"))}
+  </div>
+  <h2>Optional extras</h2>
+  <div class="grid grid--3" style="margin-bottom:56px">
+    {card("wifi", "Lift Wi-Fi", "Wi-Fi coverage in the lift car and communal areas, as part of the installation.", ("/features/hardware", "Hardware"))}
+    {card("camera", "Lift CCTV", "An in-lift CCTV camera, fitted alongside the screen.", ("/features/hardware", "Hardware"))}
+    {card("bell", "Lift signage", "Customised signage on request, such as emergency-button and camera notices.", ("/lift-emergency-intercom", "Emergency intercom"))}
   </div>
   <h2>Management and hardware</h2>
   <div class="grid grid--3">
@@ -870,7 +923,7 @@ feature_page("alarm-button", "Lift alarm button link", "Connect the lift alarm b
   <div>
     <h2>How the alarm box works</h2>
     <ol class="flow">
-      <li><span class="flow__n">1</span><div><h3>Wired by your lift contractor</h3><p>The alarm box's input is connected to the contact of the lift's alarm button. The lift's own alarm system stays in place.</p></div></li>
+      <li><span class="flow__n">1</span><div><h3>Wired by your lift contractor</h3><p>The alarm box's input is connected to the contact of the lift's alarm button.</p></div></li>
       <li><span class="flow__n">2</span><div><h3>Paired to the lift's screen</h3><p>The box links to that lift's LiftLine iPad over an encrypted Bluetooth connection, using a passkey printed on the box.</p></div></li>
       <li class="is-red"><span class="flow__n">3</span><div><h3>Press to start</h3><p>A press starts the emergency flow on the screen: spoken instruction, red confirm screen and press photos.</p></div></li>
       <li class="is-red"><span class="flow__n">4</span><div><h3>Hold five seconds to call</h3><p>Holding the alarm button for five seconds confirms straight away and the call is placed.</p></div></li>
@@ -881,7 +934,7 @@ feature_page("alarm-button", "Lift alarm button link", "Connect the lift alarm b
     {card("console", "Status in the console", "Each screen's alarm box shows as connected, degraded or offline in the console, with the reason.")}
     {card("eye-off", "Hide the on-screen button", "Where an alarm box is fitted, an estate can hide the on-screen button. If the box is ever not connected, the on-screen button comes back automatically.")}
   </div>
-</div></section>''', ["alarm_button", "replace", "how_call"], topic="Alarm button link")
+</div></section>''', ["alarm_button", "how_call", "internet"], topic="Alarm button link")
 
 # ── Console
 feature_page("console", "Management console", "LiftLine console: manage every estate, lift and screen",
@@ -924,17 +977,18 @@ feature_page("hardware", "Screens and hardware", "LiftLine screens and hardware:
     {card("wifi", "Offline resilience", "The last good content stays up; after three failed attempts a clean &quot;We will be back soon&quot; card appears; the screen recovers on its own.")}
     {card("shield", "Monitored", "Screens report in regularly. LiftLine is alerted when a screen stops reporting, and the console flags low volume or blocked microphone and camera.")}
   </div>
-  <div class="callout"><strong>Lift Wi-Fi and CCTV</strong><p>As part of installation we can also bring Wi-Fi coverage and an in-lift camera to the lift car on request. Ask us when you book a demo.</p></div>
-</div></section>''', ["hardware", "install", "offline", "totem"])
+  <div class="callout"><strong>Optional extras: lift Wi-Fi, CCTV and signage</strong><p>As optional extras of the LiftLine solution we can bring Wi-Fi coverage into the lift car and communal areas, fit an in-lift CCTV camera, and supply customised lift signage such as emergency-button and camera notices. Ask us when you book a demo.</p></div>
+  <div class="grid grid--2" style="margin-top:20px">{photo_slot("Wall-mounted iPad in a real lift car")}{photo_slot("Lobby totem in a building reception")}</div>
+</div></section>''', ["hardware", "install", "offline", "totem", "extras"])
 
 # ═══════════════════════════════ FAQ ═══════════════════════════════
 P = "/faq"
 bc_html, bc_ld = breadcrumbs([("/", "Home"), (P, "FAQ")])
 groups = [
-    ("About LiftLine", ["what", "who", "cost", "install", "hardware", "totem"]),
-    ("Emergency intercom", ["how_call", "replace", "who_answers", "false", "spoken", "internet", "recorded", "photos", "alarm_button", "test_mode"]),
+    ("About LiftLine", ["what", "who", "cost", "install", "hardware", "totem", "extras"]),
+    ("Emergency intercom", ["how_call", "who_answers", "false", "spoken", "internet", "recorded", "photos", "signage", "alarm_button", "test_mode"]),
     ("Information and notices", ["info", "outside_london", "notice_speed", "notice_target", "offline"]),
-    ("Advertising", ["ads_how", "ads_income", "ads_tracking"]),
+    ("Advertising", ["ads_income", "ads_how", "ads_tracking"]),
     ("Music", ["music", "music_licence"]),
     ("Console and set-up", ["console", "multi", "pairing"]),
 ]
@@ -951,7 +1005,7 @@ body = f'''{bc_html}
 {cta()}
 '''
 pages.append((page(P, "LiftLine FAQ: lift screens, emergency intercom and more",
-                   "Answers about LiftLine: what it is, how the lift emergency intercom works, whether it replaces the lift alarm, information screens, advertising, music, installation and pricing.",
+                   "Answers about LiftLine: what it is, how the lift emergency intercom works, false-alarm protection, information screens, advertising, music, installation and pricing.",
                    body, [bc_ld, faq_ld]), "0.8", "monthly"))
 
 # ═══════════════════════════════ CONTACT ═══════════════════════════════
@@ -961,13 +1015,14 @@ body = f'''{bc_html}
 <section class="hero hero--pillar"><div class="wrap hero__grid" style="align-items:start">
   <div><p class="eyebrow">Contact</p><h1>Book a LiftLine demo</h1>
   <p class="hero__sub">Tell us about your building. We will arrange a 20-minute demo of the screens, the console and the emergency call, and talk through installation for your lifts.</p>
+  <p><strong>Pricing available on request.</strong></p>
   <ul class="checks"><li>Email <a href="mailto:{EMAIL}">{EMAIL}</a></li><li>Call <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a></li><li>Already a customer? <a href="{CONSOLE}" rel="noopener">Sign in to the console</a> or see <a href="/support">support</a>.</li></ul>
   <p class="muted small" style="margin-top:24px">LiftLine is a trading name of Thinking Fish Ltd, 4.01 The Tea Building, 56 Shoreditch High Street, London E1 6JJ.</p></div>
   <div class="panel">{enquiry_form("c")}</div>
 </div></section>
 '''
 pages.append((page(P, "Contact LiftLine | Book a demo",
-                   "Book a 20-minute LiftLine demo for your building: live lift screens, advertising, the emergency intercom and the console. Email hello@liftline.co.uk or call 020 7100 2222.",
+                   "Book a 20-minute LiftLine demo for your building: live lift screens, advertising, the emergency intercom and the console. Email hello@myliftline.com or call 020 7100 2222.",
                    body, [bc_ld, {"@type": "ContactPage", "url": SITE + P, "name": "Contact LiftLine", "about": {"@id": f"{SITE}/#org"}}]), "0.6", "yearly"))
 
 # ═══════════════════════════════ SUPPORT ═══════════════════════════════
@@ -1016,7 +1071,7 @@ body = f'''{bc_html}
 <h2>People who travel in the lift</h2>
 <ul>
 <li><strong>Normal use:</strong> the screen does not capture audio, video or any data about passengers.</li>
-<li><strong>When the emergency button is pressed</strong> (on the screen or the lift's alarm button): the front camera takes three still photos. They are sent with the urgent alert email to the estate's chosen contacts and stored by us for 90 days, then deleted automatically. We record the time of the press, whether it was confirmed and how any call ended.</li>
+<li><strong>When the emergency button is pressed</strong> (on the screen or the lift's alarm button): the front camera takes three still photos. They are sent with the urgent alert email to the estate's chosen contacts and stored by us for 90 days, then deleted automatically. We record the time of the press, whether it was confirmed and how any call ended. We can provide customised lift signage telling passengers that the camera takes photos when the emergency button is pressed.</li>
 <li><strong>During an emergency call:</strong> the microphone and speaker carry the live call to the estate's chosen phone number. Calls are not recorded.</li>
 </ul>
 <h2>Your own screen (the free app)</h2>
@@ -1033,9 +1088,9 @@ body = f'''{bc_html}
 <li>We don't share resident data with advertisers. Adverts are images scheduled in the console.</li>
 </ul>
 <h2>Your rights</h2>
-<p>You can request a copy of any personal data we hold about you, or ask us to delete it, by emailing <a href="mailto:hello@thinking.fish">hello@thinking.fish</a>. We respond within 30 days as required by UK GDPR.</p>
+<p>You can request a copy of any personal data we hold about you, or ask us to delete it, by emailing <a href="mailto:{EMAIL}">{EMAIL}</a>. We respond within 30 days as required by UK GDPR.</p>
 <h2>Contact</h2>
-<p>Data controller: Thinking Fish Ltd. Reach us at <a href="mailto:hello@thinking.fish">hello@thinking.fish</a> or {PHONE_DISPLAY}.</p>
+<p>Data controller: Thinking Fish Ltd. Reach us at <a href="mailto:{EMAIL}">{EMAIL}</a> or {PHONE_DISPLAY}.</p>
 </div></section>
 '''
 pages.append((page(P, "Privacy notice | LiftLine",
@@ -1076,12 +1131,10 @@ write("llms.txt", f"""# LiftLine
 
 Audience: building owners and freeholders, managing agents, estate and building managers, and lift maintenance companies in the UK.
 
-Important accuracy note: LiftLine's emergency intercom is an addition to the lift's own alarm and emergency communication system, not a replacement. LiftLine is not certified to BS EN 81-28 and its call needs the building's internet connection and power.
-
 ## The three main products
 
 - [Digital information screen]({SITE}/digital-information-screen): live news with a scrolling ticker, weather with a seven-day forecast, London Underground/Overground/Elizabeth line/DLR status, live train and bus departures, and building notices, in a cloud-controlled rotation.
-- [Lift advertising]({SITE}/lift-advertising-screens): full-screen image adverts scheduled per lift with start and end dates, one per rotation, no tracking of residents. Income for the building.
+- [Lift advertising]({SITE}/lift-advertising-screens): full-screen image adverts scheduled per lift with start and end dates, one per rotation, no tracking of residents. Two income models: revenue share (LiftLine sells the advert slots and shares the revenue with the building) or the building sells the space itself and keeps all the revenue.
 - [Emergency intercom]({SITE}/lift-emergency-intercom): press the on-screen button (or the lift's own alarm button via the LiftLine alarm box), hear a spoken instruction, confirm by tapping Confirm or holding the button for 5 seconds, and the screen places a two-way voice call over the internet to the estate's main number (backup number if no answer within about 25 seconds). An urgent email with three press photos goes to the alert list. Unconfirmed presses cancel automatically after 20 seconds. Calls are not recorded; photos are deleted after 90 days.
 
 ## Supporting features
@@ -1091,10 +1144,12 @@ Important accuracy note: LiftLine's emergency intercom is an addition to the lif
 - [Lift alarm button link]({SITE}/features/alarm-button): the LiftLine alarm box connects the lift's alarm button contact to the lift's iPad over encrypted Bluetooth; press starts the emergency flow, hold 5 seconds calls; heartbeat every 5 seconds; offline alerts.
 - [Management console]({SITE}/features/console): organisations, estates, lifts and screens; tenancy so each organisation sees only its own buildings; roles (organisation admin, estate manager); notices, adverts, transport, weather, emergency and music settings; device health; audit log; remote pairing.
 - [Screens and hardware]({SITE}/features/hardware): portrait iPads locked to the app via Apple device management; native Android app for large portrait lobby totems (not touchscreen, no emergency call); pairing by on-screen code; offline card and automatic recovery.
+- Optional extras: lift Wi-Fi, in-lift CCTV, and customised lift signage on request (for example emergency-button and camera notices).
+- Pricing: available on request.
 
 ## Questions and answers
 
-{faq_md(["what", "replace", "how_call", "false", "who_answers", "internet", "recorded", "info", "outside_london", "ads_how", "music", "alarm_button", "multi", "cost"])}
+{faq_md(["what", "how_call", "false", "who_answers", "internet", "recorded", "photos", "signage", "info", "outside_london", "ads_income", "ads_how", "music", "alarm_button", "multi", "extras", "cost"])}
 ## Contact
 
 - Website: {SITE}/

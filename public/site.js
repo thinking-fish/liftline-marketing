@@ -68,7 +68,7 @@
             if (err) err.remove();
           } else {
             if (!err) { err = document.createElement("p"); err.className = "form__err"; err.setAttribute("role", "alert"); form.prepend(err); }
-            err.textContent = "Sorry, that did not send. Please email hello@liftline.co.uk instead.";
+            err.textContent = "Sorry, that did not send. Please email hello@myliftline.com instead.";
           }
         });
     });
