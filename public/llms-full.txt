@@ -47,6 +47,20 @@ Screen order, timings, stations and settings are changed centrally and reach eve
 Optional extras: lift Wi-Fi and CCTV
 Add Wi-Fi coverage in the lift car and communal areas, and an in-lift CCTV camera, as part of your LiftLine installation. We can also supply customised lift signage, such as emergency-button and camera notices.
 
+## A standalone totem screen for your reception
+
+Alongside the lift screens, LiftLine comes as a freestanding portrait totem, ideal for the reception or lobby of a residential or office building. It works on its own, so you can have one in reception without screens in the lifts, or run both together.
+
+- The same content as the lift screens: local news, weather, Tube status and live departures, the building's notices and adverts.
+
+- Managed from the same console: update notices and adverts for the totem and the lifts in one place, and pair it remotely by code.
+
+- Background music for the lobby, with the same station, volume and hours controls.
+
+- Large portrait screen (for example 43 or 55 inch) on a slim freestanding stand, so no wall fixing is needed.
+
+Illustration
+
 ## From survey to live screens
 
 ### We fit the screen
@@ -695,6 +709,9 @@ Screens report in regularly. LiftLine is alerted when a screen stops reporting, 
 
 Optional extras: lift Wi-Fi, CCTV and signage
 As optional extras of the LiftLine solution we can bring Wi-Fi coverage into the lift car and communal areas, fit an in-lift CCTV camera, and supply customised lift signage such as emergency-button and camera notices. Ask us when you book a demo.
+
+### Standalone reception totem
+The lobby totem also works on its own: a freestanding portrait screen for the reception of a residential or office building, with no lift screens needed. It shows the same news, weather, transport, notices and adverts, plays the lobby's background music, and is managed from the same console.Illustration
 
 ## Frequently asked questions
 

@@ -519,6 +519,32 @@ def photo_slot(what, ratio="4 / 3"):
             f'<span class="slot__tag">PHOTO PLACEHOLDER</span><span>{what}</span></figure>')
 
 
+TOTEM_IMG = ('<figure class="totem-fig"><img src="/assets/totem-reception.webp" srcset="/assets/totem-reception-800.webp 800w, /assets/totem-reception.webp 1536w" '
+             'sizes="(max-width: 900px) 100vw, 560px" width="1536" height="1024" loading="lazy" '
+             'alt="Illustration of a freestanding LiftLine totem screen in a residential building reception, showing local news and weather">'
+             '<figcaption>Illustration</figcaption></figure>')
+
+
+def totem_section(paper=False):
+    return f'''<section class="section{' section--paper' if paper else ''}" id="totem"><div class="wrap">
+  <div class="split">
+    <div>
+      <p class="eyebrow">For receptions and lobbies</p>
+      <h2>A standalone totem screen for your reception</h2>
+      <p>Alongside the lift screens, LiftLine comes as a freestanding portrait totem, ideal for the reception or lobby of a residential or office building. It works on its own, so you can have one in reception without screens in the lifts, or run both together.</p>
+      <ul class="checks">
+        <li><strong>The same content as the lift screens:</strong> local news, weather, Tube status and live departures, the building's notices and adverts.</li>
+        <li><strong>Managed from the same console:</strong> update notices and adverts for the totem and the lifts in one place, and pair it remotely by code.</li>
+        <li><strong>Background music</strong> for the lobby, with the same station, volume and hours controls.</li>
+        <li><strong>Large portrait screen</strong> (for example 43 or 55 inch) on a slim freestanding stand, so no wall fixing is needed.</li>
+      </ul>
+      <div class="btn-row"><a class="btn btn--primary" href="/contact" data-enquiry data-topic="Lobby totem">Ask about a reception totem</a><a class="btn btn--ghost" href="/features/hardware">Screens and hardware</a></div>
+    </div>
+    {TOTEM_IMG}
+  </div>
+</div></section>'''
+
+
 def testimonial_block():
     if not TESTIMONIAL:
         return ""  # hidden until Avantgarde Place's real words arrive
@@ -596,6 +622,7 @@ home = f'''
   <div class="callout" style="margin-top:28px"><strong>Optional extras: lift Wi-Fi and CCTV</strong><p>Add Wi-Fi coverage in the lift car and communal areas, and an in-lift CCTV camera, as part of your LiftLine installation. We can also supply customised lift signage, such as emergency-button and camera notices.</p></div>
 </div></section>
 
+{totem_section(paper=True)}
 {PHOTO_STRIP}
 {testimonial_block()}
 <section class="section section--navy"><div class="wrap">
@@ -1073,7 +1100,8 @@ feature_page("hardware", "Screens and hardware", "LiftLine screens and hardware:
     {card("shield", "Monitored", "Screens report in regularly. LiftLine is alerted when a screen stops reporting, and the console flags low volume or blocked microphone and camera.")}
   </div>
   <div class="callout"><strong>Optional extras: lift Wi-Fi, CCTV and signage</strong><p>As optional extras of the LiftLine solution we can bring Wi-Fi coverage into the lift car and communal areas, fit an in-lift CCTV camera, and supply customised lift signage such as emergency-button and camera notices. Ask us when you book a demo.</p></div>
-  <div class="grid grid--2" style="margin-top:20px">{photo_slot("Wall-mounted iPad in a real lift car")}{photo_slot("Lobby totem in a building reception")}</div>
+  <div class="grid grid--2" style="margin-top:20px">{photo_slot("Wall-mounted iPad in a real lift car")}</div>
+  <div class="split" style="margin-top:36px"><div><h3 style="font-size:1.4rem">Standalone reception totem</h3><p>The lobby totem also works on its own: a freestanding portrait screen for the reception of a residential or office building, with no lift screens needed. It shows the same news, weather, transport, notices and adverts, plays the lobby\'s background music, and is managed from the same console.</p><div class="btn-row"><a class="btn btn--primary" href="/contact" data-enquiry data-topic="Lobby totem">Ask about a reception totem</a></div></div>{TOTEM_IMG}</div>
 </div></section>''', ["hardware", "install", "offline", "totem", "extras"])
 
 # ═══════════════════════════════ FAQ ═══════════════════════════════
