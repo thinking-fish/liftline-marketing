@@ -13,6 +13,7 @@ Business claims (pricing, revenue share, Wi-Fi/CCTV) need Andrew's sign-off.
 """
 import html
 import json
+import re
 import pathlib
 import textwrap
 
@@ -27,7 +28,7 @@ UPDATED = "2026-11-29"
 
 # Real lift photos: Andrew will supply them. Until then each slot renders a
 # clearly marked dashed placeholder (set False to hide every slot instead).
-SHOW_PHOTO_PLACEHOLDERS = True
+SHOW_PHOTO_PLACEHOLDERS = False
 # Testimonial (Avantgarde Place has been asked). None = section hidden.
 # Never invent a quote: fill with the real text, name and role when received.
 TESTIMONIAL = None  # e.g. {"quote": "...", "name": "...", "role": "...", "org": "Avantgarde Place"}
@@ -410,6 +411,10 @@ def page(path, title, desc, body, ld=None, og_image="og-default.jpg", out=None, 
 '''
     target = PUB / (out or (path.strip("/") + ".html" if path != "/" else "index.html"))
     target.parent.mkdir(parents=True, exist_ok=True)
+    if not SHOW_PHOTO_PLACEHOLDERS:
+        # Hidden photo slots leave empty grids (and one empty section) behind; drop them so no blank gaps show.
+        doc = re.sub(r'<section class="section section--tight"><div class="wrap"><div class="grid grid--[23]"[^>]*></div></div></section>', "", doc)
+        doc = re.sub(r'<div class="grid grid--[23]"[^>]*></div>', "", doc)
     target.write_text(doc)
     return path
 
