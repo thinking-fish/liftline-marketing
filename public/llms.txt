@@ -70,7 +70,7 @@ Adverts are full-screen images uploaded in the LiftLine console. Each advert has
 Yes. Each estate can switch on background radio, choose a station from a list of UK radio stations managed centrally by LiftLine, and set the volume, the hours and the days it plays. Individual screens can be switched on or off. The music stops the instant the emergency button is pressed and resumes a few seconds after the emergency ends. Playing radio in communal areas normally requires the building to hold TheMusicLicence from PPL PRS.
 
 ### Can LiftLine connect to the lift's existing alarm button?
-Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine screen over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The screen checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
+Yes. LiftLine works with your lift's existing alarm button, so passengers can use the button they already know: a press starts the same guided emergency call as the button on the screen. The link is monitored around the clock, so you are told straight away if it ever stops working.
 
 ### Can one company manage many buildings in LiftLine?
 Yes. LiftLine is multi-estate and multi-tenant: an organisation such as a managing agent holds many estates, each with its own lifts and screens, and users only see their own organisation's buildings. Users can be organisation admins or estate managers.

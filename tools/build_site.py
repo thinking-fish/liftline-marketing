@@ -147,7 +147,7 @@ FAQ = {
     "music_licence": ("Do I need a music licence to play radio in a lift?",
                       "Usually, yes. Playing radio in communal areas such as lifts and lobbies normally needs the building to hold TheMusicLicence from PPL PRS. LiftLine's music is off by default and the console reminds you to check the licence before switching it on."),
     "alarm_button": ("Can LiftLine connect to the lift's existing alarm button?",
-                     "Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine screen over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The screen checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline."),
+                     "Yes. LiftLine works with your lift's existing alarm button, so passengers can use the button they already know: a press starts the same guided emergency call as the button on the screen. The link is monitored around the clock, so you are told straight away if it ever stops working."),
     "info": ("What information does a LiftLine screen show?",
              "A LiftLine screen rotates through live news headlines with a scrolling news ticker, local weather with a seven-day forecast, the status of London Underground, Overground, Elizabeth line and DLR lines, live departures from the nearest station, bus departures from chosen stops, and the building's own notices. The order of screens is set in the cloud and empty screens are skipped automatically."),
     "outside_london": ("Does LiftLine work outside London?",

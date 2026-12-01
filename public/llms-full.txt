@@ -493,7 +493,7 @@ Yes. We can provide customised lift signage on request, for example notices expl
 
 Q: Can LiftLine connect to the lift's existing alarm button?
 
-Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine screen over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The screen checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
+Yes. LiftLine works with your lift's existing alarm button, so passengers can use the button they already know: a press starts the same guided emergency call as the button on the screen. The link is monitored around the clock, so you are told straight away if it ever stops working.
 
 Q: Can we test the LiftLine emergency call without alarming anyone?
 
@@ -711,7 +711,7 @@ Where an alarm box is fitted, an estate can hide the on-screen button. If the bo
 
 Q: Can LiftLine connect to the lift's existing alarm button?
 
-Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine screen over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The screen checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
+Yes. LiftLine works with your lift's existing alarm button, so passengers can use the button they already know: a press starts the same guided emergency call as the button on the screen. The link is monitored around the clock, so you are told straight away if it ever stops working.
 
 Q: How does the LiftLine emergency intercom work?
 
@@ -904,7 +904,7 @@ Yes. We can provide customised lift signage on request, for example notices expl
 
 Q: Can LiftLine connect to the lift's existing alarm button?
 
-Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine screen over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The screen checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
+Yes. LiftLine works with your lift's existing alarm button, so passengers can use the button they already know: a press starts the same guided emergency call as the button on the screen. The link is monitored around the clock, so you are told straight away if it ever stops working.
 
 Q: Can we test the LiftLine emergency call without alarming anyone?
 
