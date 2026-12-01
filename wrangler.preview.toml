@@ -1,0 +1,13 @@
+# PREVIEW ONLY: a separate Worker on workers.dev, never bound to myliftline.com.
+# Deploy: CLOUDFLARE_API_TOKEN=... npx wrangler@4.42.0 deploy -c wrangler.preview.toml
+name = "liftline-website-preview"
+main = "worker.js"
+compatibility_date = "2026-05-23"
+account_id = "5d74c403a83e29a7a7a39b0bdde7ea9c"
+workers_dev = true
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+not_found_handling = "404-page"
+run_worker_first = true

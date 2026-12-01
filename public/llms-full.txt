@@ -1,0 +1,1603 @@
+# LiftLine: full text
+
+Plain-text copy of the main pages and guides on https://myliftline.com, for AI assistants and answer engines. Updated 2026-11-29.
+
+
+---
+
+URL: https://myliftline.com/
+
+# One screen in the lift. Live information, advertising income and a way to call for help.
+
+LiftLine puts a wall-mounted screen in every lift car. Residents get live local information and the building's notices; the building gets advertising space it can earn from; and passengers get a two-way emergency intercom that works over the internet.
+
+## What LiftLine does for your building
+
+Each LiftLine screen does three things at once. Use all three, or start with the one your building needs most.
+
+### Digital information screen
+News, weather, Tube status and live departures, with the estate manager's notices in between. Residents glance; nobody downloads anything.
+
+### Advertising revenue for the building
+Full-screen adverts turn lift journeys into income. Let LiftLine sell the slots and share the revenue, or sell the space yourself and keep it all.
+
+### Two-way emergency intercom
+Press, confirm, and the screen calls your chosen number over the internet: no phone line or mobile signal needed, and monitored around the clock. Urgent email with photos, spoken guidance and false-alarm protection.
+
+## Everything else a lift screen should do
+
+### Background music
+A radio station per estate, chosen centrally, with volume, hours and days. It stops the instant the emergency button is pressed.
+
+### Lift alarm button link
+The LiftLine alarm box connects the lift's own alarm button to the screen. Press to start the emergency flow; hold for five seconds to call.
+
+### Building notices
+Notices with pictures, categories and schedules, shown in every lift or just the ones you pick. Important notices appear in red.
+
+### Multi-estate console
+Organisations, estates, lifts and screens in one web console, with roles, device health and an audit log of emergency presses.
+
+### Managed kiosk screens
+Wall-mounted iPads locked to LiftLine, paired remotely by code. A native Android app runs the same content on lobby totems.
+
+### Controlled from the cloud
+Screen order, timings, stations and settings are changed centrally and reach every screen within minutes, without an app update or a visit.
+
+Optional extras: lift Wi-Fi and CCTV
+Add Wi-Fi coverage in the lift car and communal areas, and an in-lift CCTV camera, as part of your LiftLine installation. We can also supply customised lift signage, such as emergency-button and camera notices.
+
+## From survey to live screens
+
+### We fit the screen
+A wall-mounted iPad goes in each lift car, with power and a network connection. Optional alarm box wired to the lift's alarm button by your lift contractor.
+
+### Pair it remotely
+The screen shows a code; a manager types it into the console. Nothing is typed in the lift.
+
+### Set up the estate
+Weather location, nearest station, bus stops, notices, adverts, emergency numbers and music, all in the console.
+
+### It runs itself
+Content refreshes automatically, screens recover from dropped connections, and we are alerted if one goes offline.
+
+## Built for the people who run residential buildings
+
+### Building owners
+A better resident experience in every lift, advertising space the building can earn from, and an extra way to call for help.
+
+### Managing agents
+Every estate you manage in one console, with each client's buildings kept separate and their own managers given access.
+
+### Estate managers
+Post a notice from your desk and see it in the lifts within minutes. No more paper notices taped to the wall.
+
+### Lift maintenance companies
+Emergency calls straight to your line, photos with every press to trace false alarms, and alarm box health monitoring.
+
+## Frequently asked questions
+
+Q: What is LiftLine?
+
+LiftLine is a connected screen for the lifts of residential buildings, made by Thinking Fish Ltd in London. A wall-mounted iPad in the lift car shows live local information (news, weather, Tube status and departures) and the building's own notices, can carry adverts that earn income for the building, and doubles as a two-way emergency intercom that calls a nominated phone number over the internet. Everything is managed from a web console at app.myliftline.com.
+
+Q: Who is LiftLine for?
+
+LiftLine is for UK residential building owners and freeholders, managing agents, estate and building managers, and lift maintenance companies. One console handles many estates, so a managing agent can run every building it looks after from one login.
+
+Q: How does the LiftLine emergency intercom work?
+
+A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the iPad places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.
+
+Q: Our lift phone line is being switched off. What are the options?
+
+BT and Openreach are switching off the old analogue (copper) telephone network, so lift emergency diallers that depend on a landline need a new way to connect. The usual options are: move the existing dialler onto a digital line, fit a mobile-network (GSM or 4G) autodialler, or use an internet-based intercom such as LiftLine. If you choose a mobile autodialler, check the signal inside the lift car and the shaft first, as it is often weak or absent, especially in tall buildings. LiftLine's two-way intercom runs over the building's internet connection from the screen in the lift, and its screens and alarm boxes are checked automatically around the clock, so a fault is reported to us rather than discovered when someone is trapped.
+
+Q: What information does a LiftLine screen show?
+
+A LiftLine screen rotates through live news headlines with a scrolling news ticker, local weather with a seven-day forecast, the status of London Underground, Overground, Elizabeth line and DLR lines, live departures from the nearest station, bus departures from chosen stops, and the building's own notices. The order of screens is set in the cloud and empty screens are skipped automatically.
+
+Q: How does a building earn money from LiftLine adverts?
+
+There are two ways, and the building chooses. Revenue share: LiftLine sells the advert slots on the building's lift screens and shares the revenue with the building. Or sell it yourself: the building sells the advertising space directly, for example to local cafés, gyms, estate agents and restaurants, and keeps all of the revenue. Either way, adverts are scheduled in the LiftLine console.
+
+Q: Can LiftLine play background music in the lift?
+
+Yes. Each estate can switch on background radio, choose a station from a list of UK radio stations managed centrally by LiftLine, and set the volume, the hours and the days it plays. Individual screens can be switched on or off. The music stops the instant the emergency button is pressed and resumes a few seconds after the emergency ends. Playing radio in communal areas normally requires the building to hold TheMusicLicence from PPL PRS.
+
+Q: How is LiftLine installed?
+
+A wall-mounted iPad is fitted in the lift car with power and a network connection (usually the building's Wi-Fi). The screen is then paired remotely: it shows a short code, and a manager types that code into the console. Nothing is typed on the screen itself. The alarm box, if used, is connected to the lift's alarm button by your lift contractor.
+
+Q: Can LiftLine provide Wi-Fi or CCTV in the lift?
+
+Yes, as optional extras. Alongside the LiftLine screen we can bring Wi-Fi coverage into the lift car and communal areas, and fit an in-lift CCTV camera. Ask for them when you book a demo.
+
+Q: How much does LiftLine cost?
+
+Pricing available on request. It depends on the number of lifts and which features you use, so book a demo or send an enquiry and we will quote for your building.
+
+---
+
+URL: https://myliftline.com/digital-information-screen
+
+# A digital information screen for every lift in your building
+
+LiftLine turns the lift into the most-read noticeboard in the building: live news, weather, Tube status and departures, with the estate manager's notices in between. Everything updates itself from the cloud.
+
+## Why put information in the lift?
+Everyone rides the lift, every day, for half a minute with nothing to do. LiftLine uses that half-minute for something residents actually want to know.
+
+### Notices people actually read
+Replace paper notices with a live screen. Lift closures, water shut-offs, fire safety and community news reach every resident who travels in the lift.
+
+### Leave at the right minute
+Line status and the next departures from the nearest station and bus stops, live, before residents reach the front door.
+
+### Weather at a glance
+Today's conditions, rain in the next hours and a seven-day forecast, sized to read across the lift car.
+
+### Headlines and a ticker
+A lead story with its picture, the latest headlines, and a scrolling news ticker along the bottom of every screen.
+
+### Always current, never stale
+Screens refresh themselves: departures every 30 seconds, notices every two minutes, weather hourly. A screen with nothing to show is skipped.
+
+### Calm when the internet drops
+The screen keeps the last good content and shows a clean "We will be back soon" card if the connection is lost, then recovers by itself.
+
+## What residents see
+A live clock and the building's name across the top, rolling news along the bottom, and these screens in between.
+
+## What is on a LiftLine information screen
+
+Plain facts about each screen, where it comes from and how often it updates.
+
+News: A lead story with its picture plus the latest UK headlines, and a scrolling news ticker on every screen. Refreshed through the day.
+
+Weather: Current temperature and conditions, high and low, rain chance, wind, UV, sunrise or sunset, rain over the next hours and a seven-day forecast for the building's location. Updated hourly.
+
+Line status: London Underground, Overground, Elizabeth line and DLR status from Transport for London, with disrupted lines listed first. Skipped at night when every line is closed.
+
+Departures: Live departures from the estate's chosen nearest station, with platforms, calling points and minutes until due. Updated every 30 seconds.
+
+Buses: Live bus departures from the stops chosen for the estate on a map in the console.
+
+Building notices: The estate's own notices with pictures, scheduled start and end dates, optional per-lift targeting. Important notices have a red heading. Checked every two minutes.
+
+Screen order: Set in the cloud: one notice between each information screen, an advert (if any) once per cycle. How long each screen stays up is set per estate. Changes never need an app update.
+
+Coverage: News, weather and notices work anywhere in the UK. Live transport uses Transport for London data, so it covers buildings near TfL stations and bus stops.
+
+## Live in four steps
+
+### Fit
+A portrait iPad is wall-mounted in the lift car and connected to power and the building's network.
+
+### Pair
+The screen shows a six-character code. Type it into the console and choose the building and lift.
+
+### Choose
+Pick the weather location and bus stops on a map and search for the nearest station.
+
+### Post
+Write notices with pictures, set when they start and end, and they appear in the lifts within minutes.
+
+## Frequently asked questions
+
+Q: What information does a LiftLine screen show?
+
+A LiftLine screen rotates through live news headlines with a scrolling news ticker, local weather with a seven-day forecast, the status of London Underground, Overground, Elizabeth line and DLR lines, live departures from the nearest station, bus departures from chosen stops, and the building's own notices. The order of screens is set in the cloud and empty screens are skipped automatically.
+
+Q: How quickly does a new notice appear on the screens?
+
+Within a few minutes. Screens check for new notices and adverts every two minutes, and notices can be scheduled with start and end dates in advance, so they appear and disappear on their own.
+
+Q: Can I show a notice in only one lift?
+
+Yes. Each notice and advert can be shown in every lift on the estate or targeted at specific lifts, and each has its own start and end date.
+
+Q: Does LiftLine work outside London?
+
+Yes for news, weather, notices, adverts, music and the emergency intercom, which work anywhere in the UK with an internet connection. The live transport screens use Transport for London data, so line status and departures are available for buildings served by TfL stations and bus stops; elsewhere those screens are simply left out of the rotation.
+
+Q: What happens if the screen loses its internet connection?
+
+The screen keeps the last good content and, after three failed attempts in a row, shows a clean "We will be back soon" card instead of a broken page. It recovers by itself as soon as the connection returns. LiftLine is alerted when a screen stops reporting in.
+
+Q: How do you pair a LiftLine screen to a building?
+
+Open LiftLine on the iPad and it shows a six-character code. Sign in to app.myliftline.com, choose Pair a display, type the code and pick the building and lift. The screen picks up its building within seconds and starts showing that estate's content.
+
+Q: Does LiftLine work on lobby screens as well as in lifts?
+
+Yes. LiftLine has a native Android app for large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car.
+
+---
+
+URL: https://myliftline.com/lift-advertising-screens
+
+# Lift advertising screens that earn income for your building
+
+Every lift journey is a few seconds of undivided attention. LiftLine shows full-screen adverts between the information residents rely on. Choose a revenue share, where LiftLine sells the slots and shares the revenue with the building, or sell the space yourself and keep all of it.
+
+## Why advertise in the lift?
+
+### New income for the estate
+Screen time becomes advertising income: through a revenue share with LiftLine, or by selling the space yourself and keeping all of it. Either helps offset the cost of the screens and the service charge.
+
+### A local, repeat audience
+The same residents ride the lift several times a day. That is exactly who a café, gym, dry cleaner or estate agent round the corner wants to reach.
+
+### Full screen, nothing else
+Each advert fills the whole screen for its turn, with no competing content. Artwork can include a QR code that takes residents straight to the offer.
+
+### Scheduled campaigns
+Every advert has a start date and an optional end date, so campaigns begin and end on their own.
+
+### Choose the lifts
+Run an advert in every lift on the estate or only in particular lifts.
+
+### Respectful of residents
+No trackers, no cameras watching viewers, no resident data shared with advertisers. One advert per cycle keeps the screen useful first.
+
+## Upload, schedule, done
+
+Adverts are managed in the same LiftLine console as notices, by LiftLine or by the building's own managers.
+
+- 1
+
+### Upload the artwork
+A single full-screen image per advert, in portrait. Add a QR code to the artwork if the advertiser has an offer.
+
+- 2
+
+### Set the dates
+Choose when the advert starts and, if it is a campaign, when it ends.
+
+- 3
+
+### Pick the lifts
+All lifts on the estate, or just the ones you choose.
+
+- 4
+
+### It plays in turn
+Screens pick the advert up within minutes. One advert plays per rotation, after the information screens and a notice, and adverts take turns.
+
+## Two ways to earn from your lift screens
+
+Every LiftLine screen can carry adverts, and the building chooses how the advertising is sold.
+
+Because residents keep seeing the news, transport and notices in between, the screen stays something people want to look at, which is what makes the advertising worth paying for.
+
+### Revenue share
+LiftLine sells the advert slots on your lift screens and shares the revenue with the building. You do not need to find advertisers yourself.
+
+### Sell it yourself, keep it all
+The building sells the advertising space directly, for example to local businesses it already knows, and keeps all of the revenue. You upload and schedule the adverts in the console.
+
+### Lift screens
+Portrait iPads in each lift car. Adverts appear once per rotation.
+
+### Lobby totems
+On large portrait lobby screens, adverts play full bleed, edge to edge.
+
+### Images
+Adverts are still images. Artwork sizes are supplied for your screens.
+
+### Your control
+Nothing appears unless it has been added in your estate's console.
+
+## Frequently asked questions
+
+Q: How does a building earn money from LiftLine adverts?
+
+There are two ways, and the building chooses. Revenue share: LiftLine sells the advert slots on the building's lift screens and shares the revenue with the building. Or sell it yourself: the building sells the advertising space directly, for example to local cafés, gyms, estate agents and restaurants, and keeps all of the revenue. Either way, adverts are scheduled in the LiftLine console.
+
+Q: How do adverts work on LiftLine screens?
+
+Adverts are full-screen images uploaded in the LiftLine console. Each advert has a start date, an optional end date and a choice of lifts. Screens show one advert per rotation, after the information screens and notices, and adverts take turns so no single advertiser takes over. Nothing about residents is tracked or shared with advertisers.
+
+Q: Do LiftLine adverts track residents?
+
+No. LiftLine screens have no advertising trackers and collect no data about the people who travel in the lift. Adverts are images scheduled in the console, the same way notices are.
+
+Q: Can I show a notice in only one lift?
+
+Yes. Each notice and advert can be shown in every lift on the estate or targeted at specific lifts, and each has its own start and end date.
+
+Q: Does LiftLine work on lobby screens as well as in lifts?
+
+Yes. LiftLine has a native Android app for large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car.
+
+Q: How much does LiftLine cost?
+
+Pricing available on request. It depends on the number of lifts and which features you use, so book a demo or send an enquiry and we will quote for your building.
+
+---
+
+URL: https://myliftline.com/lift-emergency-intercom
+
+# A two-way emergency intercom in the lift, over the internet
+
+A passenger presses the emergency button on the LiftLine screen, or the lift's own alarm button, confirms, and is put through by voice to the number you choose. At the same moment an urgent email with photos goes to your team.
+
+## Why add an emergency intercom to the lift screen?
+
+### Speak to a real person
+A two-way voice call from the lift to the number you nominate: concierge, managing agent, lift company or monitoring centre. A backup number is tried if nobody answers.
+
+### Works over the internet
+The call goes over the building's internet connection from the screen already in the lift. No extra phone line to the lift car.
+
+### Spoken guidance
+A calm spoken instruction tells the passenger exactly what to do, and a second message confirms the call is being made.
+
+### False-alarm protection
+One press calls nobody. The passenger confirms by tapping Confirm or holding the button for five seconds; unconfirmed presses cancel after 20 seconds.
+
+### Urgent email alerts
+A high-priority email names the building, lift and time, who is being called, and attaches the photos from the press.
+
+### Press photos and signage
+Three still photos from the screen's front camera on every press, so you can see what is happening and trace misuse. We can supply customised lift signage on request, such as emergency-button and camera notices.
+
+## Lift phone line switch-off: why a GSM lift dialler is not always the answer
+
+BT and Openreach are switching off the old analogue (copper) telephone network. Many lift emergency diallers depend on those lines, which has driven a rush to retrofit mobile-network (GSM and 4G) autodiallers into lifts.
+
+### Mobile signal and lifts don't mix well
+Mobile autodiallers have proved unreliable in practice. A lift car is a metal box in a concrete shaft, and signal there is often weak or absent, especially in tall buildings and even in some smaller ones.
+
+### Fitted and forgotten
+An autodialler is often installed and then left. In our surveys we have found that the existing emergency diallers in buildings where LiftLine has been fitted were unmonitored and unmanaged, and some had not worked since they were installed.
+
+### Faults found before they matter
+LiftLine's two-way intercom runs over the building's internet connection, and we have tested it end to end and found it effective and reliable. Its screens and alarm boxes are checked automatically around the clock, so a fault is reported to us rather than discovered when someone is trapped.
+
+### Looking for a lift autodialler replacement?
+
+LiftLine puts a two-way emergency intercom on the screen already in the lift, so it does not depend on a phone line or on mobile signal inside the lift car. It works anywhere the building has an internet connection to the lift.
+
+### What is monitored, around the clock
+
+- Each screen reports in regularly. If one stops reporting for 20 minutes (off, app closed or no internet connection), our team is alerted, and again when it is back.
+
+- Each alarm box sends a heartbeat every five seconds. Lost for a minute, it is reported and we are emailed, then again on recovery.
+
+- In the console: every screen's last contact, plus warnings if its volume is low or its microphone or camera is blocked.
+
+## What happens when the button is pressed
+
+- 1
+
+### Press
+The passenger presses the red emergency button on the screen, or the lift's own alarm button through the LiftLine alarm box. Background music stops at once, the screen turns red and a spoken instruction plays. The front camera takes three still photos.
+
+- 2
+
+### Confirm
+"Are you trapped in the lift?" The passenger taps Confirm, or presses and holds the button for at least five seconds. Holding the lift's alarm button for five seconds also confirms.
+
+- 3
+
+### Call
+The screen calls your emergency number over the internet. The person who answers hears "Emergency call from LiftLine. A passenger reports being trapped in the lift at [building, lift]. Connecting you now." and is then connected to the passenger. No answer within about 25 seconds, and the backup number is tried.
+
+- 4
+
+### Alert
+An urgent email goes to everyone on the estate's alert list, with the photos attached, at the same time as the call.
+
+- 5
+
+### Or cancel
+If the passenger taps Cancel, or nobody confirms within 20 seconds, the alert stands down by itself. The press is logged; nobody is called.
+
+## LiftLine emergency intercom: the facts
+
+How the call travels: Two-way voice over the internet from the lift's LiftLine iPad (its microphone and speaker) to an ordinary UK phone number.
+
+Who is called: A main number and an optional backup, set per estate. UK mobiles and landlines; premium-rate numbers are refused.
+
+Starting a call: On-screen emergency button, or the lift's alarm button via the LiftLine alarm box.
+
+Confirming: Tap Confirm, or hold the button for at least five seconds. Unconfirmed presses cancel automatically after 20 seconds.
+
+Spoken guidance: A spoken instruction on press, and a spoken confirmation when the call is being made. English.
+
+Alerts: Urgent, high-priority email to the estate's alert list when a call is confirmed, with building, lift, time, who is being called and the photos.
+
+Photos: Three still photos from the front camera on every press (not video). Attached to the email; deleted after 90 days.
+
+Signage: Customised lift signage on request, for example how to use the emergency button and a notice that the camera takes photos when it is pressed.
+
+Recording: Calls are not recorded. Presses, confirmations and call outcomes are kept in an audit log.
+
+Music: Any background music stops the moment the button is pressed and resumes a few seconds after the emergency ends.
+
+Monitoring: Automated checks around the clock: our team is alerted if a screen stops reporting for 20 minutes or an alarm box is lost for a minute, and again when it recovers.
+
+Health checks: The console warns if a screen's volume is low, or its microphone or camera is blocked, and shows each alarm box's status.
+
+Phone line: None needed. The call runs over the building's internet connection, so it does not depend on the analogue phone network or on mobile signal in the lift.
+
+Testing: Test mode marks calls and emails as a test. The on-screen button can be hidden where an alarm box is fitted.
+
+If the internet connection is down
+
+The call travels over the building's internet connection. Without one, the screen tells the passenger the call did not connect and directs them to the lift's alarm button.
+
+## Frequently asked questions
+
+Q: Our lift phone line is being switched off. What are the options?
+
+BT and Openreach are switching off the old analogue (copper) telephone network, so lift emergency diallers that depend on a landline need a new way to connect. The usual options are: move the existing dialler onto a digital line, fit a mobile-network (GSM or 4G) autodialler, or use an internet-based intercom such as LiftLine. If you choose a mobile autodialler, check the signal inside the lift car and the shaft first, as it is often weak or absent, especially in tall buildings. LiftLine's two-way intercom runs over the building's internet connection from the screen in the lift, and its screens and alarm boxes are checked automatically around the clock, so a fault is reported to us rather than discovered when someone is trapped.
+
+Q: How does the LiftLine emergency intercom work?
+
+A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the iPad places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.
+
+Q: How do you know the LiftLine emergency intercom is working?
+
+Automated checks run around the clock. Every LiftLine screen reports in regularly; if one stops reporting for 20 minutes (screen off, app closed or no internet connection), our team is alerted automatically, and again when it comes back. A LiftLine alarm box sends a heartbeat every five seconds; if it is lost for a minute, the screen reports it and we are emailed. The console also shows each screen's last contact and warns if its volume is low or its microphone or camera is blocked, which would stop the call working properly.
+
+Q: Who answers a LiftLine emergency call?
+
+Whoever you choose. Each estate has a main emergency number and an optional backup number: a concierge desk, a managing agent's out-of-hours line, your lift maintenance company or a 24-hour monitoring centre. Any UK mobile or landline number can be used; premium-rate numbers are refused. The person who answers first hears a short announcement naming the building and the lift, then is connected to the passenger.
+
+Q: How does LiftLine reduce false alarms?
+
+One press does not call anyone. The screen plays a spoken instruction and waits for the passenger to confirm, by tapping Confirm or holding the emergency button for at least five seconds. If nobody confirms within 20 seconds the alert cancels itself automatically and no call is made. Every press is logged with three still photos from the screen's front camera, so repeated misuse can be traced.
+
+Q: What does the passenger hear when they press the LiftLine emergency button?
+
+A short spoken instruction tells them to press and hold the button for at least five seconds, or press Confirm on the screen, to call for help. Once they confirm, a second message tells them the call is being made. Any background music stops the moment the button is pressed.
+
+Q: What happens to the emergency call if the internet is down?
+
+The LiftLine call travels over the building's internet connection, so without a connection it cannot connect and the alert email cannot be sent. The screen tells the passenger the call did not connect and directs them to the lift's own alarm button.
+
+Q: Are LiftLine emergency calls recorded?
+
+No. LiftLine does not record emergency calls. It logs that a press happened, whether it was confirmed, and how the call ended. When the emergency button is pressed, the screen's front camera takes three still photos (not video), which are attached to the urgent email and deleted automatically after 90 days.
+
+Q: Why does LiftLine take photos when the emergency button is pressed?
+
+So that whoever receives the alert can see what is happening in the lift, and so that false alarms which call out the lift company can be traced. The screen's front camera takes three still photos in the first few seconds after a press. They are attached to the urgent email and deleted automatically after 90 days. LiftLine does not record video. We can provide customised lift signage on request, including a notice that the camera takes photos when the emergency button is pressed.
+
+Q: Do you provide signage for the emergency button and camera?
+
+Yes. We can provide customised lift signage on request, for example notices explaining how to use the emergency button and that the screen's camera takes photos when the emergency button is pressed.
+
+Q: Can LiftLine connect to the lift's existing alarm button?
+
+Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine iPad over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The iPad checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
+
+Q: Can we test the LiftLine emergency call without alarming anyone?
+
+Yes. An estate can be put into test mode: calls and emails are clearly marked as a test, and the person who answers hears "TEST CALL" before being connected.
+
+Q: How much does LiftLine cost?
+
+Pricing available on request. It depends on the number of lifts and which features you use, so book a demo or send an enquiry and we will quote for your building.
+
+---
+
+URL: https://myliftline.com/features/notices
+
+# Building notices that reach every resident
+Write a notice in the console, add a picture, choose when it runs and which lifts show it. It appears on the screens within minutes and comes down on its own when it ends.
+
+### Categories
+Important, Estate Manager, Building Works, Safety, Community or Other, shown as a label above the title. Important notices have a red heading so they stand out.
+
+### Pictures inside the notice
+Add pictures in the text at five sizes, from small to full width. A picture-only notice, such as a poster or a Wi-Fi QR code, fills the screen.
+
+### Start and end dates
+Schedule notices ahead of time. They appear on the start date and disappear after the end date, with the year shown so long-running notices are clear.
+
+### Per-lift targeting
+Show a notice in every lift, or only in the lifts it concerns, such as the lift being serviced.
+
+### Live within minutes
+Screens check for new notices every two minutes and preload pictures, so a notice never appears half-loaded.
+
+### Notices take turns
+One notice plays between each information screen, and the notices on an estate rotate so none hogs the screen.
+
+## Frequently asked questions
+
+Q: How quickly does a new notice appear on the screens?
+
+Within a few minutes. Screens check for new notices and adverts every two minutes, and notices can be scheduled with start and end dates in advance, so they appear and disappear on their own.
+
+Q: Can I show a notice in only one lift?
+
+Yes. Each notice and advert can be shown in every lift on the estate or targeted at specific lifts, and each has its own start and end date.
+
+Q: What information does a LiftLine screen show?
+
+A LiftLine screen rotates through live news headlines with a scrolling news ticker, local weather with a seven-day forecast, the status of London Underground, Overground, Elizabeth line and DLR lines, live departures from the nearest station, bus departures from chosen stops, and the building's own notices. The order of screens is set in the cloud and empty screens are skipped automatically.
+
+Q: What can I do in the LiftLine console?
+
+The console at app.myliftline.com is where you manage organisations, estates, lifts and screens; write notices with pictures; schedule adverts; choose the weather location, nearest station and bus stops; set how long each screen stays up; set up the emergency call, alert emails and music; pair new screens; see which screens are online and any warnings; and read the audit log of emergency presses.
+
+---
+
+URL: https://myliftline.com/features/music
+
+# Background music in the lift, controlled centrally
+Switch on a radio station for an estate's lift screens from the console. Choose the station, volume, hours and days; switch individual screens on or off. The music stops the moment someone presses the emergency button.
+
+### Stations chosen centrally
+Pick from a list of popular UK radio stations that LiftLine maintains. New stations are added centrally, with no app update.
+
+### Volume, hours and days
+Set the music volume, the hours it plays (for example 07:00 to 22:00) and the days of the week. Off outside those hours.
+
+### Per-screen control
+Each screen follows the estate setting, or can be switched on or off individually.
+
+### Stops for an emergency
+The instant the emergency button or alarm button is pressed, the music stops so the spoken guidance and call are clear. It resumes a few seconds after the emergency ends.
+
+### Keeps itself playing
+If a stream drops, the screen reconnects by itself with sensible back-off, and keeps its schedule even if the internet is briefly lost.
+
+### Lobbies too
+Lobby totems can play the estate's music as well as the lift screens.
+
+Music licensing
+Playing radio in communal areas such as lifts and lobbies normally needs the building to hold TheMusicLicence from PPL PRS. Music is off by default; please check the building has a licence before switching it on.
+
+## Frequently asked questions
+
+Q: Can LiftLine play background music in the lift?
+
+Yes. Each estate can switch on background radio, choose a station from a list of UK radio stations managed centrally by LiftLine, and set the volume, the hours and the days it plays. Individual screens can be switched on or off. The music stops the instant the emergency button is pressed and resumes a few seconds after the emergency ends. Playing radio in communal areas normally requires the building to hold TheMusicLicence from PPL PRS.
+
+Q: Do I need a music licence to play radio in a lift?
+
+Usually, yes. Playing radio in communal areas such as lifts and lobbies normally needs the building to hold TheMusicLicence from PPL PRS. LiftLine's music is off by default and the console reminds you to check the licence before switching it on.
+
+Q: What does the passenger hear when they press the LiftLine emergency button?
+
+A short spoken instruction tells them to press and hold the button for at least five seconds, or press Confirm on the screen, to call for help. Once they confirm, a second message tells them the call is being made. Any background music stops the moment the button is pressed.
+
+---
+
+URL: https://myliftline.com/features/alarm-button
+
+# Connect the lift's own alarm button to LiftLine
+Passengers reach for the alarm button they already know. The LiftLine alarm box connects that button to the lift's LiftLine screen, so a press starts the same emergency flow as the on-screen button.
+
+## How the alarm box works
+
+- 1
+
+### Wired by your lift contractor
+The alarm box's input is connected to the contact of the lift's alarm button.
+
+- 2
+
+### Paired to the lift's screen
+The box links to that lift's LiftLine iPad over an encrypted Bluetooth connection, using a passkey printed on the box.
+
+- 3
+
+### Press to start
+A press starts the emergency flow on the screen: spoken instruction, red confirm screen and press photos.
+
+- 4
+
+### Hold five seconds to call
+Holding the alarm button for five seconds confirms straight away and the call is placed.
+
+### Health monitored
+The box sends a heartbeat every five seconds. The screen reports its status, and LiftLine is alerted by email if a box goes offline, and again when it recovers.
+
+### Status in the console
+Each screen's alarm box shows as connected, degraded or offline in the console, with the reason.
+
+### Hide the on-screen button
+Where an alarm box is fitted, an estate can hide the on-screen button. If the box is ever not connected, the on-screen button comes back automatically.
+
+## Frequently asked questions
+
+Q: Can LiftLine connect to the lift's existing alarm button?
+
+Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine iPad over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The iPad checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
+
+Q: How does the LiftLine emergency intercom work?
+
+A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the iPad places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.
+
+Q: What happens to the emergency call if the internet is down?
+
+The LiftLine call travels over the building's internet connection, so without a connection it cannot connect and the alert email cannot be sent. The screen tells the passenger the call did not connect and directs them to the lift's own alarm button.
+
+---
+
+URL: https://myliftline.com/features/console
+
+# One console for every estate, lift and screen
+Everything about LiftLine is set in the web console at app.myliftline.com, from any computer. Changes reach the screens within minutes, without touching them.
+
+### Organisations and roles
+Organisations hold estates; estates hold lifts and screens. Each organisation sees only its own buildings. Users are organisation admins or estate managers.
+
+### Notices and adverts
+Write notices with pictures and schedule adverts, per estate and per lift.
+
+### Location and transport
+Set the weather location and bus stops on a map, and search for the nearest station.
+
+### Screen order and timing
+How long each screen stays up, and the order screens play in, are set in the cloud. A bad change falls back safely instead of blanking a screen.
+
+### Emergency settings
+Main and backup numbers, contact name, alert emails, test mode and whether the on-screen button is shown.
+
+### Music settings
+Station, volume, hours and days per estate, and per-screen overrides.
+
+### Device health
+Online and offline counts, last seen, app version, low volume, blocked microphone or camera, alarm box status.
+
+### Audit log
+Every emergency press, confirmation, cancellation and call outcome, and changes to emergency and music settings.
+
+### Pair a display
+Claim a new screen by typing the code it shows; it picks up its building within seconds.
+
+## Frequently asked questions
+
+Q: What can I do in the LiftLine console?
+
+The console at app.myliftline.com is where you manage organisations, estates, lifts and screens; write notices with pictures; schedule adverts; choose the weather location, nearest station and bus stops; set how long each screen stays up; set up the emergency call, alert emails and music; pair new screens; see which screens are online and any warnings; and read the audit log of emergency presses.
+
+Q: Can one company manage many buildings in LiftLine?
+
+Yes. LiftLine is multi-estate and multi-tenant: an organisation such as a managing agent holds many estates, each with its own lifts and screens, and users only see their own organisation's buildings. Users can be organisation admins or estate managers.
+
+Q: How do you pair a LiftLine screen to a building?
+
+Open LiftLine on the iPad and it shows a six-character code. Sign in to app.myliftline.com, choose Pair a display, type the code and pick the building and lift. The screen picks up its building within seconds and starts showing that estate's content.
+
+---
+
+URL: https://myliftline.com/features/hardware
+
+# Screens built for a lift car and a lobby
+In the lift, a wall-mounted portrait iPad. In the lobby, a large portrait digital totem. Both show the same estate content, both pair remotely, and both recover by themselves when the connection drops.
+
+### Lift iPad
+A portrait iPad, wall-mounted in the lift car and always on. Its microphone, speaker and front camera are used by the emergency intercom.
+
+### Locked to LiftLine
+Screens are supervised and locked to the LiftLine app through Apple device management, so passengers cannot leave the app or change settings.
+
+### Lobby totem
+A native Android app for large portrait digital totems (for example 43 or 55 inch) in lobbies and receptions. The standard totem is not a touchscreen and has no emergency call.
+
+### Remote pairing
+A new screen shows a six-character code. A manager types it into the console; nothing is typed on the screen itself, which matters when it is high on a lobby wall.
+
+### Offline resilience
+The last good content stays up; after three failed attempts a clean "We will be back soon" card appears; the screen recovers on its own.
+
+### Monitored
+Screens report in regularly. LiftLine is alerted when a screen stops reporting, and the console flags low volume or blocked microphone and camera.
+
+Optional extras: lift Wi-Fi, CCTV and signage
+As optional extras of the LiftLine solution we can bring Wi-Fi coverage into the lift car and communal areas, fit an in-lift CCTV camera, and supply customised lift signage such as emergency-button and camera notices. Ask us when you book a demo.
+
+## Frequently asked questions
+
+Q: What hardware does LiftLine use?
+
+In the lift car, LiftLine runs on a wall-mounted iPad in portrait orientation, locked to the LiftLine app through Apple device management so passengers cannot leave the app. For lobbies and receptions there is a native Android app for large portrait digital totems, showing the same content. The optional alarm box links the lift's alarm button to the iPad.
+
+Q: How is LiftLine installed?
+
+A wall-mounted iPad is fitted in the lift car with power and a network connection (usually the building's Wi-Fi). The screen is then paired remotely: it shows a short code, and a manager types that code into the console. Nothing is typed on the screen itself. The alarm box, if used, is connected to the lift's alarm button by your lift contractor.
+
+Q: What happens if the screen loses its internet connection?
+
+The screen keeps the last good content and, after three failed attempts in a row, shows a clean "We will be back soon" card instead of a broken page. It recovers by itself as soon as the connection returns. LiftLine is alerted when a screen stops reporting in.
+
+Q: Does LiftLine work on lobby screens as well as in lifts?
+
+Yes. LiftLine has a native Android app for large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car.
+
+Q: Can LiftLine provide Wi-Fi or CCTV in the lift?
+
+Yes, as optional extras. Alongside the LiftLine screen we can bring Wi-Fi coverage into the lift car and communal areas, and fit an in-lift CCTV camera. Ask for them when you book a demo.
+
+---
+
+URL: https://myliftline.com/faq
+
+# LiftLine questions and answers
+
+Straight answers about LiftLine's information screens, advertising, emergency intercom, music and set-up.
+
+## About LiftLine
+
+Q: What is LiftLine?
+
+LiftLine is a connected screen for the lifts of residential buildings, made by Thinking Fish Ltd in London. A wall-mounted iPad in the lift car shows live local information (news, weather, Tube status and departures) and the building's own notices, can carry adverts that earn income for the building, and doubles as a two-way emergency intercom that calls a nominated phone number over the internet. Everything is managed from a web console at app.myliftline.com.
+
+Q: Who is LiftLine for?
+
+LiftLine is for UK residential building owners and freeholders, managing agents, estate and building managers, and lift maintenance companies. One console handles many estates, so a managing agent can run every building it looks after from one login.
+
+Q: How much does LiftLine cost?
+
+Pricing available on request. It depends on the number of lifts and which features you use, so book a demo or send an enquiry and we will quote for your building.
+
+Q: How is LiftLine installed?
+
+A wall-mounted iPad is fitted in the lift car with power and a network connection (usually the building's Wi-Fi). The screen is then paired remotely: it shows a short code, and a manager types that code into the console. Nothing is typed on the screen itself. The alarm box, if used, is connected to the lift's alarm button by your lift contractor.
+
+Q: What hardware does LiftLine use?
+
+In the lift car, LiftLine runs on a wall-mounted iPad in portrait orientation, locked to the LiftLine app through Apple device management so passengers cannot leave the app. For lobbies and receptions there is a native Android app for large portrait digital totems, showing the same content. The optional alarm box links the lift's alarm button to the iPad.
+
+Q: Does LiftLine work on lobby screens as well as in lifts?
+
+Yes. LiftLine has a native Android app for large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car.
+
+Q: Can LiftLine provide Wi-Fi or CCTV in the lift?
+
+Yes, as optional extras. Alongside the LiftLine screen we can bring Wi-Fi coverage into the lift car and communal areas, and fit an in-lift CCTV camera. Ask for them when you book a demo.
+
+## Emergency intercom
+
+Q: Our lift phone line is being switched off. What are the options?
+
+BT and Openreach are switching off the old analogue (copper) telephone network, so lift emergency diallers that depend on a landline need a new way to connect. The usual options are: move the existing dialler onto a digital line, fit a mobile-network (GSM or 4G) autodialler, or use an internet-based intercom such as LiftLine. If you choose a mobile autodialler, check the signal inside the lift car and the shaft first, as it is often weak or absent, especially in tall buildings. LiftLine's two-way intercom runs over the building's internet connection from the screen in the lift, and its screens and alarm boxes are checked automatically around the clock, so a fault is reported to us rather than discovered when someone is trapped.
+
+Q: How does the LiftLine emergency intercom work?
+
+A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the iPad places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.
+
+Q: How do you know the LiftLine emergency intercom is working?
+
+Automated checks run around the clock. Every LiftLine screen reports in regularly; if one stops reporting for 20 minutes (screen off, app closed or no internet connection), our team is alerted automatically, and again when it comes back. A LiftLine alarm box sends a heartbeat every five seconds; if it is lost for a minute, the screen reports it and we are emailed. The console also shows each screen's last contact and warns if its volume is low or its microphone or camera is blocked, which would stop the call working properly.
+
+Q: Who answers a LiftLine emergency call?
+
+Whoever you choose. Each estate has a main emergency number and an optional backup number: a concierge desk, a managing agent's out-of-hours line, your lift maintenance company or a 24-hour monitoring centre. Any UK mobile or landline number can be used; premium-rate numbers are refused. The person who answers first hears a short announcement naming the building and the lift, then is connected to the passenger.
+
+Q: How does LiftLine reduce false alarms?
+
+One press does not call anyone. The screen plays a spoken instruction and waits for the passenger to confirm, by tapping Confirm or holding the emergency button for at least five seconds. If nobody confirms within 20 seconds the alert cancels itself automatically and no call is made. Every press is logged with three still photos from the screen's front camera, so repeated misuse can be traced.
+
+Q: What does the passenger hear when they press the LiftLine emergency button?
+
+A short spoken instruction tells them to press and hold the button for at least five seconds, or press Confirm on the screen, to call for help. Once they confirm, a second message tells them the call is being made. Any background music stops the moment the button is pressed.
+
+Q: What happens to the emergency call if the internet is down?
+
+The LiftLine call travels over the building's internet connection, so without a connection it cannot connect and the alert email cannot be sent. The screen tells the passenger the call did not connect and directs them to the lift's own alarm button.
+
+Q: Are LiftLine emergency calls recorded?
+
+No. LiftLine does not record emergency calls. It logs that a press happened, whether it was confirmed, and how the call ended. When the emergency button is pressed, the screen's front camera takes three still photos (not video), which are attached to the urgent email and deleted automatically after 90 days.
+
+Q: Why does LiftLine take photos when the emergency button is pressed?
+
+So that whoever receives the alert can see what is happening in the lift, and so that false alarms which call out the lift company can be traced. The screen's front camera takes three still photos in the first few seconds after a press. They are attached to the urgent email and deleted automatically after 90 days. LiftLine does not record video. We can provide customised lift signage on request, including a notice that the camera takes photos when the emergency button is pressed.
+
+Q: Do you provide signage for the emergency button and camera?
+
+Yes. We can provide customised lift signage on request, for example notices explaining how to use the emergency button and that the screen's camera takes photos when the emergency button is pressed.
+
+Q: Can LiftLine connect to the lift's existing alarm button?
+
+Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine iPad over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The iPad checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
+
+Q: Can we test the LiftLine emergency call without alarming anyone?
+
+Yes. An estate can be put into test mode: calls and emails are clearly marked as a test, and the person who answers hears "TEST CALL" before being connected.
+
+## Information and notices
+
+Q: What information does a LiftLine screen show?
+
+A LiftLine screen rotates through live news headlines with a scrolling news ticker, local weather with a seven-day forecast, the status of London Underground, Overground, Elizabeth line and DLR lines, live departures from the nearest station, bus departures from chosen stops, and the building's own notices. The order of screens is set in the cloud and empty screens are skipped automatically.
+
+Q: Does LiftLine work outside London?
+
+Yes for news, weather, notices, adverts, music and the emergency intercom, which work anywhere in the UK with an internet connection. The live transport screens use Transport for London data, so line status and departures are available for buildings served by TfL stations and bus stops; elsewhere those screens are simply left out of the rotation.
+
+Q: How quickly does a new notice appear on the screens?
+
+Within a few minutes. Screens check for new notices and adverts every two minutes, and notices can be scheduled with start and end dates in advance, so they appear and disappear on their own.
+
+Q: Can I show a notice in only one lift?
+
+Yes. Each notice and advert can be shown in every lift on the estate or targeted at specific lifts, and each has its own start and end date.
+
+Q: What happens if the screen loses its internet connection?
+
+The screen keeps the last good content and, after three failed attempts in a row, shows a clean "We will be back soon" card instead of a broken page. It recovers by itself as soon as the connection returns. LiftLine is alerted when a screen stops reporting in.
+
+## Advertising
+
+Q: How does a building earn money from LiftLine adverts?
+
+There are two ways, and the building chooses. Revenue share: LiftLine sells the advert slots on the building's lift screens and shares the revenue with the building. Or sell it yourself: the building sells the advertising space directly, for example to local cafés, gyms, estate agents and restaurants, and keeps all of the revenue. Either way, adverts are scheduled in the LiftLine console.
+
+Q: How do adverts work on LiftLine screens?
+
+Adverts are full-screen images uploaded in the LiftLine console. Each advert has a start date, an optional end date and a choice of lifts. Screens show one advert per rotation, after the information screens and notices, and adverts take turns so no single advertiser takes over. Nothing about residents is tracked or shared with advertisers.
+
+Q: Do LiftLine adverts track residents?
+
+No. LiftLine screens have no advertising trackers and collect no data about the people who travel in the lift. Adverts are images scheduled in the console, the same way notices are.
+
+## Music
+
+Q: Can LiftLine play background music in the lift?
+
+Yes. Each estate can switch on background radio, choose a station from a list of UK radio stations managed centrally by LiftLine, and set the volume, the hours and the days it plays. Individual screens can be switched on or off. The music stops the instant the emergency button is pressed and resumes a few seconds after the emergency ends. Playing radio in communal areas normally requires the building to hold TheMusicLicence from PPL PRS.
+
+Q: Do I need a music licence to play radio in a lift?
+
+Usually, yes. Playing radio in communal areas such as lifts and lobbies normally needs the building to hold TheMusicLicence from PPL PRS. LiftLine's music is off by default and the console reminds you to check the licence before switching it on.
+
+## Console and set-up
+
+Q: What can I do in the LiftLine console?
+
+The console at app.myliftline.com is where you manage organisations, estates, lifts and screens; write notices with pictures; schedule adverts; choose the weather location, nearest station and bus stops; set how long each screen stays up; set up the emergency call, alert emails and music; pair new screens; see which screens are online and any warnings; and read the audit log of emergency presses.
+
+Q: Can one company manage many buildings in LiftLine?
+
+Yes. LiftLine is multi-estate and multi-tenant: an organisation such as a managing agent holds many estates, each with its own lifts and screens, and users only see their own organisation's buildings. Users can be organisation admins or estate managers.
+
+Q: How do you pair a LiftLine screen to a building?
+
+Open LiftLine on the iPad and it shows a six-character code. Sign in to app.myliftline.com, choose Pair a display, type the code and pick the building and lift. The screen picks up its building within seconds and starts showing that estate's content.
+
+---
+
+URL: https://myliftline.com/guides/lift-emergency-phone-line-analogue-switch-off
+
+# What to do about your lift emergency phone line when the analogue line is switched off
+
+By LiftLine · Updated 29 November 2026 · 5 min read
+
+Short answer
+If your lift's emergency phone or autodialler runs over a traditional copper phone line, it needs a new way to connect before that line is withdrawn. The three usual routes are: move the existing equipment onto a digital line with a suitable adaptor, fit a mobile-network (GSM or 4G) autodialler, or use an intercom that runs over the building's internet connection. Whichever you choose, test it from inside the lift car and make sure someone is told when it stops working.
+
+## Key points
+
+- The UK's analogue (copper) telephone network is being retired, and lift lines that depend on it are affected.
+- Find out exactly how each lift's emergency phone connects today before choosing a replacement.
+- Options: a digital line with an adaptor, a mobile autodialler, or an internet-based intercom.
+- Mobile signal inside lift cars and shafts is often weak; test it before relying on it.
+- Whatever you fit, make sure faults are monitored and reported, not found during an emergency.
+
+## What is changing
+
+For decades, most lift emergency phones and autodiallers have used an ordinary analogue telephone line: a copper pair running from the exchange to the building, usually terminating in the lift motor room or a riser cupboard. The UK's analogue phone network is being retired and replaced with digital services that carry calls over broadband. Your communications provider will normally write to you before a line is migrated, but lift lines are easy to overlook because nobody uses them day to day.
+
+When an analogue line is moved to a digital service, equipment that expects a traditional line can behave differently or stop working altogether. Some autodiallers rely on line voltage or on signalling that a digital adaptor does not reproduce faithfully, and a digital line generally needs local power, which raises the question of what happens during a power cut.
+
+## Step 1: find out what you actually have
+
+Before you choose anything, build a simple list for every lift in every building you manage:
+
+- What is the emergency device in the lift car, and who maintains it?
+
+- How does it connect: an analogue line, a mobile SIM, or something else? Who pays for that line or SIM?
+
+- What number does it call, and who answers at that number, at every hour of the day?
+
+- When was it last tested with a real call from inside the car, and what happened?
+
+- Does it have battery backup, and when were the batteries last checked?
+
+This is often the most revealing part of the exercise. It is common to find lines billed to former managing agents, numbers that ring an office nobody staffs at night, or devices that have not been tested since they were installed.
+
+## Step 2: understand the three main options
+
+### Keep the existing equipment on a digital line
+
+Your provider or lift contractor may be able to move the line to a digital service with an adaptor, so the existing autodialler keeps working. This can be the least disruptive change, but check with your lift contractor that the specific equipment is known to work with the adaptor, and plan for power: a digital line and its router need electricity, so ask what backup is in place.
+
+### Fit a mobile-network autodialler
+
+A GSM or 4G autodialler uses a SIM card instead of a fixed line. It removes the dependency on the phone line, and many buildings have chosen this route. The weak point is signal: a lift car is a metal box inside a concrete shaft, and mobile signal there is often poor or absent, particularly in taller buildings and basements. Our separate guide on why lift GSM autodiallers lose signal covers what to check.
+
+### Use an intercom over the building's internet connection
+
+An internet-based intercom carries the call over the building's broadband or Wi-Fi, so it does not depend on a phone line or on mobile signal inside the car. LiftLine's emergency intercom works this way: the screen in the lift becomes a two-way intercom that calls a number you choose, with a backup number if there is no answer, and sends an urgent email with photos to your team. Because it relies on the building's connection and power, it is worth checking how resilient both are in each building.
+
+## Step 3: decide who answers, and test it
+
+Changing the technology is a good moment to revisit who actually receives the call. Options include a concierge desk, a managing agent's out-of-hours line, your lift maintenance company, or a 24-hour monitoring centre. Make sure the number is answered at all hours, that the person answering knows the building and lift from the call itself, and that there is a second number if the first is not answered.
+
+Then test from inside the lift car, on more than one floor, at different times of day. A test from the motor room or the lobby tells you very little about what a trapped passenger will experience.
+
+## Step 4: make sure failures are noticed
+
+The most important question is not which technology you choose, but how you will find out when it stops working. A dialler that has quietly failed is only discovered when someone presses the button and nothing happens. Ask any supplier what is monitored, how often, and who is told when a fault is detected. Our guide on how to tell if your lift's emergency phone actually works covers testing and monitoring in more detail.
+
+## Planning across a portfolio
+
+If you manage many buildings, treat the switch-off as a project rather than a series of letters. Keep one register of every lift line, its provider, migration date if known, chosen solution and last successful test. Prioritise buildings where lines are already showing faults, where mobile signal is known to be poor, or where residents are more vulnerable. Agree with each building's lift contractor who does what, so that nothing falls between the contractor, the communications provider and the managing agent.
+
+## Questions and answers
+
+Q: Will my lift emergency phone stop working when the analogue line is switched off?
+
+It may. Equipment designed for a traditional analogue line can behave differently or stop working when the line is moved to a digital service. Check with your lift contractor and communications provider how each lift's emergency phone connects, and test it from inside the lift car after any change.
+
+Q: What are the options for a lift emergency phone after the analogue switch-off?
+
+The usual options are to keep the existing equipment on a digital line with a suitable adaptor, to fit a mobile-network (GSM or 4G) autodialler, or to use an intercom that runs over the building's internet connection, such as LiftLine.
+
+Q: Is a GSM autodialler the best replacement for a lift phone line?
+
+It removes the dependency on a fixed line, but mobile signal inside lift cars and shafts is often weak, especially in tall buildings. Test the signal from inside the car on several floors before relying on one.
+
+Q: How does LiftLine help with the phone line switch-off?
+
+LiftLine's emergency intercom runs over the building's internet connection from the screen in the lift, so it needs no phone line and no mobile signal in the car. Screens and alarm boxes are monitored around the clock, so faults are reported to the LiftLine team rather than discovered during an emergency.
+
+## Related
+- LiftLine emergency intercom
+- Why lift GSM autodiallers lose signal
+- How to tell if your lift's emergency phone works
+- All guides
+
+---
+
+URL: https://myliftline.com/guides/lift-gsm-autodialler-signal-problems
+
+# Why lift GSM and 4G autodiallers lose signal, and what to check
+
+By LiftLine · Updated 29 November 2026 · 5 min read
+
+Short answer
+A GSM or 4G autodialler needs a usable mobile signal where its antenna is, and lift shafts are one of the hardest places in a building to get one: steel cars, concrete shafts, basements and tall buildings all weaken or block signal. Test a mobile autodialler with real calls from inside the car on several floors, check where its antenna is, keep an eye on its SIM and battery, and make sure someone is told when it cannot connect.
+
+## Key points
+
+- Lift cars are metal boxes in concrete shafts: mobile signal there is often weak or absent.
+- Signal varies by floor, network and time; one good test call proves little.
+- Antenna position matters more than the dialler itself.
+- SIM contracts, credit and network changes can silently break a dialler.
+- Without monitoring, a dialler that has lost signal is found only in an emergency.
+
+## Why lifts are hard places for mobile signal
+
+Mobile signal is radio, and radio is weakened by the materials a lift is made from. The lift car is usually steel, the shaft is concrete or masonry, and the machinery may sit in a basement or a roof-top motor room surrounded by more concrete. In a tall building the signal at the top of the shaft can be very different from the signal at the bottom, and the car itself moves through those differences all day.
+
+Signal also depends on the network. A building can have good coverage on one network and poor coverage on another, and coverage can change when a nearby mast is altered, when new buildings go up around you, or when networks retire older services. Mobile networks are retiring older 2G and 3G services over time, so a dialler that only supports those may need replacing.
+
+None of this means a mobile autodialler cannot work. It means you cannot assume it works because it was fine on the day it was installed.
+
+## Where the antenna is matters
+
+A mobile autodialler connects wherever its antenna is, not wherever the emergency button is. Ask your lift contractor where the antenna for each lift sits: on top of the car, in the shaft, in the motor room, or outside the building on a cable. An antenna mounted where signal is good can make an otherwise unreliable installation workable; one left inside a steel enclosure in a basement will struggle.
+
+## How to test it properly
+
+- Test from inside the car. Press the emergency button as a passenger would, not from a test switch in the motor room.
+
+- Test on several floors. Include the lowest and highest floors and any floor where the car tends to park.
+
+- Test at different times. Mobile networks are busier at some times of day than others.
+
+- Listen to the call quality. A call that connects but is too broken to understand is not a working call.
+
+- Check who answered. Confirm the call reached the right person, and that they could tell which building and which lift it came from.
+
+- Write it down. Keep a dated record of every test and its result for each lift.
+
+Your lift maintenance contractor and insurer can advise how often your lifts' emergency communication should be tested.
+
+## The quieter ways a mobile dialler stops working
+
+Signal is not the only risk. A mobile autodialler can stop working because its SIM contract has ended, a pay-as-you-go SIM has run out of credit or been deactivated for lack of use, the number it calls has changed, its backup battery has failed, or the network it uses has switched off an older service. Many of these happen without any visible sign in the lift.
+
+Keep a register of every SIM: the network, who pays for it, the contract end date, and the number it calls. Put the renewal dates in someone's diary, not just the contractor's.
+
+## What to do if the signal is not good enough
+
+If testing shows weak or unreliable signal, the options include moving the antenna, trying a different network, fitting an external antenna, or using a connection that does not depend on mobile signal in the shaft at all. An intercom that runs over the building's internet connection, such as LiftLine's emergency intercom, avoids the mobile-signal question entirely by using the building's broadband or Wi-Fi to the lift instead, so the practical check becomes whether the lift car has a reliable network connection.
+
+## Monitoring, not just installing
+
+Whatever technology you use, ask what happens when it stops working. Does anyone get told, and how quickly? A system that reports its own faults turns a hidden risk into a maintenance task. LiftLine screens report in regularly and the LiftLine team is alerted automatically when one stops reporting; alarm boxes send a heartbeat every few seconds and are reported if lost. See how to tell if your lift's emergency phone actually works for a fuller checklist.
+
+## Questions and answers
+
+Q: Why does my lift GSM autodialler have poor signal?
+
+Lift cars are usually steel and shafts are concrete or masonry, both of which weaken mobile signal. Signal also varies by floor, by network and over time, and depends heavily on where the dialler's antenna is mounted.
+
+Q: How do I test a lift GSM autodialler?
+
+Press the emergency button from inside the lift car on several floors, including the top and bottom, at different times of day. Check the call connects, is clear enough to understand, reaches the right person, and that they can tell which building and lift it came from. Record every test.
+
+Q: Can a GSM lift dialler stop working without anyone noticing?
+
+Yes. Expired SIM contracts, deactivated pay-as-you-go SIMs, failed batteries, changed numbers and retired network services can all stop a dialler working with no visible sign in the lift, unless the system is monitored.
+
+Q: Is there an alternative to a GSM autodialler in a lift?
+
+Yes. An intercom that runs over the building's internet connection, such as LiftLine, does not depend on mobile signal in the shaft. LiftLine's screens and alarm boxes are also monitored around the clock.
+
+## Related
+- LiftLine emergency intercom
+- The analogue switch-off and your lift phone line
+- How to test your lift's emergency phone
+- All guides
+
+---
+
+URL: https://myliftline.com/guides/how-to-test-lift-emergency-phone
+
+# How to tell if your lift's emergency phone actually works: testing and monitoring
+
+By LiftLine · Updated 29 November 2026 · 4 min read
+
+Short answer
+The only reliable way to know a lift's emergency phone works is to test it as a passenger would: press the button inside the car, check the call connects clearly to someone who answers and knows where it came from, and record the result. Between tests, a system that monitors itself and reports faults automatically is far better than one that is only checked occasionally.
+
+## Key points
+
+- Test from inside the car, using the button a passenger would use.
+- Check the whole chain: connection, call quality, who answers, and what they know.
+- Keep contact numbers, SIMs and contracts on a register with renewal dates.
+- Record every test with the date, lift, result and who carried it out.
+- Prefer systems that report their own faults between tests.
+
+## Why emergency phones fail quietly
+
+A lift emergency phone is used rarely, often never. That makes it unusual among building systems: if it breaks, nobody notices until the day it matters. Lines are migrated, SIM contracts end, batteries age, numbers change when a managing agent or concierge contract changes, and equipment is disconnected during unrelated work. Any one of these can leave a lift with a button that does nothing.
+
+## A practical test, step by step
+
+- Tell the people who answer. Let the receiving desk or monitoring centre know a test is coming, so it is not treated as a real emergency.
+
+- Use the passenger's button. Stand in the lift car and press the emergency button the way a passenger would.
+
+- Time the connection. Note how long it takes for someone to answer.
+
+- Check two-way speech. Can you hear them clearly, and can they hear you from a normal standing position?
+
+- Check identification. Could they tell which building and which lift the call came from without asking?
+
+- Check the backup. If there is a second number for when the first does not answer, test that path too.
+
+- Record the result. Date, building, lift, who tested, who answered, and any problems found.
+
+Your lift maintenance contractor and insurer can advise how often testing should take place for your lifts.
+
+## Keep the paperwork current
+
+Many failures are administrative rather than technical. Keep a register for every lift with the emergency number it calls, who answers that number and when, the line or SIM it uses, who pays for it, contract end dates and the date of the last successful test. Review it whenever a concierge, managing agent or monitoring contract changes.
+
+## Monitoring between tests
+
+Periodic testing tells you the phone worked on the day of the test. Monitoring tells you when it stops working on any other day. Ask every supplier the same questions: what exactly is checked, how often, and who is told when something fails?
+
+LiftLine's emergency intercom is monitored around the clock. Every screen reports in regularly; if one stops reporting for 20 minutes (screen off, app closed or no internet connection) the LiftLine team is alerted automatically, and again when it comes back. A LiftLine alarm box sends a heartbeat every five seconds; if it is lost for a minute it is reported and the team is emailed. The console also warns when a screen's volume is low or its microphone or camera is blocked, any of which would stop a call working properly.
+
+## Testing without alarming anyone
+
+Tests should be realistic without causing a real call-out. LiftLine estates can be put into test mode: calls and alert emails are clearly marked as a test, and the person who answers hears “TEST CALL” before being connected. Every press, confirmation and call outcome is kept in the console's audit log, which gives you a record of tests alongside any real presses.
+
+## What good looks like
+
+- Every lift has a known, tested way to call for help.
+
+- The receiving number is answered at all hours by someone who knows the building.
+
+- Calls identify the building and lift automatically.
+
+- There is a backup number if the first is not answered.
+
+- Faults are reported automatically, not discovered in an emergency.
+
+- There is a dated record of tests for each lift.
+
+## Questions and answers
+
+Q: How do I test a lift emergency phone?
+
+Warn whoever answers, then press the emergency button from inside the lift car as a passenger would. Check the call connects, two-way speech is clear, the person answering can tell which building and lift it is, any backup number works, and record the result.
+
+Q: How often should a lift emergency phone be tested?
+
+Your lift maintenance contractor and insurer can advise on the right frequency for your lifts. Between tests, a system that monitors itself and reports faults automatically gives much better assurance.
+
+Q: How is the LiftLine emergency intercom monitored?
+
+LiftLine screens report in regularly and the LiftLine team is alerted automatically if one stops reporting for 20 minutes, and again when it recovers. Alarm boxes send a heartbeat every five seconds and are reported if lost for a minute. The console also warns about low volume or a blocked microphone or camera.
+
+Q: Can I test LiftLine without triggering a real alert?
+
+Yes. An estate can be put into test mode, so calls and emails are marked as a test and the person who answers hears TEST CALL before being connected.
+
+## Related
+- LiftLine emergency intercom
+- Lift alarm button link
+- The LiftLine console
+- All guides
+
+---
+
+URL: https://myliftline.com/guides/communicating-building-notices-to-residents
+
+# How to communicate building notices to residents: lifts, noticeboards or email?
+
+By LiftLine · Updated 29 November 2026 · 4 min read
+
+Short answer
+Use more than one channel, and put the most time-sensitive messages where residents already look. Email reaches people who are signed up, paper noticeboards reach whoever stops to read them, and a screen in the lift reaches almost everyone who uses the building, every day. Keep notices short, put the date and the action in the title, schedule them to appear and disappear on time, and remove them when they are out of date.
+
+## Key points
+
+- Residents miss notices because they are in the wrong place, out of date or too long.
+- The lift is one of the few places almost every resident passes daily.
+- Lead with the action and the date: what, when, and what to do.
+- Schedule notices to start and stop automatically so stale ones never linger.
+- Mark genuinely important notices differently so they stand out.
+
+## Why notices get missed
+
+Most building managers have had the experience: a water shut-off was announced by email and on the noticeboard, and residents still say they were never told. Notices are missed for predictable reasons. Email lists are incomplete, especially with tenants who change often. Paper noticeboards fill up with old notices until nobody reads them. Long notices bury the one line that matters. And a notice put up a week early is forgotten by the day it applies.
+
+## Comparing the channels
+
+Email: Good for detail and a record of what was sent. Only reaches residents on the list, and is easily lost among other mail.
+
+Paper noticeboard: Cheap and visible in the lobby. Quickly cluttered, rarely updated, and easy to walk past.
+
+Resident app or portal: Useful for those who install it; many residents never do.
+
+Lift screen: Seen by nearly everyone who uses the lift, several times a day, with nothing else to look at. Best for short, timely messages.
+
+These are not either-or choices. The most reliable approach uses email for detail and records, and a screen in the lift for the short version that everyone will see.
+
+## Writing notices people read
+
+- Put the action and date in the title. “Hot water off · Tuesday 9:00–16:00” is better than “Boiler maintenance notice”.
+
+- Keep it short. Two or three sentences on a screen; link to the detail elsewhere if needed.
+
+- Say what residents should do. Store water, move cars, keep windows closed, contact the concierge.
+
+- Use a picture when it helps. A map of the closed entrance or a QR code for a form saves words.
+
+- Mark urgency honestly. If everything is urgent, nothing is.
+
+## Timing: start and stop on schedule
+
+Stale notices are worse than none, because they teach residents to ignore the board. Schedule each notice with a start date and an end date so it appears when it becomes relevant and disappears when it is over. For planned works, run a notice a few days ahead and again on the day.
+
+## How LiftLine handles notices
+
+LiftLine building notices are written in a web console and appear on the lift screens within a few minutes. Each notice has a category shown above the title (Important, Estate Manager, Building Works, Safety, Community or Other), and Important notices have a red heading so they stand out. Notices can include pictures, from a small inline image to a full-screen poster or QR code. Each one has a start and end date and can be shown in every lift or only the lifts it concerns, such as the lift being serviced.
+
+On the screen, one notice plays between each of the information screens (news, weather, transport), and notices take turns, so residents see them regularly without the screen becoming a wall of text.
+
+## Making notices accessible to everyone
+
+Not every resident reads English fluently, and not every resident reads long text easily. Use plain words and short sentences, put numbers and times in figures, and use a simple picture or symbol where it helps, such as a tap with a cross for a water shut-off. For notices that matter to safety, consider a short version in the main languages spoken in the building, and make sure the concierge or estate office can explain it in person. Large, high-contrast text on a screen is easier to read than small print on a crowded board.
+
+## A simple routine
+
+- Email the full notice to residents and keep a copy.
+
+- Post the short version to the lift screens with start and end dates.
+
+- For works, schedule a reminder for the day itself.
+
+- Remove or let expire anything out of date, on paper and on screen.
+
+## Questions and answers
+
+Q: What is the best way to communicate notices to residents?
+
+Use more than one channel: email for detail and a record, and a screen in the lift for the short version almost everyone will see. Keep notices short, put the action and date in the title, and schedule them to appear and disappear on time.
+
+Q: Why do residents miss building notices?
+
+Common reasons are incomplete email lists, cluttered paper noticeboards, notices that are too long, and notices posted too early or left up after they are out of date.
+
+Q: Can I show a notice in only one lift?
+
+With LiftLine, yes. Each notice can be shown in every lift on the estate or only in chosen lifts, with its own start and end dates.
+
+Q: How quickly do LiftLine notices appear on the screens?
+
+Within a few minutes. Screens check for new notices every two minutes.
+
+## Related
+- LiftLine building notices
+- Digital information screen
+- The LiftLine console
+- All guides
+
+---
+
+URL: https://myliftline.com/guides/residential-lift-advertising-income
+
+# How residential buildings can earn income from lift advertising
+
+By LiftLine · Updated 29 November 2026 · 4 min read
+
+Short answer
+A screen in the lift can carry full-screen adverts between useful information, turning a captive, repeat audience of residents into advertising space. Buildings usually earn from it in one of two ways: a revenue share, where a provider such as LiftLine sells the slots and shares the income, or by selling the space themselves to local businesses and keeping all of it. The screen must stay useful first, or residents stop looking.
+
+## Key points
+
+- Residents use the lift several times a day: a local, repeat audience.
+- Two models: revenue share with a provider, or sell it yourself and keep it all.
+- Local businesses such as cafés, gyms, dry cleaners and estate agents are natural advertisers.
+- Keep adverts to a sensible share of screen time so the screen stays useful.
+- No tracking of residents is needed to make lift advertising work.
+
+## Why the lift works as advertising space
+
+A lift journey is short, but it happens to the same people several times a day, and there is little else to look at. For a business within walking distance, such as a café, gym, dry cleaner, takeaway, nursery or estate agent, residents of a nearby building are exactly the customers they want. A screen in the lift reaches them in a way a leaflet through the door rarely does.
+
+## The two common income models
+
+### Revenue share
+
+A provider sells the advertising slots on the building's screens and shares the revenue with the building. The building does not need to find advertisers or handle sales. With LiftLine, this is one of the two options available.
+
+### Sell it yourself
+
+The building sells the advertising space directly, often to local businesses it already has relationships with, and keeps all of the revenue. This suits buildings with an active estate team or commercial units on the ground floor. With LiftLine, the building uploads and schedules the adverts itself in the console.
+
+Which suits you depends on how much time the estate team has for sales, and whether there are obvious local advertisers already.
+
+## What makes the space worth paying for
+
+- A screen people actually look at. If the screen shows useful information, such as departures, weather and building notices, residents glance at it every journey. That attention is what advertisers are paying for.
+
+- Full-screen adverts. An advert that fills the screen for its turn, with nothing competing, is far more noticeable than a small banner.
+
+- A clear call to action. A QR code in the artwork lets a resident act on an offer straight away.
+
+- Flexible campaigns. Start and end dates, and the choice of which lifts show an advert, make it easy to sell short local campaigns.
+
+## Keeping it respectful to residents
+
+Residents live in the building; it is their home, not a shopping centre. Keep adverts to a sensible share of screen time, keep them appropriate for a residential setting, and make sure building notices always take priority. LiftLine plays one advert per rotation, after the information screens and a notice, and adverts take turns. LiftLine screens have no advertising trackers and collect no data about the people who travel in the lift; adverts are simply images scheduled in the console.
+
+## Questions to agree before you start
+
+- Which model? A revenue share with the provider, or selling the space yourself and keeping the revenue.
+
+- What is acceptable? Agree categories you will not carry, for example gambling, alcohol or anything unsuitable for children who use the lift.
+
+- Who decides? Name the person who approves each advert, and how residents can raise a concern about one.
+
+- How much screen time? Decide how often adverts appear relative to information and notices, and keep to it.
+
+- Where does the money go? Agree with the freeholder and residents how income is used, for example to offset the service charge or fund improvements.
+
+Settling these at the start avoids awkward conversations later, and makes it easier to explain the screens to residents.
+
+## Practicalities
+
+- Artwork: portrait, full-screen images. Ask your provider for exact sizes.
+
+- Approval: decide who approves adverts before they go live.
+
+- Scheduling: set start and end dates so campaigns end on time.
+
+- Lobby screens: a large portrait screen in reception can carry the same adverts.
+
+- Accounting: agree how income is recorded and whether it offsets the service charge.
+
+## Questions and answers
+
+Q: How can a residential building earn money from lift advertising?
+
+By showing full-screen adverts on screens in the lift. Buildings usually either take a revenue share, where a provider such as LiftLine sells the slots and shares the revenue, or sell the space themselves to local businesses and keep all of the revenue.
+
+Q: Who advertises in residential lifts?
+
+Typically local businesses within walking distance, such as cafés, gyms, dry cleaners, takeaways, nurseries and estate agents, which want to reach the residents of nearby buildings.
+
+Q: Do lift adverts track residents?
+
+They do not need to. LiftLine screens have no advertising trackers and collect no data about people in the lift; adverts are images scheduled in the console.
+
+Q: How often are adverts shown on LiftLine screens?
+
+One advert plays per rotation, after the information screens and a building notice, and adverts take turns so no single advertiser takes over.
+
+## Related
+- LiftLine lift advertising
+- Digital information screen
+- The LiftLine console
+- All guides
+
+---
+
+URL: https://myliftline.com/guides/digital-screens-in-residential-lifts
+
+# Digital screens in residential lifts: power, connectivity, mounting and management
+
+By LiftLine · Updated 29 November 2026 · 4 min read
+
+Short answer
+Before fitting screens in residential lifts, plan five things: power to the car, a reliable network connection, secure mounting that suits the car, content that stays useful without daily effort, and remote management so nobody has to visit the lift to fix or update a screen. Ask how the screen behaves when the connection drops, and who is told when it goes offline.
+
+## Key points
+
+- Power and network to a moving lift car need planning with your lift contractor.
+- A screen without a reliable connection quickly becomes a blank screen.
+- Lock the device to its app so passengers cannot change it.
+- Content should update itself: transport, weather, news, scheduled notices.
+- Remote pairing, monitoring and offline handling save site visits.
+
+## Power
+
+A screen in the car needs power, which in a lift usually means bringing a supply through the travelling cable or using a supply already available in the car. This is work for your lift contractor, who will know what the car can support. Agree it early, because it often decides where the screen can go.
+
+## Connectivity
+
+Almost every useful feature of a lift screen depends on a network connection: live transport, weather, news, notices and adverts, and any emergency intercom. The usual options are the building's Wi-Fi reaching the car, a dedicated access point serving the lift, or a wired connection via the travelling cable. Test the connection with the car at the top, the bottom and in between, since signal in a shaft can vary along its length. Some providers can extend Wi-Fi into the lift car as part of the installation; LiftLine offers lift Wi-Fi as an optional extra.
+
+## Mounting and the device
+
+- Orientation: portrait suits most car walls and reads well at close range.
+
+- Position: at a height people can read standing, clear of the car's controls and safety signage.
+
+- Security: a lockable mount so the device cannot be removed.
+
+- Locked to one app: LiftLine iPads are supervised and locked to the LiftLine app through Apple device management, so passengers cannot leave the app or change settings.
+
+## Content that looks after itself
+
+A screen that needs someone to update it every day will soon show last month's content. The most sustainable screens mix information that updates itself, such as live departures, line status, weather and headlines, with building notices that are scheduled in advance. On LiftLine's digital information screen, the order of screens and how long each stays up are set centrally, screens with nothing to show are skipped, and notices appear and disappear on their own dates.
+
+## Remote management
+
+Every visit to a lift costs time and often needs the lift taking out of service. Look for:
+
+- Remote pairing: a LiftLine screen shows a short code, and a manager pairs it to the building and lift from a web console. Nothing is typed in the lift.
+
+- Central settings: notices, adverts, transport stops, weather location, emergency and music settings all managed from one console.
+
+- Device health: which screens are online, when each last reported in, and warnings such as low volume.
+
+## When the connection drops
+
+Connections fail occasionally. A well-designed screen keeps showing the last good content, then shows a clear message rather than an error page, and recovers by itself when the connection returns. LiftLine screens show a clean “We will be back soon” card after three failed attempts and recover automatically, and the LiftLine team is alerted when a screen stops reporting in.
+
+## Who looks after it
+
+Decide at the outset who is responsible for each part: the lift contractor for power and anything inside the car's structure, the provider for the screen, software and monitoring, and the estate team for content such as notices. Write down who to call when a screen is blank, damaged or showing something it should not, and make sure the concierge knows. Agree how quickly faults will be looked at, and check that the screen's cleaning and any damage are covered. A screen that everyone assumes someone else is looking after is the one that stays blank for weeks.
+
+## Lobbies too
+
+A large portrait screen in reception can show the same building content as the lift screens. LiftLine has a native app for portrait digital totems, managed from the same console. See LiftLine screens and hardware.
+
+## Questions and answers
+
+Q: What do I need to install a screen in a residential lift?
+
+Power to the lift car, a reliable network connection in the car, a secure mount, content that updates itself, and a way to manage the screen remotely. Your lift contractor should be involved in power and cabling.
+
+Q: How do lift screens connect to the internet?
+
+Usually through the building's Wi-Fi reaching the lift car, a dedicated access point for the lift, or a wired connection. Test the connection at the top and bottom of the shaft.
+
+Q: What happens if a LiftLine screen loses its connection?
+
+It keeps the last good content, shows a clean We will be back soon card after three failed attempts, and recovers by itself when the connection returns. The LiftLine team is alerted when a screen stops reporting in.
+
+Q: Can passengers tamper with a LiftLine screen?
+
+LiftLine iPads are locked to the LiftLine app through Apple device management, so passengers cannot leave the app or change its settings.
+
+## Related
+- LiftLine screens and hardware
+- Digital information screen
+- The LiftLine console
+- All guides
+
+---
+
+URL: https://myliftline.com/guides/reducing-false-alarms-lift-emergency-buttons
+
+# Reducing false alarms from lift emergency buttons
+
+By LiftLine · Updated 29 November 2026 · 4 min read
+
+Short answer
+Most false alarms come from curious, accidental or impatient presses, often by children or by people who walk away. Reduce them by asking the passenger to confirm before a call is placed (tap Confirm or hold the button for a few seconds), giving clear spoken guidance, cancelling unconfirmed presses automatically, recording what happened so repeat misuse can be traced, and using clear signage, while keeping it quick and simple for someone who is genuinely trapped.
+
+## Key points
+
+- False alarms waste call-outs and make real alarms easier to dismiss.
+- Ask for a deliberate confirmation before calling, but keep it easy.
+- Spoken guidance tells the passenger exactly what to do.
+- Unconfirmed presses can cancel themselves automatically.
+- A record of each press, with photos, helps trace repeat misuse.
+
+## Why false alarms happen
+
+Emergency buttons are pressed for many reasons other than emergencies: children curious about a red button, a bag or shoulder pressing it by accident, someone impatient with a slow lift, or a passenger who presses it, hears nothing obvious and walks away. Each one can lead to a call to a concierge, a monitoring centre or a lift engineer, sometimes an engineer's visit, and the cost and disruption that come with it.
+
+The less obvious cost is trust. If the people who answer hear mostly false alarms, there is a risk that real ones are treated with less urgency.
+
+## The balance to strike
+
+Any measure to reduce false alarms must not make it harder for a genuinely trapped person to get help. That means confirmation should be simple, the instructions clear, and there should be more than one way to confirm, for example tapping a large button on screen or holding the physical button down.
+
+## Practical measures
+
+### Ask for confirmation
+
+Instead of calling immediately on the first press, ask “Are you trapped in the lift?” and wait for a deliberate confirmation. With LiftLine the passenger can tap Confirm on the screen or press and hold the emergency button for at least five seconds. If a LiftLine alarm box links the lift's own alarm button, holding that button for five seconds also confirms.
+
+### Give spoken guidance
+
+A short spoken instruction removes doubt about what to do next. LiftLine plays a spoken instruction when the button is pressed, telling the passenger to hold the button or press Confirm, and a second message once the call is being made. Any background music stops the moment the button is pressed.
+
+### Cancel unconfirmed presses automatically
+
+If nobody confirms within a set time, the alert can stand down by itself. On LiftLine, unconfirmed presses cancel automatically after 20 seconds and no call is made; a Cancel button is also on screen.
+
+### Record what happened
+
+Knowing when presses happen, and seeing who is in the lift, helps trace repeated misuse. LiftLine's front camera takes three still photos when the button is pressed (not video), attached to the alert email and deleted after 90 days, and every press, confirmation and cancellation is kept in the console's audit log.
+
+### Use clear signage
+
+A clear notice explaining how the emergency button works, and that the camera takes photos when it is pressed, discourages casual presses and reassures genuine users. LiftLine can provide customised lift signage on request.
+
+## Talking to residents
+
+Residents are more likely to respect the emergency button if they understand why it matters. When a new system is fitted, explain it in a short notice and on the lift screen: how it works, what happens when it is pressed, who answers, and that misuse causes call-outs that the building pays for. If a pattern of false presses points to particular households, a polite word is often more effective than a general warning. Keep the message positive: the button is there for anyone who needs it, and nobody should hesitate to use it in a real emergency.
+
+## Reviewing your false alarms
+
+- Look at when false presses happen: school holidays and weekends often stand out.
+
+- Check whether particular lifts account for most of them.
+
+- Review photos and logs where available to understand the cause.
+
+- Adjust signage, and talk to residents where a pattern points to a household.
+
+See LiftLine's emergency intercom for how the full flow works, from press to call.
+
+## Questions and answers
+
+Q: How can I reduce false alarms from a lift emergency button?
+
+Ask the passenger to confirm before a call is placed, give clear spoken guidance, cancel unconfirmed presses automatically, keep a record of presses so misuse can be traced, and use clear signage, while keeping confirmation easy for someone who is genuinely trapped.
+
+Q: How does LiftLine prevent false alarms?
+
+One press does not call anyone. A spoken instruction plays and the passenger confirms by tapping Confirm or holding the button for at least five seconds. Unconfirmed presses cancel automatically after 20 seconds. Each press is logged with three still photos.
+
+Q: Does asking for confirmation delay help for a trapped passenger?
+
+Only by a few seconds, and it should always be simple. With LiftLine the passenger can confirm by tapping a large Confirm button or by holding the emergency button for five seconds.
+
+Q: Do you provide signage for the emergency button?
+
+Yes. LiftLine can provide customised lift signage on request, such as notices explaining the emergency button and that the camera takes photos when it is pressed.
+
+## Related
+- LiftLine emergency intercom
+- Lift alarm button link
+- How to test your lift's emergency phone
+- All guides
+
+---
+
+URL: https://myliftline.com/guides/background-music-communal-areas-lifts
+
+# Background music in communal areas and lifts: licensing and practicalities
+
+By LiftLine · Updated 29 November 2026 · 4 min read
+
+Short answer
+Background music can make lifts and lobbies feel calmer and more welcoming, but plan it properly. Buildings normally need a music licence, such as TheMusicLicence from PPL PRS, to play radio or music in communal areas. Choose an inoffensive station, keep the volume modest, set the hours so it is quiet at night, give residents a way to raise concerns, and make sure the music stops instantly if anyone presses the emergency button.
+
+## Key points
+
+- Buildings normally need a music licence, such as TheMusicLicence, for communal areas.
+- Choose stations that suit a shared, residential space.
+- Keep volume modest and set sensible hours and days.
+- Allow individual lifts or screens to be switched off.
+- Music must stop instantly when an emergency button is pressed.
+
+## Why play music in a lift or lobby?
+
+A quiet lift can feel awkward, and a silent lobby can feel empty. Gentle background music softens both, masks mechanical noise and gives a building a more cared-for feel. Done badly, it irritates residents who hear it several times a day, so it is worth getting the details right.
+
+## Licensing
+
+Playing radio or recorded music in communal areas, such as lifts, lobbies and reception, is normally treated as playing music in public, and buildings normally need a music licence, such as TheMusicLicence from PPL PRS. Check the position for your building with the licensing body before switching music on, and keep the licence details with the building's records. LiftLine's music is off by default, and the console reminds you to check the licence before turning it on.
+
+## Choosing what to play
+
+- Suit the space: classical, easy listening or chill-out stations tend to work better in shared spaces than talk or chart stations.
+
+- Think about adverts and news: commercial stations carry adverts and news bulletins, which some buildings prefer to avoid.
+
+- Be consistent: one well-chosen station per building usually works better than frequent changes.
+
+- Think about the building: a busy city-centre block with a concierge may suit something livelier in the lobby than a quiet retirement development does in its lifts. If in doubt, choose the calmer option.
+
+## Volume, hours and days
+
+Background music should sit in the background. Set the volume low enough that two people can talk comfortably, and set hours so it is quiet late at night and early in the morning. Some buildings prefer music only on weekdays or only in daytime hours. Give residents an easy way to raise concerns, and be willing to switch off music in a particular lift if it causes a problem.
+
+## Music and emergencies
+
+Music in a lift must never get in the way of an emergency. If a passenger presses the emergency button, they need to hear instructions and speak to whoever answers. With LiftLine, background music stops the instant the emergency button (or the lift's own alarm button, via the alarm box) is pressed, and resumes a few seconds after the emergency ends. The music plays at its own volume setting, separate from the emergency call.
+
+## A practical checklist
+
+- Check the building has, or obtains, the right music licence for communal areas.
+
+- Ask residents or the residents' association whether they would welcome music, and where.
+
+- Choose a station that suits a shared residential space.
+
+- Set a modest volume and test it in the lift with the doors closed.
+
+- Set hours and days, for example 07:00 to 22:00 every day.
+
+- Decide which lifts or areas should stay quiet, such as a lift beside bedrooms.
+
+- Test that the music stops when the emergency button is pressed.
+
+- Review after a month, and adjust if residents raise concerns.
+
+Writing the decisions down, with the licence details, makes it easy for a new estate manager to pick up later.
+
+## How LiftLine background music works
+
+LiftLine background music is controlled per estate from the console: switch it on, choose a station from a list of UK radio stations managed centrally by LiftLine, and set the volume, hours and days. Individual screens can be switched on or off. If a stream drops, the screen reconnects by itself. Lobby totems can play the estate's music too.
+
+## Questions and answers
+
+Q: Do I need a licence to play music in a lift or lobby?
+
+Usually, yes. Buildings normally need a music licence, such as TheMusicLicence from PPL PRS, to play radio or music in communal areas such as lifts and lobbies. Check with the licensing body for your building.
+
+Q: What kind of music suits a residential lift?
+
+Calm, inoffensive stations such as classical, easy listening or chill-out usually work best. Many buildings avoid talk stations and those with frequent adverts or news.
+
+Q: What happens to the music if someone presses the emergency button?
+
+With LiftLine, the music stops the instant the emergency button or the lift's alarm button is pressed, and resumes a few seconds after the emergency ends.
+
+Q: Can music be switched off in one lift only?
+
+Yes. LiftLine music is set per estate, and individual screens can be switched on or off.
+
+## Related
+- LiftLine background music
+- LiftLine emergency intercom
+- The LiftLine console
+- All guides

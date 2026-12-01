@@ -1,5 +1,26 @@
-# LiftLine — myliftline.com
+# LiftLine: myliftline.com
+# Search engines and AI answer engines are welcome to read the whole site.
+# Summaries for AI: /llms.txt (short) and /llms-full.txt (full text)
+
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Googlebot
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: Bingbot
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /alarmbox/flash
+
 User-agent: *
 Allow: /
+Disallow: /alarmbox/flash
 
 Sitemap: https://myliftline.com/sitemap.xml

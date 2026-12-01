@@ -1,71 +1,192 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Support — LiftLine</title>
-  <meta name="description" content="LiftLine support — how to link a screen to your building, what to do if a display goes blank, and how to reach us." />
-  <link rel="canonical" href="https://myliftline.com/support" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <script src="https://cdn.tailwindcss.com"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LiftLine support: pairing, offline screens and settings</title>
+<meta name="description" content="LiftLine support: how to pair a screen to your building, what to do if a display says We will be back soon, how to change content, and the emergency button.">
+<link rel="canonical" href="https://myliftline.com/support">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta name="theme-color" content="#0A1929">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LiftLine">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="LiftLine support: pairing, offline screens and settings">
+<meta property="og:description" content="LiftLine support: how to pair a screen to your building, what to do if a display says We will be back soon, how to change content, and the emergency button.">
+<meta property="og:url" content="https://myliftline.com/support">
+<meta property="og:image" content="https://myliftline.com/assets/og/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="LiftLine support: pairing, offline screens and settings">
+<meta name="twitter:description" content="LiftLine support: how to pair a screen to your building, what to do if a display says We will be back soon, how to change content, and the emergency button.">
+<meta name="twitter:image" content="https://myliftline.com/assets/og/og-default.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Geist+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
+<script>window.LL_ADS={"id": "", "conv": {"form": "", "phone": "", "email": ""}, "early": false, "days": 182};window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});gtag('set','ads_data_redaction',true);(function(){var c=null;try{var r=JSON.parse(localStorage.getItem('ll_consent')||'null');if(r&&r.t&&Date.now()-r.t<LL_ADS.days*864e5)c=r.v;}catch(e){}window.LL_CONSENT=c;if(c==='granted'){gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});gtag('set','ads_data_redaction',false);}window.llLoadGtag=function(){var A=window.LL_ADS;if(!A.id||window.llGtagLoaded)return;window.llGtagLoaded=1;var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(A.id);document.head.appendChild(s);gtag('js',new Date());gtag('config',A.id);};if(LL_ADS.id&&(c==='granted'||LL_ADS.early))llLoadGtag();})();</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://myliftline.com/#org",
+   "name": "LiftLine",
+   "legalName": "Thinking Fish Ltd",
+   "url": "https://myliftline.com/",
+   "logo": "https://myliftline.com/assets/liftline-logo-dark.png",
+   "email": "hello@myliftline.com",
+   "telephone": "+442071002222",
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "Companies House number",
+    "value": "03637036"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4.01 The Tea Building, 56 Shoreditch High Street",
+    "addressLocality": "London",
+    "postalCode": "E1 6JJ",
+    "addressCountry": "GB"
+   },
+   "areaServed": "GB",
+   "description": "LiftLine makes connected screens for the lifts of UK residential buildings: a digital information screen, lift advertising and a two-way emergency intercom over the internet, managed from one web console."
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://myliftline.com/#website",
+   "url": "https://myliftline.com/",
+   "name": "LiftLine",
+   "inLanguage": "en-GB",
+   "publisher": {
+    "@id": "https://myliftline.com/#org"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://myliftline.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Support",
+     "item": "https://myliftline.com/support"
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
-<body class="bg-slate-950 text-slate-100 font-sans antialiased">
-  <main class="max-w-3xl mx-auto px-6 py-16 prose prose-invert">
-    <a href="/" class="text-sm text-emerald-300 hover:text-emerald-200 transition-colors">← Back to LiftLine</a>
-    <h1 class="mt-4 text-3xl font-bold tracking-tight">Support</h1>
-    <p class="mt-3 text-slate-400 text-sm">LiftLine is provided by Thinking Fish Ltd, London.</p>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__in">
+    <a class="brand" href="/" aria-label="LiftLine home"><img src="/assets/liftline-logo-dark.png" alt="LiftLine" width="580" height="180"></a>
+    <nav class="nav" aria-label="Main"><a href="/digital-information-screen">Information screen</a><a href="/lift-advertising-screens">Advertising</a><a href="/lift-emergency-intercom">Emergency intercom</a><a href="/features">All features</a><a href="/guides">Guides</a><a href="/faq">FAQ</a>
+      <span class="nav__cta"><a class="btn btn--ghost btn--sm" href="https://app.myliftline.com/" rel="noopener">Sign in</a><a class="btn btn--primary btn--sm" href="/contact" data-enquiry>Book a demo</a></span>
+    </nav>
+    <details class="menu"><summary aria-label="Open menu">Menu</summary>
+      <div class="menu__panel"><a href="/digital-information-screen">Information screen</a><a href="/lift-advertising-screens">Advertising</a><a href="/lift-emergency-intercom">Emergency intercom</a><a href="/features">All features</a><a href="/guides">Guides</a><a href="/faq">FAQ</a><a href="/contact">Contact</a><a href="https://app.myliftline.com/" rel="noopener">Sign in to the console</a><a class="btn btn--primary" href="/contact" data-enquiry>Book a demo</a></div>
+    </details>
+  </div>
+</header>
+<main id="main">
+<nav class="crumbs wrap" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Support</li></ol></nav>
+<section class="section section--tight"><div class="wrap narrow prose">
+<h1>Support</h1>
+<p class="lede">LiftLine is provided by Thinking Fish Ltd, London.</p>
+<h2>Get in touch</h2>
+<p>Email <a href="mailto:hello@myliftline.com">hello@myliftline.com</a> or call <a href="tel:+442071002222">020 7100 2222</a>. We answer emails within one working day. If a screen in a live building is down, say so in the subject line and we will pick it up first.</p>
+<h2>Linking a screen to your building</h2>
+<p>LiftLine needs a subscription for your building before a screen can show anything. Once you have one:</p>
+<ol><li>Install LiftLine on the iPad and open it. It shows a six-character code.</li>
+<li>On any computer, sign in to <a href="https://app.myliftline.com/" rel="noopener">app.myliftline.com</a>.</li>
+<li>Go to <strong>Pair a display</strong> and type in the code.</li></ol>
+<p>The screen picks up its building within a few seconds and starts showing your content. Nothing is typed at the screen itself.</p>
+<h2>If a screen goes blank or says "We will be back soon"</h2>
+<p>That card means the screen cannot reach the internet. It appears only after three failed attempts, and the screen recovers on its own as soon as the connection comes back; there is nothing to press. If it persists, check the building's Wi-Fi first, then email us with the building name and which lift it is.</p>
+<h2>Changing what is on the screen</h2>
+<p>Everything is edited at <a href="https://app.myliftline.com/" rel="noopener">app.myliftline.com</a>: notices, adverts, the weather location, which station and bus stops to show, how long each screen stays up, emergency call settings and background music. Changes reach a running display within a few minutes; you do not need to touch the iPad.</p>
+<h2>The emergency button</h2>
+<p>If your estate uses the emergency intercom, the screen's microphone, speaker and front camera must be allowed. The console warns you on the Devices page if a screen's volume is low or its microphone or camera is blocked. To test without alarming anyone, ask us to put the estate in test mode.</p>
+<h2>Privacy</h2>
+<p>The screens collect no data about the people who travel in the lift during normal use. The microphone is used only during an emergency call, and the front camera only to take three still photos when the emergency button is pressed. The full notice is at <a href="/privacy">myliftline.com/privacy</a>.</p>
+</div></section>
 
-    <section class="mt-8 space-y-6 text-slate-300 leading-relaxed">
-      <h2 class="text-xl font-semibold">Get in touch</h2>
-      <p>
-        Email
-        <a class="text-emerald-300 hover:text-emerald-200" href="mailto:hello@liftline.co.uk">hello@liftline.co.uk</a>
-        or call <a class="text-emerald-300 hover:text-emerald-200" href="tel:+442071002222">020 7100 2222</a>.
-        We answer emails within one working day. If a screen in a live building is
-        down, say so in the subject line and we will pick it up first.
-      </p>
-
-      <h2 class="text-xl font-semibold mt-10">Linking a screen to your building</h2>
-      <p>
-        LiftLine needs a subscription for your building before a screen can show
-        anything. Once you have one:
-      </p>
-      <ol class="list-decimal pl-5 space-y-2">
-        <li>Install LiftLine on the iPad and open it. It shows a six character code.</li>
-        <li>On any computer, sign in to <a class="text-emerald-300 hover:text-emerald-200" href="https://app.myliftline.com/">app.myliftline.com</a>.</li>
-        <li>Go to <strong>Devices &rarr; Pair a display</strong> and type in the code.</li>
-      </ol>
-      <p>
-        The screen picks up its building within a few seconds and starts showing
-        your notices. Nothing is typed at the screen itself, which matters when it
-        is fifteen feet up a lobby wall.
-      </p>
-
-      <h2 class="text-xl font-semibold mt-10">If a screen goes blank or says "We will be back soon"</h2>
-      <p>
-        That card means the iPad cannot reach the internet. It appears only after
-        three failed attempts, and the screen recovers on its own as soon as the
-        connection comes back &mdash; there is nothing to press. If it persists,
-        check the building's wifi first, then email us with the building name and
-        which lift it is.
-      </p>
-
-      <h2 class="text-xl font-semibold mt-10">Changing what is on the screen</h2>
-      <p>
-        Everything is edited at <a class="text-emerald-300 hover:text-emerald-200" href="https://app.myliftline.com/">app.myliftline.com</a>
-        &mdash; notices, adverts, the weather location, which Tube station and bus
-        stops to show, how long each screen stays up, and the order the screens
-        appear in. Changes reach a running display within a few minutes; you do not
-        need to touch the iPad.
-      </p>
-
-      <h2 class="text-xl font-semibold mt-10">Privacy</h2>
-      <p>
-        The display is one way. LiftLine does not use the camera or the microphone
-        and holds no data about the people who travel in the lift. The full notice
-        is at <a class="text-emerald-300 hover:text-emerald-200" href="/privacy">myliftline.com/privacy</a>.
-      </p>
-    </section>
-  </main>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <img src="/assets/liftline-logo.png" alt="LiftLine" width="580" height="180" decoding="async">
+        <p style="margin-top:14px">Connected screens for the lifts of UK residential buildings: information, advertising income and a two-way emergency intercom.</p>
+        <p><a href="mailto:hello@myliftline.com">hello@myliftline.com</a><br><a href="tel:+442071002222">020 7100 2222</a></p>
+      </div>
+      <div><h2>Product</h2><ul>
+        <li><a href="/digital-information-screen">Digital information screen</a></li>
+        <li><a href="/lift-advertising-screens">Lift advertising</a></li>
+        <li><a href="/lift-emergency-intercom">Emergency intercom</a></li>
+        <li><a href="/features">All features</a></li>
+      </ul></div>
+      <div><h2>Features</h2><ul>
+        <li><a href="/features/notices">Building notices</a></li>
+        <li><a href="/features/music">Background music</a></li>
+        <li><a href="/features/alarm-button">Lift alarm button link</a></li>
+        <li><a href="/features/console">Management console</a></li>
+        <li><a href="/features/hardware">Screens and hardware</a></li>
+      </ul></div>
+      <div><h2>Company</h2><ul>
+        <li><a href="/contact">Contact</a></li>
+        <li><a href="/guides">Guides</a></li>
+        <li><a href="/faq">FAQ</a></li>
+        <li><a href="/support">Support</a></li>
+        <li><a href="/privacy">Privacy</a></li>
+        <li><a href="https://app.myliftline.com/" rel="noopener">Console sign-in</a></li>
+        <li><button type="button" class="linkbtn" data-cookie-settings>Cookie settings</button></li>
+      </ul></div>
+    </div>
+    <div class="footer__legal">&copy; 2026 LiftLine is a trading name of Thinking Fish Ltd, registered in England &amp; Wales, company number 03637036. Registered office: 4.01 The Tea Building, 56 Shoreditch High Street, London E1 6JJ. Screen images are illustrations.</div>
+  </div>
+</footer>
+<div class="modal" id="enquiry" hidden>
+  <div class="modal__overlay" data-close></div>
+  <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="enq-title">
+    <button class="modal__x" type="button" data-close aria-label="Close">&times;</button>
+    <p class="eyebrow">Book a demo</p>
+    <h2 id="enq-title">Bring LiftLine to your building</h2>
+    <p class="muted">Tell us a little about your building and we will arrange a 20-minute demo.</p>
+    <form class="form" data-enquiry-form novalidate>
+  <div class="form__row">
+    <label class="field"><span>Name</span><input name="name" type="text" autocomplete="name" required maxlength="80"></label>
+    <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email" required maxlength="254"></label>
+  </div>
+  <div class="form__row">
+    <label class="field"><span>Phone (optional)</span><input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+    <label class="field"><span>Building or company (optional)</span><input name="building" type="text" autocomplete="organization" maxlength="120"></label>
+  </div>
+  <label class="field"><span>Most interested in</span><select name="interest"><option value="" selected>Choose one (optional)</option><option value="Digital information screen">Digital information screen</option><option value="Advertising income">Advertising income</option><option value="Emergency intercom">Emergency intercom</option><option value="Background music">Background music</option><option value="Alarm button link">Alarm button link</option><option value="Everything">Everything</option></select></label>
+  <label class="field"><span>Anything we should know?</span><textarea name="details" rows="4" maxlength="1800" placeholder="How many buildings and lifts, and what you would like the screens to do."></textarea></label>
+  <button class="btn btn--primary" type="submit">Send enquiry</button>
+  <p class="form__note">We use your details only to reply to your enquiry. See our <a href="/privacy">privacy notice</a>.</p>
+</form>
+<div class="form__ok" data-ok hidden role="status"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Thank you, your enquiry has arrived.</h3><p>We will be in touch shortly to arrange a demo.</p></div>
+  </div>
+</div>
+<div class="cookie" id="cookie" role="region" aria-labelledby="cookie-title" aria-describedby="cookie-text" hidden>
+  <p class="cookie__title" id="cookie-title">Cookies</p>
+  <p class="cookie__text" id="cookie-text">We would like to use cookies to measure whether our Google adverts bring people to this site. Nothing is set unless you accept. <a href="/privacy#cookies">Privacy notice</a></p>
+  <div class="cookie__btns"><button type="button" class="cookie__btn" data-consent="denied">Reject</button><button type="button" class="cookie__btn" data-consent="granted">Accept</button></div>
+</div>
+<script src="/site.js" defer></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "8c70d5efa7494b6aa4f6fd979276fe50"}'></script>
 </body>
 </html>

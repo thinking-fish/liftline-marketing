@@ -23,11 +23,20 @@ export default {
       return Response.redirect(url.toString(), 301);
     }
 
+    // Retired / alternative URLs from the v1 site and the feature pages that
+    // became top-level landing pages. 301 so search engines carry the ranking.
+    const moved = REDIRECTS[url.pathname.replace(/\/+$/, '') || '/'];
+    if (moved) {
+      return Response.redirect(new URL(moved, url).toString(), 301);
+    }
+
     // Everything else: static files in ./public, with HSTS so browsers pin
     // https after the first visit.
     const res = await env.ASSETS.fetch(request);
     const out = new Response(res.body, res);
     out.headers.set('Strict-Transport-Security', 'max-age=31536000; includeSubDomains; preload');
+    // Previews on workers.dev must never compete with myliftline.com in search.
+    if (url.hostname.endsWith('.workers.dev')) out.headers.set('X-Robots-Tag', 'noindex, nofollow');
     return out;
   },
 };
@@ -108,3 +117,15 @@ function json(obj, status = 200) {
     headers: { 'Content-Type': 'application/json' },
   });
 }
+
+const REDIRECTS = {
+  '/lift-noticeboard': '/digital-information-screen',
+  '/privacy.html': '/privacy',
+  '/index.html': '/',
+  '/features/emergency-intercom': '/lift-emergency-intercom',
+  '/features/advertising': '/lift-advertising-screens',
+  '/features/information-screen': '/digital-information-screen',
+  '/features/departures': '/digital-information-screen',
+  '/features/weather': '/digital-information-screen',
+  '/features/news': '/digital-information-screen',
+};

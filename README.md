@@ -8,14 +8,23 @@ by a Cloudflare Worker (account `5d74c403…`, same pattern as
 ## Layout
 
 ```
-public/         # static assets — served by the ASSETS binding
-  index.html
-  privacy.html
-  404-page.html
-  favicon.svg
-worker.js       # passes through to ASSETS + handles POST /contact
-wrangler.toml
+tools/build_site.py      # SOURCE of every HTML page, sitemap.xml, robots.txt, llms.txt
+tools/render_screens.py  # re-renders public/assets/screens/*.webp from tools/screens-source/
+public/                  # generated pages + site.css, site.js, assets (served by ASSETS)
+  alarmbox/flash/        # alarm box web flasher (hand-written, not generated)
+worker.js                # redirects, HSTS, POST /contact
+wrangler.toml            # production (myliftline.com)
+wrangler.preview.toml    # preview Worker liftline-website-preview on workers.dev
 ```
+
+Edit content in `tools/build_site.py`, then `python3 tools/build_site.py`.
+Do not hand-edit the generated HTML in `public/` (it is overwritten).
+
+Site v2 (Nov 2026): three landing pages (`/digital-information-screen`,
+`/lift-advertising-screens`, `/lift-emergency-intercom`), supporting pages
+under `/features/`, `/faq`, `/contact`, `/llms.txt`. No React or framework on
+the live site; kiosk screens are static WebP renders. Old URLs are 301'd in
+`worker.js` (`REDIRECTS`).
 
 ## Dynamic routes
 
@@ -37,8 +46,16 @@ Vault references — see [`claudia-vault/services/telegram.md`](https://github.c
 
 ## Deploy
 
+Preview (safe, separate Worker, `X-Robots-Tag: noindex` on workers.dev):
+
 ```bash
-wrangler deploy
+CLOUDFLARE_API_TOKEN=$(cat ~/.config/cloudflare/token) npx wrangler@4.42.0 deploy -c wrangler.preview.toml
+```
+
+Production (only when Andrew approves):
+
+```bash
+CLOUDFLARE_API_TOKEN=$(cat ~/.config/cloudflare/token) npx wrangler@4.42.0 deploy
 ```
 
 Then in the Cloudflare dashboard, add custom domains for
