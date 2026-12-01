@@ -4,11 +4,13 @@
 
 Audience: building owners and freeholders, managing agents, estate and building managers, and lift maintenance companies in the UK.
 
-## The three main products
+## The main products
 
 - [Digital information screen](https://myliftline.com/digital-information-screen): live news with a scrolling ticker, weather with a seven-day forecast, London Underground/Overground/Elizabeth line/DLR status, live train and bus departures, and building notices, in a cloud-controlled rotation.
 - [Lift advertising](https://myliftline.com/lift-advertising-screens): full-screen image adverts scheduled per lift with start and end dates, one per rotation, no tracking of residents. Two income models: revenue share (LiftLine sells the advert slots and shares the revenue with the building) or the building sells the space itself and keeps all the revenue.
 - [Emergency intercom](https://myliftline.com/lift-emergency-intercom): press the on-screen button (or the lift's own alarm button via the LiftLine alarm box), hear a spoken instruction, confirm by tapping Confirm or holding the button for 5 seconds, and the screen places a two-way voice call over the internet to the estate's main number (backup number if no answer within about 25 seconds). An urgent email with three press photos goes to the alert list. Unconfirmed presses cancel automatically after 20 seconds. Calls are not recorded; photos are deleted after 90 days. Runs over the building's internet connection, so it needs no phone line and no mobile signal in the lift: relevant to the BT/Openreach analogue phone line switch-off (digital switchover) that is pushing buildings towards GSM lift diallers, which often struggle with signal inside lift cars and shafts. Screens and alarm boxes are monitored around the clock: a screen silent for 20 minutes or an alarm box lost for a minute is reported automatically to the LiftLine team.
+
+- [Visitor floor access](https://myliftline.com/lift-visitor-access): residents create visitor passes in the LiftLine app (QR code and PIN, single use or multi-use, valid for chosen times; cancel any time). In an access-controlled lift the visitor scans the QR code at the LiftLine screen's camera (live picture to line it up) or types the PIN, and the lift enables that resident's floor only. Short-term one-trip delivery PINs for food delivery riders (Uber Eats, Deliveroo, Just Eat) and couriers, pasted into the delivery app's note. Works on the LiftLine screen or a compact LiftLine access unit with PIN pad and camera. Only enables a floor call; never touches safety circuits; fire service operation unaffected; every use logged in the console.
 
 ## Supporting features
 

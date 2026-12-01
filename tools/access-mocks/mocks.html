@@ -1,0 +1,101 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../screens-source/liftline.css">
+<style>
+body{margin:0;background:#fff}
+.stage{position:relative;width:1080px;height:1440px;overflow:hidden}
+.ll-screen{font-family:Manrope,sans-serif}
+.acc{flex:1;display:flex;flex-direction:column;padding:48px 60px 40px;gap:30px}
+.acc h1{font-size:64px;font-weight:800;letter-spacing:-.03em;margin:0;line-height:1.05}
+.acc .lede{font-size:30px;color:var(--ink-dim);margin:-10px 0 0;line-height:1.35}
+.tag{display:inline-flex;align-items:center;gap:10px;background:#E8F2FD;color:#1E63B8;font:600 22px "Geist Mono",monospace;letter-spacing:.08em;text-transform:uppercase;padding:10px 18px;border-radius:999px;align-self:flex-start}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.cam{position:relative;border-radius:28px;overflow:hidden;background:radial-gradient(120% 90% at 50% 40%,#3a4656,#121a24);aspect-ratio:3/4}
+.cam .hand{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%) rotate(-6deg);width:66%;aspect-ratio:9/16;background:#111;border-radius:34px;padding:12px;box-shadow:0 20px 50px rgba(0,0,0,.55)}
+.cam .hand .scr{width:100%;height:100%;background:#fff;border-radius:24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.cam .hand img{width:80%}
+.cam .hand small{font:700 15px Manrope;color:#0A1929}
+.cam .bracket{position:absolute;inset:16% 12%;border-radius:18px}
+.cam .bracket:before,.cam .bracket:after{content:"";position:absolute;width:60px;height:60px;border:6px solid #3ee0d6}
+.cam .bracket:before{top:-3px;left:-3px;border-right:0;border-bottom:0;border-radius:18px 0 0 0}
+.cam .bracket:after{bottom:-3px;right:-3px;border-left:0;border-top:0;border-radius:0 0 18px 0}
+.cam .cap{position:absolute;left:0;right:0;bottom:0;padding:18px;background:linear-gradient(transparent,rgba(0,0,0,.7));color:#fff;font:600 24px Manrope;text-align:center}
+.cam .live{position:absolute;top:18px;left:18px;background:rgba(0,0,0,.5);color:#fff;font:600 18px "Geist Mono";padding:6px 12px;border-radius:8px}
+.cam .live:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:#ff4d4d;margin-right:8px}
+.pin{background:var(--surface);border-radius:28px;padding:30px;display:flex;flex-direction:column;gap:20px}
+.pin .lbl{font:600 22px "Geist Mono";letter-spacing:.08em;color:var(--ink-dim);text-transform:uppercase}
+.dots{display:flex;gap:16px;justify-content:center;padding:6px 0 4px}
+.dots i{width:28px;height:28px;border-radius:50%;border:3px solid #9fb0c6}
+.dots i.on{background:#0A1929;border-color:#0A1929}
+.keys{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.keys b{background:#fff;border:2px solid var(--line);border-radius:18px;height:92px;display:flex;align-items:center;justify-content:center;font:600 40px Manrope;color:var(--ink)}
+.keys b.k2{background:#0A1929;color:#fff;border-color:#0A1929;font-size:28px}
+.keys b.k3{font-size:28px;color:var(--ink-dim)}
+.foot{margin-top:auto;display:flex;gap:18px;align-items:center;background:#F2F8F7;border:2px solid #CDEDEA;border-radius:22px;padding:22px 26px;font-size:24px;color:var(--ink-2);line-height:1.35}
+.foot svg{flex:none}
+/* granted */
+.ok{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;text-align:center;padding:60px}
+.ok .tick{width:260px;height:260px;border-radius:50%;background:#1E8C5B;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 26px #E3F4EC}
+.ok h1{font-size:78px;margin:20px 0 0;font-weight:800;letter-spacing:-.03em}
+.ok .floor{font-size:150px;font-weight:800;line-height:1;color:#0A1929;letter-spacing:-.04em}
+.ok .floor small{display:block;font:600 26px "Geist Mono";letter-spacing:.1em;color:var(--ink-dim);text-transform:uppercase;margin-bottom:8px}
+.ok p{font-size:30px;color:var(--ink-dim);margin:0;line-height:1.4}
+.ok .meta{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.ok .meta span{background:var(--surface);border-radius:999px;padding:12px 22px;font:600 22px Manrope;color:var(--ink-2)}
+/* phone */
+.phone{position:relative;width:390px;height:844px;overflow:hidden;background:#F4F6F9;font-family:Manrope,sans-serif;color:#0A1929}
+.ph-top{height:54px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;font:600 16px Manrope}
+.ph-hd{padding:6px 22px 14px;display:flex;align-items:center;gap:10px}
+.ph-hd h2{font-size:28px;font-weight:800;letter-spacing:-.02em;margin:0}
+.ph-hd .back{font-size:26px;color:#2E80E0;margin-right:4px}
+.ph-sub{padding:0 22px;font-size:14px;color:#5B6B82;margin-top:-6px}
+.card{background:#fff;border-radius:18px;margin:14px 16px;padding:16px;box-shadow:0 1px 0 #E4E8EE}
+.row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #EEF1F5;font-size:16px}
+.row:last-child{border-bottom:0}
+.row span{color:#5B6B82}.row b{font-weight:700}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:#ECEFF4;border-radius:12px;padding:4px;margin-top:6px}
+.seg i{font-style:normal;text-align:center;padding:10px;border-radius:9px;font:700 15px Manrope;color:#5B6B82}
+.seg i.on{background:#fff;color:#0A1929;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.btn{display:block;margin:16px;background:linear-gradient(90deg,#1e63b8,#2E80E0);color:#fff;text-align:center;padding:16px;border-radius:14px;font:800 17px Manrope}
+.btn.alt{background:#fff;color:#1e63b8;border:2px solid #CFE0F5}
+.lab{font:600 12px "Geist Mono";letter-spacing:.08em;color:#8995A6;text-transform:uppercase;margin:4px 0 2px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.chips i{font-style:normal;border:1.5px solid #D5DBE3;border-radius:999px;padding:8px 12px;font:700 14px Manrope;color:#1F3354}
+.chips i.on{border-color:#2E80E0;background:#E8F2FD;color:#1e63b8}
+.qr{display:flex;flex-direction:column;align-items:center;padding:18px 16px 10px}
+.qr img{width:250px;height:250px}
+.big{font:600 46px "Geist Mono";letter-spacing:.12em;text-align:center;margin:6px 0}
+.pill{display:inline-block;background:#E3F4EC;color:#1E8C5B;font:700 13px Manrope;border-radius:999px;padding:6px 10px}
+.tabs{position:absolute;bottom:0;left:0;right:0;height:78px;background:#fff;border-top:1px solid #E4E8EE;display:grid;grid-template-columns:repeat(4,1fr);font:600 11px Manrope;color:#8995A6;text-align:center;padding-top:12px}
+.tabs .on{color:#2E80E0}
+.tabs b{display:block;width:24px;height:24px;margin:0 auto 4px;border-radius:7px;background:currentColor;opacity:.35}
+.tabs .on b{opacity:1}
+</style></head><body>
+<script>
+const MARK='<svg class="ll-mark" viewBox="0 0 64 64"><defs><linearGradient id="llg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1e63b8"/><stop offset="1" stop-color="#3ee0d6"/></linearGradient></defs><rect x="6" y="34" width="11" height="24" rx="3" fill="url(#llg)" opacity=".55"/><rect x="20" y="22" width="11" height="36" rx="3" fill="url(#llg)" opacity=".8"/><rect x="34" y="12" width="11" height="46" rx="3" fill="url(#llg)"/><rect x="48" y="4" width="11" height="54" rx="3" fill="url(#llg)" opacity=".9"/></svg>';
+const HEAD=`<div class="ll-header"><div class="ll-header__brand">${MARK}<span class="ll-header__wordmark">LiftLine</span><span class="ll-header__sep"></span><span class="ll-header__building">Riverside Court</span></div><div class="ll-header__time"><div class="ll-header__clock">14:32</div><div class="ll-header__date">Tuesday 1 December</div></div></div>`;
+const KEY='<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#0FB5AA" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 18h4"/></svg>';
+const V={
+ipad:`<div class="stage"><div class="ll-screen">${HEAD}<div class="acc"><span class="tag">Visitor access</span><h1>Going to a resident’s floor?</h1><p class="lede">Hold your visitor QR code up to the camera, or type the PIN you were sent.</p>
+<div class="cols"><div class="cam"><span class="live">CAMERA</span><div class="hand"><div class="scr"><img src="qr.svg"><small>Visitor pass · Floor 12</small></div></div><div class="bracket"></div><div class="cap">Line the code up inside the frame</div></div>
+<div class="pin"><div class="lbl">Or enter your PIN</div><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><div class="keys"><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b><b>9</b><b class="k3">Clear</b><b>0</b><b class="k2">Go</b></div></div></div>
+<div class="foot">${KEY}<div><b>Residents:</b> create visitor passes and delivery PINs in the LiftLine app. Single use or multi-use, for the times you choose.</div></div></div></div></div>`,
+pinpad:`<div class="stage"><div class="ll-screen">${HEAD}<div class="acc"><span class="tag">Visitor access</span><h1>Enter your PIN</h1><p class="lede">Delivering to a resident? Type the PIN they sent you to reach their floor.</p>
+<div class="pin" style="padding:40px 60px"><div class="dots" style="gap:26px"><i class="on" style="width:40px;height:40px"></i><i class="on" style="width:40px;height:40px"></i><i style="width:40px;height:40px"></i><i style="width:40px;height:40px"></i></div><div class="keys" style="gap:20px"><b style="height:130px;font-size:56px">1</b><b style="height:130px;font-size:56px">2</b><b style="height:130px;font-size:56px">3</b><b style="height:130px;font-size:56px">4</b><b style="height:130px;font-size:56px">5</b><b style="height:130px;font-size:56px">6</b><b style="height:130px;font-size:56px">7</b><b style="height:130px;font-size:56px">8</b><b style="height:130px;font-size:56px">9</b><b class="k3" style="height:130px">Clear</b><b style="height:130px;font-size:56px">0</b><b class="k2" style="height:130px;font-size:36px">Go</b></div></div>
+<div class="foot">${KEY}<div>Have a QR code instead? Hold it up to the camera.</div></div></div></div></div>`,
+granted:`<div class="stage"><div class="ll-screen">${HEAD}<div class="ok"><div class="tick"><svg width="150" height="150" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div><h1>Welcome, Sam</h1><div class="floor"><small>Press your floor</small>12</div><p>Floor 12 is unlocked for this trip.</p><div class="meta"><span>Pass from Flat 12B</span><span>Single use</span><span>Valid until 18:00</span></div></div></div></div>`,
+create:`<div class="phone"><div class="ph-top"><span>9:41</span><span>●●● ▮</span></div><div class="ph-hd"><span class="back">‹</span><h2>New visitor pass</h2></div><div class="ph-sub">Flat 12B · Riverside Court</div>
+<div class="card"><div class="lab">Visitor</div><div class="row"><b>Sam Taylor</b><span>Edit</span></div><div class="lab" style="margin-top:10px">Floor</div><div class="row"><b>Floor 12 (your floor)</b><span>✓</span></div></div>
+<div class="card"><div class="lab">How many trips</div><div class="seg"><i class="on">Single use</i><i>Multi-use</i></div><div class="lab" style="margin-top:14px">When</div><div class="row"><span>From</span><b>Today 14:00</b></div><div class="row"><span>Until</span><b>Today 18:00</b></div></div>
+<div class="card"><div class="lab">Send as</div><div class="chips"><i class="on">QR code</i><i class="on">PIN</i></div></div>
+<a class="btn">Create and share pass</a><div class="tabs"><div><b></b>Home</div><div class="on"><b></b>Visitors</div><div><b></b>Notices</div><div><b></b>Account</div></div></div>`,
+pass:`<div class="phone"><div class="ph-top"><span>9:41</span><span>●●● ▮</span></div><div class="ph-hd"><span class="back">‹</span><h2>Sam’s pass</h2></div><div class="ph-sub">Floor 12 · Today 14:00 to 18:00</div>
+<div class="card qr"><img src="qr.svg"><span class="pill">Single use · not used yet</span><div class="lab" style="margin-top:14px">Or PIN</div><div class="big">482913</div></div>
+<a class="btn">Share by message</a><a class="btn alt">Cancel this pass</a><div class="tabs"><div><b></b>Home</div><div class="on"><b></b>Visitors</div><div><b></b>Notices</div><div><b></b>Account</div></div></div>`,
+delivery:`<div class="phone"><div class="ph-top"><span>9:41</span><span>●●● ▮</span></div><div class="ph-hd"><span class="back">‹</span><h2>Delivery PIN</h2></div><div class="ph-sub">For a food or parcel courier</div>
+<div class="card"><div class="lab">Courier</div><div class="chips"><i class="on">Food delivery</i><i>Parcel</i><i>Grocery</i><i>Other</i></div><div class="lab" style="margin-top:14px">Valid for</div><div class="chips"><i>15 min</i><i class="on">30 min</i><i>1 hour</i></div></div>
+<div class="card" style="text-align:center"><div class="lab">Your PIN</div><div class="big" style="font-size:58px">7351</div><span class="pill">One trip to Floor 12 · expires 15:02</span></div>
+<a class="btn">Send PIN to driver</a><div style="padding:0 22px;font-size:13px;color:#5B6B82;line-height:1.45">Paste it into the delivery app’s note for the rider, e.g. “Lift PIN 7351, floor 12”.</div>
+<div class="tabs"><div><b></b>Home</div><div class="on"><b></b>Visitors</div><div><b></b>Notices</div><div><b></b>Account</div></div></div>`};
+document.write(V[new URLSearchParams(location.search).get('v')]);
+</script></body></html>

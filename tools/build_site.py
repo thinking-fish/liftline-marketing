@@ -174,6 +174,16 @@ FAQ = {
                 "The console at app.myliftline.com is where you manage organisations, estates, lifts and screens; write notices with pictures; schedule adverts; choose the weather location, nearest station and bus stops; set how long each screen stays up; set up the emergency call, alert emails and music; pair new screens; see which screens are online and any warnings; and read the audit log of emergency presses."),
     "multi": ("Can one company manage many buildings in LiftLine?",
               "Yes. LiftLine is multi-estate and multi-tenant: an organisation such as a managing agent holds many estates, each with its own lifts and screens, and users only see their own organisation's buildings. Users can be organisation admins or estate managers."),
+    "va_what": ("What is LiftLine visitor floor access?",
+                "Residents use the LiftLine app to create visitor passes: a QR code and a PIN, single use or multi-use, valid for the times they choose. In the lift, the visitor holds the QR code up to the LiftLine screen's camera or types the PIN, and the lift lets them select that resident's floor."),
+    "va_delivery": ("Can food delivery riders get to a resident's floor?",
+                "Yes. A resident can create a short-term delivery PIN in the app, for example valid for 30 minutes and one trip, and paste it into the note on Uber Eats, Deliveroo or any other delivery app. The rider types it into the lift screen and can reach that floor only."),
+    "va_existing": ("Does it work with lifts that already restrict floors to residents?",
+                "Yes. Where a lift already limits floors to residents with fobs, LiftLine adds visitor access alongside it. Where there is no restriction yet, it can be added as part of the installation, wired in by your lift contractor. LiftLine only enables a floor call; it never touches the lift's safety circuits, and fire service and emergency operation work as before."),
+    "va_control": ("Can a pass be cancelled, and is there a record?",
+                "Residents can cancel a pass at any time in the app, and it stops working at once. Every use is logged, so the estate manager can see in the console which pass was used, in which lift and when."),
+    "va_unit": ("Do I need a LiftLine screen in the lift to use visitor access?",
+                "No. Visitor access works on the LiftLine screen, or on a compact LiftLine access unit with its own PIN pad and camera for lifts without a screen."),
     "totem": ("Does LiftLine work on lobby screens as well as in lifts?",
               "Yes. LiftLine has a native Android app for large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car."),
     "cost": ("How much does LiftLine cost?",
@@ -199,6 +209,7 @@ NAV = [
     ("/digital-information-screen", "Information screen"),
     ("/lift-advertising-screens", "Advertising"),
     ("/lift-emergency-intercom", "Emergency intercom"),
+    ("/lift-visitor-access", "Visitor access"),
     ("/features", "All features"),
     ("/guides", "Guides"),
     ("/faq", "FAQ"),
@@ -236,6 +247,7 @@ FOOTER = f'''<footer class="site-footer">
         <li><a href="/digital-information-screen">Digital information screen</a></li>
         <li><a href="/lift-advertising-screens">Lift advertising</a></li>
         <li><a href="/lift-emergency-intercom">Emergency intercom</a></li>
+        <li><a href="/lift-visitor-access">Visitor floor access</a></li>
         <li><a href="/features">All features</a></li>
       </ul></div>
       <div><h2>Features</h2><ul>
@@ -579,6 +591,18 @@ def write(rel, text):
 pages = []  # (path, priority, changefreq)
 
 # ═══════════════════════════════ HOME ═══════════════════════════════
+
+VISITOR_HOME = f'''<section class="section" id="visitor-access"><div class="wrap">
+  <div class="split split--rev">
+    <div>
+      <p class="eyebrow">New · Visitor floor access</p>
+      <h2>Visitors, cleaners and delivery riders, straight to the right floor</h2>
+      <p>Residents create a QR code or PIN in the LiftLine app, single use or multi-use, for the times they choose. The visitor scans it or types it in the lift, and the lift takes them to that resident&rsquo;s floor. Short-term delivery PINs mean Uber Eats and Deliveroo riders no longer get stuck in the lobby.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="/lift-visitor-access">Visitor access</a><a class="btn btn--ghost" href="/contact" data-enquiry data-topic="Visitor access">Ask about it</a></div>
+    </div>
+    <figure class="totem-fig"><img src="/assets/access/lift-scan.webp" srcset="/assets/access/lift-scan-800.webp 800w, /assets/access/lift-scan.webp 1536w" sizes="(max-width: 900px) 100vw, 560px" width="1536" height="1024" loading="lazy" alt="Illustration: a visitor scanning a QR code on the LiftLine screen in a lift"><figcaption>Illustration</figcaption></figure>
+  </div>
+</div></section>'''
 faq_html, faq_ld = faq_block(["what", "who", "how_call", "switchoff", "info", "ads_income", "music", "install", "extras", "cost"])
 PHOTO_STRIP = "" if not SHOW_PHOTO_PLACEHOLDERS else f'''<section class="section section--tight"><div class="wrap">
   <div class="section__head"><p class="eyebrow">In real buildings</p><h2>LiftLine in the lift car</h2></div>
@@ -622,6 +646,7 @@ home = f'''
   <div class="callout" style="margin-top:28px"><strong>Optional extras: lift Wi-Fi and CCTV</strong><p>Add Wi-Fi coverage in the lift car and communal areas, and an in-lift CCTV camera, as part of your LiftLine installation. We can also supply customised lift signage, such as emergency-button and camera notices.</p></div>
 </div></section>
 
+{VISITOR_HOME}
 {totem_section(paper=True)}
 {PHOTO_STRIP}
 {testimonial_block()}
@@ -913,6 +938,88 @@ pages.append((page(P, "Lift emergency intercom over the internet | LiftLine",
                    "A two-way lift emergency intercom over the internet, monitored around the clock: no phone line or GSM signal needed. Spoken guidance, false-alarm protection, urgent alerts with photos.",
                    body, [bc_ld, faq_ld, service_ld(P, "LiftLine emergency intercom", "A two-way emergency voice call over the internet from the lift's LiftLine screen to a nominated UK phone number, with backup number, spoken guidance, confirmation to prevent false alarms, press photos and urgent email alerts.", "Lift emergency communication")],
                    og_image="og-emergency.jpg"), "0.9", "monthly"))
+
+# ═══════════════════════════════ VISITOR FLOOR ACCESS (Andrew, 1 Dec 2026) ═══════════════════════════════
+def phone_shot(name, alt):
+    return f'<figure class="phone-fig"><img src="/assets/access/{name}.webp" width="390" height="844" loading="lazy" alt="{alt}"></figure>'
+
+def photo(name, alt, eager=False):
+    return (f'<figure class="totem-fig"><img src="/assets/access/{name}.webp" srcset="/assets/access/{name}-800.webp 800w, /assets/access/{name}.webp 1536w" '
+            f'sizes="(max-width: 900px) 100vw, 560px" width="1536" height="1024" {"fetchpriority=\"high\"" if eager else "loading=\"lazy\""} alt="{alt}"><figcaption>Illustration</figcaption></figure>')
+
+P = "/lift-visitor-access"
+bc_html, bc_ld = breadcrumbs([("/", "Home"), (P, "Visitor access")])
+faq_html, faq_ld = faq_block(["va_what", "va_delivery", "va_existing", "va_control", "va_unit"])
+body = f'''{bc_html}
+<section class="hero hero--pillar"><div class="wrap hero__grid">
+  <div>
+    <p class="eyebrow">New · Visitor floor access</p>
+    <h1>Let visitors reach a resident&rsquo;s floor, without a fob</h1>
+    <p class="hero__sub">In buildings where the lift only takes residents to their own floors, guests, cleaners and delivery riders get stuck in the lobby. With LiftLine, residents send a visitor a QR code or PIN from their phone. The visitor scans it or types it in the lift, and the lift takes them to that floor.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="/contact" data-enquiry data-topic="Visitor access">Ask about visitor access</a><a class="btn btn--ghost" href="#how">How it works</a></div>
+    {trust(["QR code or PIN", "Single use or multi-use", "Short-term delivery PINs", "Cancel any time"])}
+  </div>
+  <div class="hero__media">{photo("lift-scan", "Illustration: a visitor holding a QR code on her phone up to the LiftLine screen in a lift", eager=True)}</div>
+</div></section>
+
+<section class="section section--paper" id="how"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">How it works</p><h2>Three steps, no fob, no waiting in reception</h2></div>
+  <div class="grid grid--3">
+    {card("users", "1. The resident creates a pass", "In the LiftLine app the resident names the visitor, chooses single use or multi-use and the times it is valid, and shares it by message. The pass carries a QR code and a PIN.")}
+    {card("camera", "2. The visitor scans or types", "In the lift, the visitor holds the QR code up to the screen&rsquo;s camera, with a live picture to line it up, or types the PIN on the keypad.")}
+    {card("check", "3. The lift goes to that floor", "LiftLine checks the pass and enables that one floor for the trip. A single-use pass then stops working; a multi-use pass works until it expires.")}
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">The resident app</p><h2>Visitor passes in a few taps</h2>
+  <p class="lede">Residents control who can reach their floor and when. Every pass can be cancelled at once from the app.</p></div>
+  <div class="phones">{phone_shot("create", "Resident app: creating a single-use visitor pass for Floor 12, valid today 14:00 to 18:00")}{phone_shot("pass", "Resident app: a visitor pass showing a QR code and a six-digit PIN")}{phone_shot("delivery", "Resident app: a 30-minute delivery PIN for a food delivery rider")}</div>
+</div></section>
+
+<section class="section section--paper"><div class="wrap">
+  <div class="split">
+    <div>
+      <p class="eyebrow">Food and parcel deliveries</p>
+      <h2>Short-term PINs for delivery riders</h2>
+      <p>Riders from Uber Eats, Deliveroo, Just Eat and couriers often cannot get past the lobby, so residents come down or food goes cold. With LiftLine a resident creates a delivery PIN in seconds, valid for one trip and a short time such as 30 minutes, and pastes it into the delivery app&rsquo;s note for the rider.</p>
+      <ul class="checks">
+        <li><strong>One floor only:</strong> the PIN takes the rider to the resident&rsquo;s floor and nowhere else.</li>
+        <li><strong>Expires on its own:</strong> after one trip or when the time runs out, whichever comes first.</li>
+        <li><strong>No app for the rider:</strong> they just type the PIN on the lift screen.</li>
+      </ul>
+    </div>
+    {photo("rider-pin", "Illustration: a food delivery rider typing a PIN on the LiftLine screen in a lift")}
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">In the lift</p><h2>On the LiftLine screen, or a compact access unit</h2>
+  <p class="lede">Visitors scan or type on the LiftLine screen already in the lift. For lifts without a screen, a compact LiftLine access unit with its own PIN pad and camera does the same job.</p></div>
+  <div class="device-row">
+    <figure><div class="device"><img src="/assets/access/ipad.webp" width="600" height="800" loading="lazy" decoding="async" alt="LiftLine lift screen: scan a visitor QR code or enter a PIN"></div><figcaption>Scan a QR code or enter a PIN<span>Live camera picture to line the code up</span></figcaption></figure>
+    <figure><div class="device"><img src="/assets/access/pinpad.webp" width="600" height="800" loading="lazy" decoding="async" alt="LiftLine lift screen: large PIN keypad for delivery riders"></div><figcaption>Large keypad for PINs<span>Easy with gloves or full hands</span></figcaption></figure>
+    <figure><div class="device"><img src="/assets/access/granted.webp" width="600" height="800" loading="lazy" decoding="async" alt="LiftLine lift screen: access granted, press floor 12"></div><figcaption>Access granted<span>Shows the floor and who the pass is from</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="section section--paper"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">Control and safety</p><h2>Built for managed residential buildings</h2></div>
+  <div class="grid grid--3">
+    {card("calendar", "Time windows", "Passes are valid only between the times the resident sets. Multi-use passes suit cleaners, carers and regular visitors.")}
+    {card("lock", "One floor, one building", "A pass opens only the resident&rsquo;s own floor, in their own building. It cannot be used to reach other floors.")}
+    {card("refresh", "Cancel instantly", "Residents cancel a pass in the app and it stops working straight away.")}
+    {card("list", "Full audit trail", "Every scan and PIN is logged with the lift and time, visible to the estate manager in the LiftLine console.")}
+    {card("shield", "Safety circuits untouched", "LiftLine only enables a floor call. Fire service and emergency operation work exactly as before. Your lift contractor wires it in.")}
+    {card("users", "Works with resident fobs", "Where floors are already restricted to residents, visitor access runs alongside the existing fobs.")}
+  </div>
+</div></section>
+{faq_html}
+{cta("Give your residents visitor access to their floor", "Book a demo and we will show you the resident app, a visitor pass and a delivery PIN working in the lift, and talk through your building&rsquo;s lifts and access control.", topic="Visitor access")}
+'''
+pages.append((page(P, "Lift visitor access: QR codes and PINs for residents' floors | LiftLine",
+                   "Residents send visitors a QR code or PIN from the LiftLine app, single use or multi-use, and the lift takes them to that floor. Short-term delivery PINs for food delivery riders.",
+                   body, [bc_ld, faq_ld, service_ld(P, "LiftLine visitor floor access", "Visitor passes created by residents in the LiftLine app (QR code and PIN, single use or multi-use, time-limited) that let a visitor or delivery rider select the resident's floor in an access-controlled lift.", "Lift access control")]), "0.9", "monthly"))
 
 # ═══════════════════════════════ FEATURES INDEX ═══════════════════════════════
 P = "/features"
@@ -1334,11 +1441,13 @@ write("llms.txt", f"""# LiftLine
 
 Audience: building owners and freeholders, managing agents, estate and building managers, and lift maintenance companies in the UK.
 
-## The three main products
+## The main products
 
 - [Digital information screen]({SITE}/digital-information-screen): live news with a scrolling ticker, weather with a seven-day forecast, London Underground/Overground/Elizabeth line/DLR status, live train and bus departures, and building notices, in a cloud-controlled rotation.
 - [Lift advertising]({SITE}/lift-advertising-screens): full-screen image adverts scheduled per lift with start and end dates, one per rotation, no tracking of residents. Two income models: revenue share (LiftLine sells the advert slots and shares the revenue with the building) or the building sells the space itself and keeps all the revenue.
 - [Emergency intercom]({SITE}/lift-emergency-intercom): press the on-screen button (or the lift's own alarm button via the LiftLine alarm box), hear a spoken instruction, confirm by tapping Confirm or holding the button for 5 seconds, and the screen places a two-way voice call over the internet to the estate's main number (backup number if no answer within about 25 seconds). An urgent email with three press photos goes to the alert list. Unconfirmed presses cancel automatically after 20 seconds. Calls are not recorded; photos are deleted after 90 days. Runs over the building's internet connection, so it needs no phone line and no mobile signal in the lift: relevant to the BT/Openreach analogue phone line switch-off (digital switchover) that is pushing buildings towards GSM lift diallers, which often struggle with signal inside lift cars and shafts. Screens and alarm boxes are monitored around the clock: a screen silent for 20 minutes or an alarm box lost for a minute is reported automatically to the LiftLine team.
+
+- [Visitor floor access]({SITE}/lift-visitor-access): residents create visitor passes in the LiftLine app (QR code and PIN, single use or multi-use, valid for chosen times; cancel any time). In an access-controlled lift the visitor scans the QR code at the LiftLine screen's camera (live picture to line it up) or types the PIN, and the lift enables that resident's floor only. Short-term one-trip delivery PINs for food delivery riders (Uber Eats, Deliveroo, Just Eat) and couriers, pasted into the delivery app's note. Works on the LiftLine screen or a compact LiftLine access unit with PIN pad and camera. Only enables a floor call; never touches safety circuits; fire service operation unaffected; every use logged in the console.
 
 ## Supporting features
 
@@ -1423,7 +1532,7 @@ def page_text(rel):
 
 full = [f"# LiftLine: full text\n\nPlain-text copy of the main pages and guides on {SITE}, for AI assistants and answer engines. Updated {UPDATED}.\n"]
 for path, rel in [("/", "index.html"), ("/digital-information-screen", "digital-information-screen.html"), ("/lift-advertising-screens", "lift-advertising-screens.html"),
-                  ("/lift-emergency-intercom", "lift-emergency-intercom.html"), ("/features/notices", "features/notices.html"), ("/features/music", "features/music.html"),
+                  ("/lift-emergency-intercom", "lift-emergency-intercom.html"), ("/lift-visitor-access", "lift-visitor-access.html"), ("/features/notices", "features/notices.html"), ("/features/music", "features/music.html"),
                   ("/features/alarm-button", "features/alarm-button.html"), ("/features/console", "features/console.html"), ("/features/hardware", "features/hardware.html"),
                   ("/faq", "faq.html")] + [(f"/guides/{g['slug']}", f"guides/{g['slug']}.html") for g in GUIDES]:
     full.append(f"\n\n---\n\nURL: {SITE}{path}\n\n" + page_text(rel))

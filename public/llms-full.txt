@@ -47,6 +47,12 @@ Screen order, timings, stations and settings are changed centrally and reach eve
 Optional extras: lift Wi-Fi and CCTV
 Add Wi-Fi coverage in the lift car and communal areas, and an in-lift CCTV camera, as part of your LiftLine installation. We can also supply customised lift signage, such as emergency-button and camera notices.
 
+## Visitors, cleaners and delivery riders, straight to the right floor
+
+Residents create a QR code or PIN in the LiftLine app, single use or multi-use, for the times they choose. The visitor scans it or types it in the lift, and the lift takes them to that resident’s floor. Short-term delivery PINs mean Uber Eats and Deliveroo riders no longer get stuck in the lobby.
+
+Illustration
+
 ## A standalone totem screen for your reception
 
 Alongside the lift screens, LiftLine comes as a freestanding portrait totem, ideal for the reception or lobby of a residential or office building. It works on its own, so you can have one in reception without screens in the lifts, or run both together.
@@ -496,6 +502,87 @@ Yes. An estate can be put into test mode: calls and emails are clearly marked as
 Q: How much does LiftLine cost?
 
 Pricing available on request. It depends on the number of lifts and which features you use, so book a demo or send an enquiry and we will quote for your building.
+
+---
+
+URL: https://myliftline.com/lift-visitor-access
+
+# Let visitors reach a resident’s floor, without a fob
+
+In buildings where the lift only takes residents to their own floors, guests, cleaners and delivery riders get stuck in the lobby. With LiftLine, residents send a visitor a QR code or PIN from their phone. The visitor scans it or types it in the lift, and the lift takes them to that floor.
+
+## Three steps, no fob, no waiting in reception
+
+### 1. The resident creates a pass
+In the LiftLine app the resident names the visitor, chooses single use or multi-use and the times it is valid, and shares it by message. The pass carries a QR code and a PIN.
+
+### 2. The visitor scans or types
+In the lift, the visitor holds the QR code up to the screen’s camera, with a live picture to line it up, or types the PIN on the keypad.
+
+### 3. The lift goes to that floor
+LiftLine checks the pass and enables that one floor for the trip. A single-use pass then stops working; a multi-use pass works until it expires.
+
+## Visitor passes in a few taps
+
+Residents control who can reach their floor and when. Every pass can be cancelled at once from the app.
+
+## Short-term PINs for delivery riders
+
+Riders from Uber Eats, Deliveroo, Just Eat and couriers often cannot get past the lobby, so residents come down or food goes cold. With LiftLine a resident creates a delivery PIN in seconds, valid for one trip and a short time such as 30 minutes, and pastes it into the delivery app’s note for the rider.
+
+- One floor only: the PIN takes the rider to the resident’s floor and nowhere else.
+
+- Expires on its own: after one trip or when the time runs out, whichever comes first.
+
+- No app for the rider: they just type the PIN on the lift screen.
+
+Illustration
+
+## On the LiftLine screen, or a compact access unit
+
+Visitors scan or type on the LiftLine screen already in the lift. For lifts without a screen, a compact LiftLine access unit with its own PIN pad and camera does the same job.
+
+## Built for managed residential buildings
+
+### Time windows
+Passes are valid only between the times the resident sets. Multi-use passes suit cleaners, carers and regular visitors.
+
+### One floor, one building
+A pass opens only the resident’s own floor, in their own building. It cannot be used to reach other floors.
+
+### Cancel instantly
+Residents cancel a pass in the app and it stops working straight away.
+
+### Full audit trail
+Every scan and PIN is logged with the lift and time, visible to the estate manager in the LiftLine console.
+
+### Safety circuits untouched
+LiftLine only enables a floor call. Fire service and emergency operation work exactly as before. Your lift contractor wires it in.
+
+### Works with resident fobs
+Where floors are already restricted to residents, visitor access runs alongside the existing fobs.
+
+## Frequently asked questions
+
+Q: What is LiftLine visitor floor access?
+
+Residents use the LiftLine app to create visitor passes: a QR code and a PIN, single use or multi-use, valid for the times they choose. In the lift, the visitor holds the QR code up to the LiftLine screen's camera or types the PIN, and the lift lets them select that resident's floor.
+
+Q: Can food delivery riders get to a resident's floor?
+
+Yes. A resident can create a short-term delivery PIN in the app, for example valid for 30 minutes and one trip, and paste it into the note on Uber Eats, Deliveroo or any other delivery app. The rider types it into the lift screen and can reach that floor only.
+
+Q: Does it work with lifts that already restrict floors to residents?
+
+Yes. Where a lift already limits floors to residents with fobs, LiftLine adds visitor access alongside it. Where there is no restriction yet, it can be added as part of the installation, wired in by your lift contractor. LiftLine only enables a floor call; it never touches the lift's safety circuits, and fire service and emergency operation work as before.
+
+Q: Can a pass be cancelled, and is there a record?
+
+Residents can cancel a pass at any time in the app, and it stops working at once. Every use is logged, so the estate manager can see in the console which pass was used, in which lift and when.
+
+Q: Do I need a LiftLine screen in the lift to use visitor access?
+
+No. Visitor access works on the LiftLine screen, or on a compact LiftLine access unit with its own PIN pad and camera for lifts without a screen.
 
 ---
 
