@@ -225,10 +225,6 @@ Q: What happens if the screen loses its internet connection?
 
 The screen keeps the last good content and, after three failed attempts in a row, shows a clean "We will be back soon" card instead of a broken page. It recovers by itself as soon as the connection returns. LiftLine is alerted when a screen stops reporting in.
 
-Q: How do you pair a LiftLine screen to a building?
-
-Switch on the screen and LiftLine shows a six-character code. Sign in to app.myliftline.com, choose Pair a display, type the code and pick the building and lift. The screen picks up its building within seconds and starts showing that estate's content.
-
 Q: Does LiftLine work on lobby screens as well as in lifts?
 
 Yes. LiftLine runs on large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car.
@@ -765,10 +761,6 @@ Q: Can one company manage many buildings in LiftLine?
 
 Yes. LiftLine is multi-estate and multi-tenant: an organisation such as a managing agent holds many estates, each with its own lifts and screens, and users only see their own organisation's buildings. Users can be organisation admins or estate managers.
 
-Q: How do you pair a LiftLine screen to a building?
-
-Switch on the screen and LiftLine shows a six-character code. Sign in to app.myliftline.com, choose Pair a display, type the code and pick the building and lift. The screen picks up its building within seconds and starts showing that estate's content.
-
 ---
 
 URL: https://myliftline.com/features/hardware
@@ -965,10 +957,6 @@ The console at app.myliftline.com is where you manage organisations, estates, li
 Q: Can one company manage many buildings in LiftLine?
 
 Yes. LiftLine is multi-estate and multi-tenant: an organisation such as a managing agent holds many estates, each with its own lifts and screens, and users only see their own organisation's buildings. Users can be organisation admins or estate managers.
-
-Q: How do you pair a LiftLine screen to a building?
-
-Switch on the screen and LiftLine shows a six-character code. Sign in to app.myliftline.com, choose Pair a display, type the code and pick the building and lift. The screen picks up its building within seconds and starts showing that estate's content.
 
 ---
 

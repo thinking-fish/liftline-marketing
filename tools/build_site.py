@@ -679,7 +679,7 @@ pages.append((page("/", "LiftLine: lift screens, advertising and emergency inter
 # ═══════════════════════════════ PILLAR 1: INFORMATION ═══════════════════════════════
 P = "/digital-information-screen"
 bc_html, bc_ld = breadcrumbs([("/", "Home"), (P, "Digital information screen")])
-faq_html, faq_ld = faq_block(["info", "notice_speed", "notice_target", "outside_london", "offline", "pairing", "totem"])
+faq_html, faq_ld = faq_block(["info", "notice_speed", "notice_target", "outside_london", "offline", "totem"])
 body = f'''{bc_html}
 <section class="hero hero--pillar"><div class="wrap hero__grid">
   <div>
@@ -1189,7 +1189,7 @@ feature_page("console", "Management console", "LiftLine console: manage every es
     {card("list", "Audit log", "Every emergency press, confirmation, cancellation and call outcome, and changes to emergency and music settings.")}
     {card("lock", "Pair a display", "Claim a new screen by typing the code it shows; it picks up its building within seconds.")}
   </div>
-</div></section>''', ["console", "multi", "pairing"])
+</div></section>''', ["console", "multi"])
 
 # ── Hardware
 feature_page("hardware", "Screens and hardware", "LiftLine screens and hardware: lift screens and lobby totems",
@@ -1220,7 +1220,7 @@ groups = [
     ("Information and notices", ["info", "outside_london", "notice_speed", "notice_target", "offline"]),
     ("Advertising", ["ads_income", "ads_how", "ads_tracking"]),
     ("Music", ["music", "music_licence"]),
-    ("Console and set-up", ["console", "multi", "pairing"]),
+    ("Console and set-up", ["console", "multi"]),
 ]
 allk = [k for _, ks in groups for k in ks]
 inner = ""
