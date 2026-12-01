@@ -7,8 +7,8 @@ so SEO tags cannot drift between pages. Run after editing content:
 
     python3 tools/build_site.py
 
-Content rule: describe only what the product does today (iOS app, Android
-lobby totem, backend and console repos). No vendor names in customer text.
+Content rule: describe only what the product does today. No vendor names in customer text, and keep the
+hardware generic: never name the tablet or operating system (no iPad, Android, Apple) (Andrew, 1 Dec 2026).
 Business claims (pricing, revenue share, Wi-Fi/CCTV) need Andrew's sign-off.
 """
 import html
@@ -129,11 +129,11 @@ def card(ic, title, body, link=None, red=False):
 # single answer out of context), so each one names LiftLine and stands alone.
 FAQ = {
     "what": ("What is LiftLine?",
-             "LiftLine is a connected screen for the lifts of residential buildings, made by Thinking Fish Ltd in London. A wall-mounted iPad in the lift car shows live local information (news, weather, Tube status and departures) and the building's own notices, can carry adverts that earn income for the building, and doubles as a two-way emergency intercom that calls a nominated phone number over the internet. Everything is managed from a web console at app.myliftline.com."),
+             "LiftLine is a connected screen for the lifts of residential buildings, made by Thinking Fish Ltd in London. A wall-mounted screen in the lift car shows live local information (news, weather, Tube status and departures) and the building's own notices, can carry adverts that earn income for the building, and doubles as a two-way emergency intercom that calls a nominated phone number over the internet. Everything is managed from a web console at app.myliftline.com."),
     "who": ("Who is LiftLine for?",
             "LiftLine is for UK residential building owners and freeholders, managing agents, estate and building managers, and lift maintenance companies. One console handles many estates, so a managing agent can run every building it looks after from one login."),
     "how_call": ("How does the LiftLine emergency intercom work?",
-                 "A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the iPad places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list."),
+                 "A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the screen places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list."),
     "who_answers": ("Who answers a LiftLine emergency call?",
                     "Whoever you choose. Each estate has a main emergency number and an optional backup number: a concierge desk, a managing agent's out-of-hours line, your lift maintenance company or a 24-hour monitoring centre. Any UK mobile or landline number can be used; premium-rate numbers are refused. The person who answers first hears a short announcement naming the building and the lift, then is connected to the passenger."),
     "false": ("How does LiftLine reduce false alarms?",
@@ -147,7 +147,7 @@ FAQ = {
     "music_licence": ("Do I need a music licence to play radio in a lift?",
                       "Usually, yes. Playing radio in communal areas such as lifts and lobbies normally needs the building to hold TheMusicLicence from PPL PRS. LiftLine's music is off by default and the console reminds you to check the licence before switching it on."),
     "alarm_button": ("Can LiftLine connect to the lift's existing alarm button?",
-                     "Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine iPad over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The iPad checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline."),
+                     "Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine screen over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The screen checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline."),
     "info": ("What information does a LiftLine screen show?",
              "A LiftLine screen rotates through live news headlines with a scrolling news ticker, local weather with a seven-day forecast, the status of London Underground, Overground, Elizabeth line and DLR lines, live departures from the nearest station, bus departures from chosen stops, and the building's own notices. The order of screens is set in the cloud and empty screens are skipped automatically."),
     "outside_london": ("Does LiftLine work outside London?",
@@ -165,11 +165,11 @@ FAQ = {
     "offline": ("What happens if the screen loses its internet connection?",
                 "The screen keeps the last good content and, after three failed attempts in a row, shows a clean \"We will be back soon\" card instead of a broken page. It recovers by itself as soon as the connection returns. LiftLine is alerted when a screen stops reporting in."),
     "install": ("How is LiftLine installed?",
-                "A wall-mounted iPad is fitted in the lift car with power and a network connection (usually the building's Wi-Fi). The screen is then paired remotely: it shows a short code, and a manager types that code into the console. Nothing is typed on the screen itself. The alarm box, if used, is connected to the lift's alarm button by your lift contractor."),
+                "A wall-mounted screen is fitted in the lift car with power and an internet connection. We survey the internet connectivity at each building and provide a suitable solution to run the technology. The screen is then paired remotely: it shows a short code, and a manager types that code into the console. Nothing is typed on the screen itself. The alarm box, if used, is connected to the lift's alarm button by your lift contractor."),
     "pairing": ("How do you pair a LiftLine screen to a building?",
-                "Open LiftLine on the iPad and it shows a six-character code. Sign in to app.myliftline.com, choose Pair a display, type the code and pick the building and lift. The screen picks up its building within seconds and starts showing that estate's content."),
+                "Switch on the screen and LiftLine shows a six-character code. Sign in to app.myliftline.com, choose Pair a display, type the code and pick the building and lift. The screen picks up its building within seconds and starts showing that estate's content."),
     "hardware": ("What hardware does LiftLine use?",
-                 "In the lift car, LiftLine runs on a wall-mounted iPad in portrait orientation, locked to the LiftLine app through Apple device management so passengers cannot leave the app. For lobbies and receptions there is a native Android app for large portrait digital totems, showing the same content. The optional alarm box links the lift's alarm button to the iPad."),
+                 "In the lift car, LiftLine runs on a wall-mounted portrait screen, centrally managed and locked to LiftLine so passengers cannot leave it or change its settings. For lobbies and receptions there is a large portrait digital totem showing the same content. The optional alarm box links the lift's alarm button to the lift screen."),
     "console": ("What can I do in the LiftLine console?",
                 "The console at app.myliftline.com is where you manage organisations, estates, lifts and screens; write notices with pictures; schedule adverts; choose the weather location, nearest station and bus stops; set how long each screen stays up; set up the emergency call, alert emails and music; pair new screens; see which screens are online and any warnings; and read the audit log of emergency presses."),
     "multi": ("Can one company manage many buildings in LiftLine?",
@@ -185,7 +185,7 @@ FAQ = {
     "va_unit": ("Do I need a LiftLine screen in the lift to use visitor access?",
                 "No. Visitor access works on the LiftLine screen, or on a compact LiftLine access unit with its own PIN pad and camera for lifts without a screen."),
     "totem": ("Does LiftLine work on lobby screens as well as in lifts?",
-              "Yes. LiftLine has a native Android app for large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car."),
+              "Yes. LiftLine runs on large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car."),
     "cost": ("How much does LiftLine cost?",
              "Pricing available on request. It depends on the number of lifts and which features you use, so book a demo or send an enquiry and we will quote for your building."),
     "switchoff": ("Our lift phone line is being switched off. What are the options?",
@@ -447,7 +447,7 @@ PRODUCT_LD = {
     "manufacturer": {"@id": f"{SITE}/#org"},
     "category": "Lift digital signage and emergency communication",
     "applicationCategory": "BusinessApplication",
-    "operatingSystem": "iPadOS 17 or later; Android 11 or later (lobby totem); web console in any modern browser",
+    "operatingSystem": "Supplied LiftLine screens; web console in any modern browser",
     "description": "LiftLine is a connected screen for the lifts of residential buildings: a digital information screen (news, weather, TfL status and departures, building notices), full-screen advertising that earns income for the building, and a two-way emergency intercom over the internet with spoken guidance, false-alarm protection, press photos and urgent email alerts. Optional background radio and a link to the lift's own alarm button. Managed from a multi-estate web console.",
     "featureList": [
         "Two-way emergency intercom over the internet to a nominated phone number, with backup number; no phone line or GSM signal needed",
@@ -465,9 +465,9 @@ PRODUCT_LD = {
         "Background radio per estate with hours, days and volume, stopping instantly in an emergency",
         "Screen order and timing controlled from the cloud",
         "Multi-estate web console with organisations, roles and audit log",
-        "Remote pairing by code; kiosk iPads locked to the app via Apple device management",
+        "Remote pairing by code; centrally managed screens locked to LiftLine",
         "Offline card and automatic recovery; alerts when a screen goes offline",
-        "Native Android app for portrait lobby totems",
+        "Large portrait lobby totems",
     ],
 }
 
@@ -640,7 +640,7 @@ home = f'''
     {card("button", "Lift alarm button link", "The LiftLine alarm box connects the lift's own alarm button to the screen. Press to start the emergency flow; hold for five seconds to call.", ("/features/alarm-button", "Alarm button link"))}
     {card("bell", "Building notices", "Notices with pictures, categories and schedules, shown in every lift or just the ones you pick. Important notices appear in red.", ("/features/notices", "Building notices"))}
     {card("console", "Multi-estate console", "Organisations, estates, lifts and screens in one web console, with roles, device health and an audit log of emergency presses.", ("/features/console", "The console"))}
-    {card("tablet", "Managed kiosk screens", "Wall-mounted iPads locked to LiftLine, paired remotely by code. A native Android app runs the same content on lobby totems.", ("/features/hardware", "Screens and hardware"))}
+    {card("tablet", "Managed kiosk screens", "Wall-mounted screens locked to LiftLine, paired remotely by code. Large portrait totems show the same content in the lobby.", ("/features/hardware", "Screens and hardware"))}
     {card("refresh", "Controlled from the cloud", "Screen order, timings, stations and settings are changed centrally and reach every screen within minutes, without an app update or a visit.", ("/features", "All features"))}
   </div>
   <div class="callout" style="margin-top:28px"><strong>Optional extras: lift Wi-Fi and CCTV</strong><p>Add Wi-Fi coverage in the lift car and communal areas, and an in-lift CCTV camera, as part of your LiftLine installation. We can also supply customised lift signage, such as emergency-button and camera notices.</p></div>
@@ -653,7 +653,7 @@ home = f'''
 <section class="section section--navy"><div class="wrap">
   <div class="section__head"><p class="eyebrow">How it works</p><h2>From survey to live screens</h2></div>
   <div class="steps" style="--n:4">
-    <div class="step"><h3>We fit the screen</h3><p>A wall-mounted iPad goes in each lift car, with power and a network connection. Optional alarm box wired to the lift's alarm button by your lift contractor.</p></div>
+    <div class="step"><h3>We fit the screen</h3><p>A wall-mounted screen goes in each lift car, with power and an internet connection. We survey the building's connectivity and provide a suitable solution. Optional alarm box wired to the lift's alarm button by your lift contractor.</p></div>
     <div class="step"><h3>Pair it remotely</h3><p>The screen shows a code; a manager types it into the console. Nothing is typed in the lift.</p></div>
     <div class="step"><h3>Set up the estate</h3><p>Weather location, nearest station, bus stops, notices, adverts, emergency numbers and music, all in the console.</p></div>
     <div class="step"><h3>It runs itself</h3><p>Content refreshes automatically, screens recover from dropped connections, and we are alerted if one goes offline.</p></div>
@@ -687,7 +687,7 @@ body = f'''{bc_html}
     <h1>A digital information screen for every lift in your building</h1>
     <p class="hero__sub">LiftLine turns the lift into the most-read noticeboard in the building: live news, weather, Tube status and departures, with the estate manager's notices in between. Everything updates itself from the cloud.</p>
     <div class="btn-row"><a class="btn btn--primary" href="/contact" data-enquiry data-topic="Digital information screen">Book a demo</a><a class="btn btn--ghost" href="#screens">See the screens</a></div>
-    {trust(["No app for residents", "Notices live within minutes", "Portrait iPad in the lift car"])}
+    {trust(["No app for residents", "Notices live within minutes", "Portrait screen in the lift car"])}
   </div>
   <div class="hero__media">{device("weather", "LiftLine weather screen: current temperature, conditions and a seven-day forecast", eager=True)}</div>
 </div></section>
@@ -740,7 +740,7 @@ body = f'''{bc_html}
 <section class="section section--navy"><div class="wrap">
   <div class="section__head"><p class="eyebrow">How it works</p><h2>Live in four steps</h2></div>
   <div class="steps" style="--n:4">
-    <div class="step"><h3>Fit</h3><p>A portrait iPad is wall-mounted in the lift car and connected to power and the building's network.</p></div>
+    <div class="step"><h3>Fit</h3><p>A portrait screen is wall-mounted in the lift car and connected to power and the internet. We survey the connectivity and provide a suitable solution.</p></div>
     <div class="step"><h3>Pair</h3><p>The screen shows a six-character code. Type it into the console and choose the building and lift.</p></div>
     <div class="step"><h3>Choose</h3><p>Pick the weather location and bus stops on a map and search for the nearest station.</p></div>
     <div class="step"><h3>Post</h3><p>Write notices with pictures, set when they start and end, and they appear in the lifts within minutes.</p></div>
@@ -818,7 +818,7 @@ body = f'''{bc_html}
 
 <section class="section section--tight"><div class="wrap">
   <div class="grid grid--4">
-    <div class="card"><h3>Lift screens</h3><p>Portrait iPads in each lift car. Adverts appear once per rotation.</p></div>
+    <div class="card"><h3>Lift screens</h3><p>Portrait screens in each lift car. Adverts appear once per rotation.</p></div>
     <div class="card"><h3>Lobby totems</h3><p>On large portrait lobby screens, adverts play full bleed, edge to edge.</p></div>
     <div class="card"><h3>Images</h3><p>Adverts are still images. Artwork sizes are supplied for your screens.</p></div>
     <div class="card"><h3>Your control</h3><p>Nothing appears unless it has been added in your estate's console.</p></div>
@@ -912,7 +912,7 @@ body = f'''{bc_html}
 <section class="section section--paper"><div class="wrap narrow">
   <h2>LiftLine emergency intercom: the facts</h2>
   <table class="facts">
-    <tr><th scope="row">How the call travels</th><td>Two-way voice over the internet from the lift's LiftLine iPad (its microphone and speaker) to an ordinary UK phone number.</td></tr>
+    <tr><th scope="row">How the call travels</th><td>Two-way voice over the internet from the lift's LiftLine screen (its microphone and speaker) to an ordinary UK phone number.</td></tr>
     <tr><th scope="row">Who is called</th><td>A main number and an optional backup, set per estate. UK mobiles and landlines; premium-rate numbers are refused.</td></tr>
     <tr><th scope="row">Starting a call</th><td>On-screen emergency button, or the lift's alarm button via the LiftLine alarm box.</td></tr>
     <tr><th scope="row">Confirming</th><td>Tap Confirm, or hold the button for at least five seconds. Unconfirmed presses cancel automatically after 20 seconds.</td></tr>
@@ -997,7 +997,7 @@ body = f'''{bc_html}
   <div class="section__head"><p class="eyebrow">In the lift</p><h2>On the LiftLine screen, or a compact access unit</h2>
   <p class="lede">Visitors scan or type on the LiftLine screen already in the lift. For lifts without a screen, a compact LiftLine access unit with its own PIN pad and camera does the same job.</p></div>
   <div class="device-row">
-    <figure><div class="device"><img src="/assets/access/ipad.webp" width="600" height="800" loading="lazy" decoding="async" alt="LiftLine lift screen: scan a visitor QR code or enter a PIN"></div><figcaption>Scan a QR code or enter a PIN<span>Live camera picture to line the code up</span></figcaption></figure>
+    <figure><div class="device"><img src="/assets/access/lift-screen.webp" width="600" height="800" loading="lazy" decoding="async" alt="LiftLine lift screen: scan a visitor QR code or enter a PIN"></div><figcaption>Scan a QR code or enter a PIN<span>Live camera picture to line the code up</span></figcaption></figure>
     <figure><div class="device"><img src="/assets/access/pinpad.webp" width="600" height="800" loading="lazy" decoding="async" alt="LiftLine lift screen: large PIN keypad for delivery riders"></div><figcaption>Large keypad for PINs<span>Easy with gloves or full hands</span></figcaption></figure>
     <figure><div class="device"><img src="/assets/access/granted.webp" width="600" height="800" loading="lazy" decoding="async" alt="LiftLine lift screen: access granted, press floor 12"></div><figcaption>Access granted<span>Shows the floor and who the pass is from</span></figcaption></figure>
   </div>
@@ -1075,8 +1075,8 @@ body = f'''{bc_html}
     {card("refresh", "Cloud-controlled screen order", "Screen sequence and timings set centrally; no app update needed.", ("/features/console", "The console"))}
     {card("signal", "Device health", "Online status, app version, volume, microphone and camera warnings, alarm box status.", ("/features/console", "The console"))}
     {card("lock", "Remote pairing", "Screens show a code; pair them from the console without touching the screen.", ("/features/hardware", "Hardware"))}
-    {card("tablet", "Managed kiosk iPads", "Locked to LiftLine through Apple device management, portrait, always on.", ("/features/hardware", "Hardware"))}
-    {card("totem", "Lobby totems", "Native Android app for large portrait lobby screens.", ("/features/hardware", "Hardware"))}
+    {card("tablet", "Managed kiosk screens", "Centrally managed and locked to LiftLine, portrait, always on.", ("/features/hardware", "Hardware"))}
+    {card("totem", "Lobby totems", "Large portrait screens for lobbies and receptions.", ("/features/hardware", "Hardware"))}
     {card("wifi", "Offline resilience", "Last good screen kept; clean offline card; automatic recovery; offline alerts.", ("/features/hardware", "Hardware"))}
   </div>
 </div></section>
@@ -1153,7 +1153,7 @@ feature_page("alarm-button", "Lift alarm button link", "Connect the lift alarm b
     <h2>How the alarm box works</h2>
     <ol class="flow">
       <li><span class="flow__n">1</span><div><h3>Wired by your lift contractor</h3><p>The alarm box's input is connected to the contact of the lift's alarm button.</p></div></li>
-      <li><span class="flow__n">2</span><div><h3>Paired to the lift's screen</h3><p>The box links to that lift's LiftLine iPad over an encrypted Bluetooth connection, using a passkey printed on the box.</p></div></li>
+      <li><span class="flow__n">2</span><div><h3>Paired to the lift's screen</h3><p>The box links to that lift's LiftLine screen over an encrypted Bluetooth connection, using a passkey printed on the box.</p></div></li>
       <li class="is-red"><span class="flow__n">3</span><div><h3>Press to start</h3><p>A press starts the emergency flow on the screen: spoken instruction, red confirm screen and press photos.</p></div></li>
       <li class="is-red"><span class="flow__n">4</span><div><h3>Hold five seconds to call</h3><p>Holding the alarm button for five seconds confirms straight away and the call is placed.</p></div></li>
     </ol>
@@ -1171,9 +1171,9 @@ feature_page("console", "Management console", "LiftLine console: manage every es
     "One console for every estate, lift and screen", "Feature · Management console",
     "Everything about LiftLine is set in the web console at app.myliftline.com, from any computer. Changes reach the screens within minutes, without touching them.",
     console_mock([
-        ("Riverside Court · Lift A", "iPad · last seen 1 min ago · alarm box connected", '<span class="pill pill--ok">ONLINE</span>'),
-        ("Riverside Court · Lift B", "iPad · volume low", '<span class="pill pill--warn">CHECK</span>'),
-        ("Kingsway House · Lift 1", "iPad · camera blocked", '<span class="pill pill--warn">CHECK</span>'),
+        ("Riverside Court · Lift A", "Lift screen · last seen 1 min ago · alarm box connected", '<span class="pill pill--ok">ONLINE</span>'),
+        ("Riverside Court · Lift B", "Lift screen · volume low", '<span class="pill pill--warn">CHECK</span>'),
+        ("Kingsway House · Lift 1", "Lift screen · camera blocked", '<span class="pill pill--warn">CHECK</span>'),
         ("Kingsway House · Lobby", "Lobby totem · last seen 4 min ago", '<span class="pill pill--ok">ONLINE</span>'),
         ("Pair a display", "Type the code shown on the screen", '<span class="btn btn--primary btn--sm">Pair</span>'),
     ]),
@@ -1192,22 +1192,22 @@ feature_page("console", "Management console", "LiftLine console: manage every es
 </div></section>''', ["console", "multi", "pairing"])
 
 # ── Hardware
-feature_page("hardware", "Screens and hardware", "LiftLine screens and hardware: lift iPads and lobby totems",
-    "LiftLine runs on wall-mounted portrait iPads in the lift car, locked to the app through Apple device management, and on large portrait Android totems in lobbies. Remote pairing and offline resilience.",
+feature_page("hardware", "Screens and hardware", "LiftLine screens and hardware: lift screens and lobby totems",
+    "LiftLine runs on wall-mounted portrait screens in the lift car, centrally managed and locked to LiftLine, and on large portrait totems in lobbies. Remote pairing, connectivity survey and offline resilience.",
     "Screens built for a lift car and a lobby", "Feature · Screens and hardware",
-    "In the lift, a wall-mounted portrait iPad. In the lobby, a large portrait digital totem. Both show the same estate content, both pair remotely, and both recover by themselves when the connection drops.",
-    device("departures", "LiftLine departures screen on a portrait lift iPad", eager=True),
+    "In the lift, a wall-mounted portrait screen. In the lobby, a large portrait digital totem. Both show the same estate content, both pair remotely, and both recover by themselves when the connection drops.",
+    device("departures", "LiftLine departures screen on a portrait lift screen", eager=True),
     f'''<section class="section section--paper"><div class="wrap">
   <div class="grid grid--3">
-    {card("tablet", "Lift iPad", "A portrait iPad, wall-mounted in the lift car and always on. Its microphone, speaker and front camera are used by the emergency intercom.")}
-    {card("lock", "Locked to LiftLine", "Screens are supervised and locked to the LiftLine app through Apple device management, so passengers cannot leave the app or change settings.")}
-    {card("totem", "Lobby totem", "A native Android app for large portrait digital totems (for example 43 or 55 inch) in lobbies and receptions. The standard totem is not a touchscreen and has no emergency call.")}
+    {card("tablet", "Lift screen", "A portrait screen, wall-mounted in the lift car and always on. Its microphone, speaker and front camera are used by the emergency intercom.")}
+    {card("lock", "Locked to LiftLine", "Screens are centrally managed and locked to LiftLine, so passengers cannot leave it or change settings.")}
+    {card("totem", "Lobby totem", "Large portrait digital totems (for example 43 or 55 inch) in lobbies and receptions. The standard totem is not a touchscreen and has no emergency call.")}
     {card("signal", "Remote pairing", "A new screen shows a six-character code. A manager types it into the console; nothing is typed on the screen itself, which matters when it is high on a lobby wall.")}
     {card("wifi", "Offline resilience", "The last good content stays up; after three failed attempts a clean &quot;We will be back soon&quot; card appears; the screen recovers on its own.")}
     {card("shield", "Monitored", "Screens report in regularly. LiftLine is alerted when a screen stops reporting, and the console flags low volume or blocked microphone and camera.")}
   </div>
   <div class="callout"><strong>Optional extras: lift Wi-Fi, CCTV and signage</strong><p>As optional extras of the LiftLine solution we can bring Wi-Fi coverage into the lift car and communal areas, fit an in-lift CCTV camera, and supply customised lift signage such as emergency-button and camera notices. Ask us when you book a demo.</p></div>
-  <div class="grid grid--2" style="margin-top:20px">{photo_slot("Wall-mounted iPad in a real lift car")}</div>
+  <div class="grid grid--2" style="margin-top:20px">{photo_slot("Wall-mounted LiftLine screen in a real lift car")}</div>
   <div class="split" style="margin-top:36px"><div><h3 style="font-size:1.4rem">Standalone reception totem</h3><p>The lobby totem also works on its own: a freestanding portrait screen for the reception of a residential or office building, with no lift screens needed. It shows the same news, weather, transport, notices and adverts, plays the lobby\'s background music, and is managed from the same console.</p><div class="btn-row"><a class="btn btn--primary" href="/contact" data-enquiry data-topic="Lobby totem">Ask about a reception totem</a></div></div>{TOTEM_IMG}</div>
 </div></section>''', ["hardware", "install", "offline", "totem", "extras"])
 
@@ -1266,14 +1266,14 @@ body = f'''{bc_html}
 <p>Email <a href="mailto:{EMAIL}">{EMAIL}</a> or call <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a>. We answer emails within one working day. If a screen in a live building is down, say so in the subject line and we will pick it up first.</p>
 <h2>Linking a screen to your building</h2>
 <p>LiftLine needs a subscription for your building before a screen can show anything. Once you have one:</p>
-<ol><li>Install LiftLine on the iPad and open it. It shows a six-character code.</li>
+<ol><li>Switch on the LiftLine screen. It shows a six-character code.</li>
 <li>On any computer, sign in to <a href="{CONSOLE}" rel="noopener">app.myliftline.com</a>.</li>
 <li>Go to <strong>Pair a display</strong> and type in the code.</li></ol>
 <p>The screen picks up its building within a few seconds and starts showing your content. Nothing is typed at the screen itself.</p>
 <h2>If a screen goes blank or says "We will be back soon"</h2>
-<p>That card means the screen cannot reach the internet. It appears only after three failed attempts, and the screen recovers on its own as soon as the connection comes back; there is nothing to press. If it persists, check the building's Wi-Fi first, then email us with the building name and which lift it is.</p>
+<p>That card means the screen cannot reach the internet. It appears only after three failed attempts, and the screen recovers on its own as soon as the connection comes back; there is nothing to press. If it persists, check the building's internet connection first, then email us with the building name and which lift it is.</p>
 <h2>Changing what is on the screen</h2>
-<p>Everything is edited at <a href="{CONSOLE}" rel="noopener">app.myliftline.com</a>: notices, adverts, the weather location, which station and bus stops to show, how long each screen stays up, emergency call settings and background music. Changes reach a running display within a few minutes; you do not need to touch the iPad.</p>
+<p>Everything is edited at <a href="{CONSOLE}" rel="noopener">app.myliftline.com</a>: notices, adverts, the weather location, which station and bus stops to show, how long each screen stays up, emergency call settings and background music. Changes reach a running display within a few minutes; you do not need to touch the screen.</p>
 <h2>The emergency button</h2>
 <p>If your estate uses the emergency intercom, the screen's microphone, speaker and front camera must be allowed. The console warns you on the Devices page if a screen's volume is low or its microphone or camera is blocked. To test without alarming anyone, ask us to put the estate in test mode.</p>
 <h2>Privacy</h2>
@@ -1307,7 +1307,7 @@ body = f'''{bc_html}
 <h2>Your own screen (the free app)</h2>
 <ul>
 <li><strong>No account, no location permission:</strong> you type your place and the app finds it with Apple's map search. The app never reads your device's location.</li>
-<li><strong>Kept on your iPad:</strong> your places, the stations and bus stops you choose, and your screen choices are stored only on the iPad. "Remove my set-up" in Settings, or deleting the app, erases them.</li>
+<li><strong>Kept on your device:</strong> your places, the stations and bus stops you choose, and your screen choices are stored only on your device. "Remove my set-up" in Settings, or deleting the app, erases them.</li>
 <li><strong>What reaches us:</strong> to show the weather we receive an approximate location for your place, rounded to about a kilometre, and the station and bus stop codes you chose, to fetch their live departures. These are not linked to you or your device, and are kept only as a short-lived cache (about an hour for weather, a minute for departures).</li>
 <li><strong>Transport for London:</strong> while you set up, the app asks TfL's public service which stations and stops are near your place.</li>
 </ul>
@@ -1437,7 +1437,7 @@ def faq_md(keys):
 
 write("llms.txt", f"""# LiftLine
 
-> LiftLine is a connected screen for the lifts of UK residential buildings, made by Thinking Fish Ltd (London, company number 03637036). A wall-mounted portrait iPad in the lift car is three things at once: a digital information screen (news, weather, TfL line status and departures, and the building's own notices), advertising space that earns income for the building, and a two-way emergency intercom that calls a nominated phone number over the internet. It is managed from a multi-estate web console at app.myliftline.com.
+> LiftLine is a connected screen for the lifts of UK residential buildings, made by Thinking Fish Ltd (London, company number 03637036). A wall-mounted portrait screen in the lift car is three things at once: a digital information screen (news, weather, TfL line status and departures, and the building's own notices), advertising space that earns income for the building, and a two-way emergency intercom that calls a nominated phone number over the internet. It is managed from a multi-estate web console at app.myliftline.com.
 
 Audience: building owners and freeholders, managing agents, estate and building managers, and lift maintenance companies in the UK.
 
@@ -1453,9 +1453,9 @@ Audience: building owners and freeholders, managing agents, estate and building 
 
 - [Building notices]({SITE}/features/notices): categories (Important in red, Estate Manager, Building Works, Safety, Community, Other), inline pictures, start/end dates, per-lift targeting, live within about two minutes.
 - [Background music]({SITE}/features/music): a radio station per estate from a centrally managed list of UK stations, with volume, hours and days, per-screen override; stops instantly when the emergency button is pressed. Buildings normally need TheMusicLicence (PPL PRS).
-- [Lift alarm button link]({SITE}/features/alarm-button): the LiftLine alarm box connects the lift's alarm button contact to the lift's iPad over encrypted Bluetooth; press starts the emergency flow, hold 5 seconds calls; heartbeat every 5 seconds; offline alerts.
+- [Lift alarm button link]({SITE}/features/alarm-button): the LiftLine alarm box connects the lift's alarm button contact to the lift's screen over encrypted Bluetooth; press starts the emergency flow, hold 5 seconds calls; heartbeat every 5 seconds; offline alerts.
 - [Management console]({SITE}/features/console): organisations, estates, lifts and screens; tenancy so each organisation sees only its own buildings; roles (organisation admin, estate manager); notices, adverts, transport, weather, emergency and music settings; device health; audit log; remote pairing.
-- [Screens and hardware]({SITE}/features/hardware): portrait iPads locked to the app via Apple device management; native Android app for large portrait lobby totems (not touchscreen, no emergency call); pairing by on-screen code; offline card and automatic recovery.
+- [Screens and hardware]({SITE}/features/hardware): portrait lift screens, centrally managed and locked to LiftLine; large portrait lobby totems (not touchscreen, no emergency call); connectivity surveyed and provided per building; pairing by on-screen code; offline card and automatic recovery.
 - Optional extras: lift Wi-Fi, in-lift CCTV, and customised lift signage on request (for example emergency-button and camera notices).
 - Pricing: available on request.
 

@@ -180,14 +180,14 @@
     </div>
     <p class="muted">Chrome asks for the port again, so pick the same <b>USB JTAG/serial debug unit</b>. The box restarts while it is read. That is harmless.</p>
 
-    <h3>3 · Pair it with the LiftLine iPad</h3>
+    <h3>3 · Pair it with the LiftLine lift screen</h3>
     <ol class="steps">
       <li>Power the box where it will live: USB-C (5 V), the <b>7–36 V DC</b> screw terminals, or a <b>PoE</b> network cable (802.3af). The LED blinks <b>blue</b> every 2 s: it is waiting to be paired.</li>
-      <li>On the lift's iPad, open the LiftLine app's alarm-box setup and pick <b>LiftLine-XXXX</b> from the list. Press <b>Identify</b> if you need to check which box it is. That box will beep and flash.</li>
-      <li>iPadOS shows <b>Bluetooth Pairing Request</b>. Type the 6-digit <b>passkey</b> from the label and tap <b>Pair</b>.</li>
-      <li>The LED turns <b>steady green</b>: paired and connected. Press the lift's emergency button once to test. The iPad shows its confirm screen and the box's LED flashes red until the iPad confirms. Then press and hold for 5 s: the iPad should call straight away.</li>
+      <li>On the lift's lift screen, open the LiftLine app's alarm-box setup and pick <b>LiftLine-XXXX</b> from the list. Press <b>Identify</b> if you need to check which box it is. That box will beep and flash.</li>
+      <li>The lift screen shows a <b>Bluetooth pairing request</b>. Type the 6-digit <b>passkey</b> from the label and tap <b>Pair</b>.</li>
+      <li>The LED turns <b>steady green</b>: paired and connected. Press the lift's emergency button once to test. The lift screen shows its confirm screen and the box's LED flashes red until the lift screen confirms. Then press and hold for 5 s: the lift screen should call straight away.</li>
     </ol>
-    <p class="muted">A box pairs with <b>one</b> iPad only. To move it to another iPad, factory-reset the box (below), and on the old iPad use Settings › Bluetooth › LiftLine-XXXX › Forget This Device.</p>
+    <p class="muted">A box pairs with <b>one</b> lift screen only. To move it to another lift screen, factory-reset the box (below), and on the old lift screen remove LiftLine-XXXX from its Bluetooth settings.</p>
   </div>
 
   <div class="grid2" id="reference" hidden>
@@ -213,7 +213,7 @@
         <text x="220" y="166" text-anchor="middle" font-family="Manrope, sans-serif" font-size="13" fill="currentColor">emergency button (normally open)</text>
         <text x="30" y="90" text-anchor="middle" font-family="Manrope, sans-serif" font-size="11" fill="currentColor">empty</text>
       </svg>
-      <p class="lede"><b>For passengers:</b> press for help; press and hold 5 seconds to call immediately. A press opens the iPad's confirm screen (one beep). Holding for 5 s calls at once (three beeps).</p>
+      <p class="lede"><b>For passengers:</b> press for help; press and hold 5 seconds to call immediately. A press opens the lift screen's confirm screen (one beep). Holding for 5 s calls at once (three beeps).</p>
       <ul>
         <li>One wire to terminal <b>1</b> (DI1), the other to <b>GND</b> (printed DGND on the board).</li>
         <li><b>Leave COM empty.</b> COM is only for powered (5–36 V "wet") sensors. A plain button goes between DI1 and GND, as in Waveshare's dry-contact diagram.</li>
@@ -223,11 +223,11 @@
     <div class="card">
       <h2>What the light means</h2>
       <table class="leds">
-        <tr><td><span class="sw" style="background:#2E80E0"></span>Blue blink every 2 s</td><td>Not paired yet; waiting for an iPad</td></tr>
-        <tr><td><span class="sw" style="background:#F0A13A"></span>Amber blink every 2 s</td><td>Paired; waiting for its iPad to reconnect</td></tr>
-        <tr><td><span class="sw" style="background:#33B27F"></span>Steady green</td><td>Connected to its iPad. All good.</td></tr>
-        <tr><td><span class="sw" style="background:#E5484D"></span>Fast red flashing</td><td>Button pressed, waiting for the iPad to confirm (3 s red flash on an unpaired box = wiring test OK)</td></tr>
-        <tr><td><span class="sw" style="background:#C77DFF"></span>White / magenta flicker + beeps</td><td>Identify, requested from the iPad</td></tr>
+        <tr><td><span class="sw" style="background:#2E80E0"></span>Blue blink every 2 s</td><td>Not paired yet; waiting for a lift screen</td></tr>
+        <tr><td><span class="sw" style="background:#F0A13A"></span>Amber blink every 2 s</td><td>Paired; waiting for its lift screen to reconnect</td></tr>
+        <tr><td><span class="sw" style="background:#33B27F"></span>Steady green</td><td>Connected to its lift screen. All good.</td></tr>
+        <tr><td><span class="sw" style="background:#E5484D"></span>Fast red flashing</td><td>Button pressed, waiting for the lift screen to confirm (3 s red flash on an unpaired box = wiring test OK)</td></tr>
+        <tr><td><span class="sw" style="background:#C77DFF"></span>White / magenta flicker + beeps</td><td>Identify, requested from the lift screen</td></tr>
         <tr><td><span class="sw" style="background:#9B59B6"></span>Steady purple</td><td>BOOT held for 10 s: release now to factory-reset</td></tr>
         <tr><td><span class="sw" style="background:#E8D44D"></span>Yellow double blink</td><td>Internal output chip fault; the button still works. Report it.</td></tr>
       </table>
@@ -328,7 +328,7 @@
         document.getElementById('id-name').textContent = found[1];
         document.getElementById('id-passkey').textContent = found[2];
         document.getElementById('id-fw').textContent = found[3];
-        document.getElementById('id-pairing').textContent = found[5] === 'paired' ? 'Already paired to an iPad' : 'Not paired yet';
+        document.getElementById('id-pairing').textContent = found[5] === 'paired' ? 'Already paired to a lift screen' : 'Not paired yet';
         document.getElementById('id-result').hidden = false;
         status.textContent = 'Done. Write these on the label.';
       } else {

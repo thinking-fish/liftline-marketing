@@ -1,6 +1,6 @@
 # LiftLine
 
-> LiftLine is a connected screen for the lifts of UK residential buildings, made by Thinking Fish Ltd (London, company number 03637036). A wall-mounted portrait iPad in the lift car is three things at once: a digital information screen (news, weather, TfL line status and departures, and the building's own notices), advertising space that earns income for the building, and a two-way emergency intercom that calls a nominated phone number over the internet. It is managed from a multi-estate web console at app.myliftline.com.
+> LiftLine is a connected screen for the lifts of UK residential buildings, made by Thinking Fish Ltd (London, company number 03637036). A wall-mounted portrait screen in the lift car is three things at once: a digital information screen (news, weather, TfL line status and departures, and the building's own notices), advertising space that earns income for the building, and a two-way emergency intercom that calls a nominated phone number over the internet. It is managed from a multi-estate web console at app.myliftline.com.
 
 Audience: building owners and freeholders, managing agents, estate and building managers, and lift maintenance companies in the UK.
 
@@ -16,16 +16,16 @@ Audience: building owners and freeholders, managing agents, estate and building 
 
 - [Building notices](https://myliftline.com/features/notices): categories (Important in red, Estate Manager, Building Works, Safety, Community, Other), inline pictures, start/end dates, per-lift targeting, live within about two minutes.
 - [Background music](https://myliftline.com/features/music): a radio station per estate from a centrally managed list of UK stations, with volume, hours and days, per-screen override; stops instantly when the emergency button is pressed. Buildings normally need TheMusicLicence (PPL PRS).
-- [Lift alarm button link](https://myliftline.com/features/alarm-button): the LiftLine alarm box connects the lift's alarm button contact to the lift's iPad over encrypted Bluetooth; press starts the emergency flow, hold 5 seconds calls; heartbeat every 5 seconds; offline alerts.
+- [Lift alarm button link](https://myliftline.com/features/alarm-button): the LiftLine alarm box connects the lift's alarm button contact to the lift's screen over encrypted Bluetooth; press starts the emergency flow, hold 5 seconds calls; heartbeat every 5 seconds; offline alerts.
 - [Management console](https://myliftline.com/features/console): organisations, estates, lifts and screens; tenancy so each organisation sees only its own buildings; roles (organisation admin, estate manager); notices, adverts, transport, weather, emergency and music settings; device health; audit log; remote pairing.
-- [Screens and hardware](https://myliftline.com/features/hardware): portrait iPads locked to the app via Apple device management; native Android app for large portrait lobby totems (not touchscreen, no emergency call); pairing by on-screen code; offline card and automatic recovery.
+- [Screens and hardware](https://myliftline.com/features/hardware): portrait lift screens, centrally managed and locked to LiftLine; large portrait lobby totems (not touchscreen, no emergency call); connectivity surveyed and provided per building; pairing by on-screen code; offline card and automatic recovery.
 - Optional extras: lift Wi-Fi, in-lift CCTV, and customised lift signage on request (for example emergency-button and camera notices).
 - Pricing: available on request.
 
 ## Questions and answers
 
 ### What is LiftLine?
-LiftLine is a connected screen for the lifts of residential buildings, made by Thinking Fish Ltd in London. A wall-mounted iPad in the lift car shows live local information (news, weather, Tube status and departures) and the building's own notices, can carry adverts that earn income for the building, and doubles as a two-way emergency intercom that calls a nominated phone number over the internet. Everything is managed from a web console at app.myliftline.com.
+LiftLine is a connected screen for the lifts of residential buildings, made by Thinking Fish Ltd in London. A wall-mounted screen in the lift car shows live local information (news, weather, Tube status and departures) and the building's own notices, can carry adverts that earn income for the building, and doubles as a two-way emergency intercom that calls a nominated phone number over the internet. Everything is managed from a web console at app.myliftline.com.
 
 ### Our lift phone line is being switched off. What are the options?
 BT and Openreach are switching off the old analogue (copper) telephone network, so lift emergency diallers that depend on a landline need a new way to connect. The usual options are: move the existing dialler onto a digital line, fit a mobile-network (GSM or 4G) autodialler, or use an internet-based intercom such as LiftLine. If you choose a mobile autodialler, check the signal inside the lift car and the shaft first, as it is often weak or absent, especially in tall buildings. LiftLine's two-way intercom runs over the building's internet connection from the screen in the lift, and its screens and alarm boxes are checked automatically around the clock, so a fault is reported to us rather than discovered when someone is trapped.
@@ -34,7 +34,7 @@ BT and Openreach are switching off the old analogue (copper) telephone network, 
 Automated checks run around the clock. Every LiftLine screen reports in regularly; if one stops reporting for 20 minutes (screen off, app closed or no internet connection), our team is alerted automatically, and again when it comes back. A LiftLine alarm box sends a heartbeat every five seconds; if it is lost for a minute, the screen reports it and we are emailed. The console also shows each screen's last contact and warns if its volume is low or its microphone or camera is blocked, which would stop the call working properly.
 
 ### How does the LiftLine emergency intercom work?
-A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the iPad places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.
+A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the screen places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.
 
 ### How does LiftLine reduce false alarms?
 One press does not call anyone. The screen plays a spoken instruction and waits for the passenger to confirm, by tapping Confirm or holding the emergency button for at least five seconds. If nobody confirms within 20 seconds the alert cancels itself automatically and no call is made. Every press is logged with three still photos from the screen's front camera, so repeated misuse can be traced.
@@ -70,7 +70,7 @@ Adverts are full-screen images uploaded in the LiftLine console. Each advert has
 Yes. Each estate can switch on background radio, choose a station from a list of UK radio stations managed centrally by LiftLine, and set the volume, the hours and the days it plays. Individual screens can be switched on or off. The music stops the instant the emergency button is pressed and resumes a few seconds after the emergency ends. Playing radio in communal areas normally requires the building to hold TheMusicLicence from PPL PRS.
 
 ### Can LiftLine connect to the lift's existing alarm button?
-Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine iPad over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The iPad checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
+Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine screen over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The screen checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
 
 ### Can one company manage many buildings in LiftLine?
 Yes. LiftLine is multi-estate and multi-tenant: an organisation such as a managing agent holds many estates, each with its own lifts and screens, and users only see their own organisation's buildings. Users can be organisation admins or estate managers.

@@ -50,7 +50,7 @@ GUIDES = [
 <h3>Fit a mobile-network autodialler</h3>
 <p>A GSM or 4G autodialler uses a SIM card instead of a fixed line. It removes the dependency on the phone line, and many buildings have chosen this route. The weak point is signal: a lift car is a metal box inside a concrete shaft, and mobile signal there is often poor or absent, particularly in taller buildings and basements. Our separate guide on <a href="/guides/lift-gsm-autodialler-signal-problems">why lift GSM autodiallers lose signal</a> covers what to check.</p>
 <h3>Use an intercom over the building's internet connection</h3>
-<p>An internet-based intercom carries the call over the building's broadband or Wi-Fi, so it does not depend on a phone line or on mobile signal inside the car. <a href="/lift-emergency-intercom">LiftLine's emergency intercom</a> works this way: the screen in the lift becomes a two-way intercom that calls a number you choose, with a backup number if there is no answer, and sends an urgent email with photos to your team. Because it relies on the building's connection and power, it is worth checking how resilient both are in each building.</p>
+<p>An internet-based intercom carries the call over the building's broadband or Wi-Fi, so it does not depend on a phone line or on mobile signal inside the car. <a href="/lift-emergency-intercom">LiftLine's emergency intercom</a> works this way, and we survey each building's internet connectivity and provide a suitable solution: the screen in the lift becomes a two-way intercom that calls a number you choose, with a backup number if there is no answer, and sends an urgent email with photos to your team. Because it relies on the building's connection and power, it is worth checking how resilient both are in each building.</p>
 """),
 ("Step 3: decide who answers, and test it", """
 <p>Changing the technology is a good moment to revisit who actually receives the call. Options include a concierge desk, a managing agent's out-of-hours line, your lift maintenance company, or a 24-hour monitoring centre. Make sure the number is answered at all hours, that the person answering knows the building and lift from the call itself, and that there is a second number if the first is not answered.</p>
@@ -114,7 +114,7 @@ GUIDES = [
 <p>Keep a register of every SIM: the network, who pays for it, the contract end date, and the number it calls. Put the renewal dates in someone's diary, not just the contractor's.</p>
 """),
 ("What to do if the signal is not good enough", """
-<p>If testing shows weak or unreliable signal, the options include moving the antenna, trying a different network, fitting an external antenna, or using a connection that does not depend on mobile signal in the shaft at all. An intercom that runs over the building's internet connection, such as <a href="/lift-emergency-intercom">LiftLine's emergency intercom</a>, avoids the mobile-signal question entirely by using the building's broadband or Wi-Fi to the lift instead, so the practical check becomes whether the lift car has a reliable network connection.</p>
+<p>If testing shows weak or unreliable signal, the options include moving the antenna, trying a different network, fitting an external antenna, or using a connection that does not depend on mobile signal in the shaft at all. An intercom that runs over the building's internet connection, such as <a href="/lift-emergency-intercom">LiftLine's emergency intercom</a>, avoids the mobile-signal question by running over an internet connection instead; LiftLine surveys each building's connectivity and provides a suitable solution for the lift car.</p>
 """),
 ("Monitoring, not just installing", """
 <p>Whatever technology you use, ask what happens when it stops working. Does anyone get told, and how quickly? A system that reports its own faults turns a hidden risk into a maintenance task. LiftLine screens report in regularly and the LiftLine team is alerted automatically when one stops reporting; alarm boxes send a heartbeat every few seconds and are reported if lost. See <a href="/guides/how-to-test-lift-emergency-phone">how to tell if your lift's emergency phone actually works</a> for a fuller checklist.</p>
@@ -349,14 +349,14 @@ GUIDES = [
 <p>A screen in the car needs power, which in a lift usually means bringing a supply through the travelling cable or using a supply already available in the car. This is work for your lift contractor, who will know what the car can support. Agree it early, because it often decides where the screen can go.</p>
 """),
 ("Connectivity", """
-<p>Almost every useful feature of a lift screen depends on a network connection: live transport, weather, news, notices and adverts, and any emergency intercom. The usual options are the building's Wi-Fi reaching the car, a dedicated access point serving the lift, or a wired connection via the travelling cable. Test the connection with the car at the top, the bottom and in between, since signal in a shaft can vary along its length. Some providers can extend Wi-Fi into the lift car as part of the installation; LiftLine offers lift Wi-Fi as an optional extra.</p>
+<p>Almost every useful feature of a lift screen depends on a network connection: live transport, weather, news, notices and adverts, and any emergency intercom. Test the connection with the car at the top, the bottom and in between, since signal in a shaft can vary along its length. Some providers include this in the installation; LiftLine surveys each building's internet connectivity and provides a suitable solution, and offers lift Wi-Fi for residents as an optional extra.</p>
 """),
 ("Mounting and the device", """
 <ul>
 <li><strong>Orientation:</strong> portrait suits most car walls and reads well at close range.</li>
 <li><strong>Position:</strong> at a height people can read standing, clear of the car's controls and safety signage.</li>
 <li><strong>Security:</strong> a lockable mount so the device cannot be removed.</li>
-<li><strong>Locked to one app:</strong> LiftLine iPads are supervised and locked to the LiftLine app through Apple device management, so passengers cannot leave the app or change settings.</li>
+<li><strong>Locked to one app:</strong> LiftLine screens are centrally managed and locked to LiftLine, so passengers cannot leave it or change settings.</li>
 </ul>
 """),
 ("Content that looks after itself", """
@@ -384,11 +384,11 @@ GUIDES = [
 ("What do I need to install a screen in a residential lift?",
  "Power to the lift car, a reliable network connection in the car, a secure mount, content that updates itself, and a way to manage the screen remotely. Your lift contractor should be involved in power and cabling."),
 ("How do lift screens connect to the internet?",
- "Usually through the building's Wi-Fi reaching the lift car, a dedicated access point for the lift, or a wired connection. Test the connection at the top and bottom of the shaft."),
+ "It needs a reliable internet connection in the lift car, tested at the top and bottom of the shaft. LiftLine surveys the internet connectivity at each building and provides a suitable solution to run the screens."),
 ("What happens if a LiftLine screen loses its connection?",
  "It keeps the last good content, shows a clean We will be back soon card after three failed attempts, and recovers by itself when the connection returns. The LiftLine team is alerted when a screen stops reporting in."),
 ("Can passengers tamper with a LiftLine screen?",
- "LiftLine iPads are locked to the LiftLine app through Apple device management, so passengers cannot leave the app or change its settings."),
+ "LiftLine screens are centrally managed and locked to LiftLine, so passengers cannot leave it or change its settings."),
 ],
 "related": [("/features/hardware", "LiftLine screens and hardware"), ("/digital-information-screen", "Digital information screen"), ("/features/console", "The LiftLine console")],
 },

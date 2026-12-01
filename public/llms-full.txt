@@ -39,7 +39,7 @@ Notices with pictures, categories and schedules, shown in every lift or just the
 Organisations, estates, lifts and screens in one web console, with roles, device health and an audit log of emergency presses.
 
 ### Managed kiosk screens
-Wall-mounted iPads locked to LiftLine, paired remotely by code. A native Android app runs the same content on lobby totems.
+Wall-mounted screens locked to LiftLine, paired remotely by code. Large portrait totems show the same content in the lobby.
 
 ### Controlled from the cloud
 Screen order, timings, stations and settings are changed centrally and reach every screen within minutes, without an app update or a visit.
@@ -70,7 +70,7 @@ Illustration
 ## From survey to live screens
 
 ### We fit the screen
-A wall-mounted iPad goes in each lift car, with power and a network connection. Optional alarm box wired to the lift's alarm button by your lift contractor.
+A wall-mounted screen goes in each lift car, with power and an internet connection. We survey the building's connectivity and provide a suitable solution. Optional alarm box wired to the lift's alarm button by your lift contractor.
 
 ### Pair it remotely
 The screen shows a code; a manager types it into the console. Nothing is typed in the lift.
@@ -99,7 +99,7 @@ Emergency calls straight to your line, photos with every press to trace false al
 
 Q: What is LiftLine?
 
-LiftLine is a connected screen for the lifts of residential buildings, made by Thinking Fish Ltd in London. A wall-mounted iPad in the lift car shows live local information (news, weather, Tube status and departures) and the building's own notices, can carry adverts that earn income for the building, and doubles as a two-way emergency intercom that calls a nominated phone number over the internet. Everything is managed from a web console at app.myliftline.com.
+LiftLine is a connected screen for the lifts of residential buildings, made by Thinking Fish Ltd in London. A wall-mounted screen in the lift car shows live local information (news, weather, Tube status and departures) and the building's own notices, can carry adverts that earn income for the building, and doubles as a two-way emergency intercom that calls a nominated phone number over the internet. Everything is managed from a web console at app.myliftline.com.
 
 Q: Who is LiftLine for?
 
@@ -107,7 +107,7 @@ LiftLine is for UK residential building owners and freeholders, managing agents,
 
 Q: How does the LiftLine emergency intercom work?
 
-A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the iPad places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.
+A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the screen places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.
 
 Q: Our lift phone line is being switched off. What are the options?
 
@@ -127,7 +127,7 @@ Yes. Each estate can switch on background radio, choose a station from a list of
 
 Q: How is LiftLine installed?
 
-A wall-mounted iPad is fitted in the lift car with power and a network connection (usually the building's Wi-Fi). The screen is then paired remotely: it shows a short code, and a manager types that code into the console. Nothing is typed on the screen itself. The alarm box, if used, is connected to the lift's alarm button by your lift contractor.
+A wall-mounted screen is fitted in the lift car with power and an internet connection. We survey the internet connectivity at each building and provide a suitable solution to run the technology. The screen is then paired remotely: it shows a short code, and a manager types that code into the console. Nothing is typed on the screen itself. The alarm box, if used, is connected to the lift's alarm button by your lift contractor.
 
 Q: Can LiftLine provide Wi-Fi or CCTV in the lift?
 
@@ -192,7 +192,7 @@ Coverage: News, weather and notices work anywhere in the UK. Live transport uses
 ## Live in four steps
 
 ### Fit
-A portrait iPad is wall-mounted in the lift car and connected to power and the building's network.
+A portrait screen is wall-mounted in the lift car and connected to power and the internet. We survey the connectivity and provide a suitable solution.
 
 ### Pair
 The screen shows a six-character code. Type it into the console and choose the building and lift.
@@ -227,11 +227,11 @@ The screen keeps the last good content and, after three failed attempts in a row
 
 Q: How do you pair a LiftLine screen to a building?
 
-Open LiftLine on the iPad and it shows a six-character code. Sign in to app.myliftline.com, choose Pair a display, type the code and pick the building and lift. The screen picks up its building within seconds and starts showing that estate's content.
+Switch on the screen and LiftLine shows a six-character code. Sign in to app.myliftline.com, choose Pair a display, type the code and pick the building and lift. The screen picks up its building within seconds and starts showing that estate's content.
 
 Q: Does LiftLine work on lobby screens as well as in lifts?
 
-Yes. LiftLine has a native Android app for large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car.
+Yes. LiftLine runs on large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car.
 
 ---
 
@@ -298,7 +298,7 @@ LiftLine sells the advert slots on your lift screens and shares the revenue with
 The building sells the advertising space directly, for example to local businesses it already knows, and keeps all of the revenue. You upload and schedule the adverts in the console.
 
 ### Lift screens
-Portrait iPads in each lift car. Adverts appear once per rotation.
+Portrait screens in each lift car. Adverts appear once per rotation.
 
 ### Lobby totems
 On large portrait lobby screens, adverts play full bleed, edge to edge.
@@ -329,7 +329,7 @@ Yes. Each notice and advert can be shown in every lift on the estate or targeted
 
 Q: Does LiftLine work on lobby screens as well as in lifts?
 
-Yes. LiftLine has a native Android app for large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car.
+Yes. LiftLine runs on large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car.
 
 Q: How much does LiftLine cost?
 
@@ -417,7 +417,7 @@ If the passenger taps Cancel, or nobody confirms within 20 seconds, the alert st
 
 ## LiftLine emergency intercom: the facts
 
-How the call travels: Two-way voice over the internet from the lift's LiftLine iPad (its microphone and speaker) to an ordinary UK phone number.
+How the call travels: Two-way voice over the internet from the lift's LiftLine screen (its microphone and speaker) to an ordinary UK phone number.
 
 Who is called: A main number and an optional backup, set per estate. UK mobiles and landlines; premium-rate numbers are refused.
 
@@ -457,7 +457,7 @@ BT and Openreach are switching off the old analogue (copper) telephone network, 
 
 Q: How does the LiftLine emergency intercom work?
 
-A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the iPad places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.
+A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the screen places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.
 
 Q: How do you know the LiftLine emergency intercom is working?
 
@@ -493,7 +493,7 @@ Yes. We can provide customised lift signage on request, for example notices expl
 
 Q: Can LiftLine connect to the lift's existing alarm button?
 
-Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine iPad over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The iPad checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
+Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine screen over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The screen checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
 
 Q: Can we test the LiftLine emergency call without alarming anyone?
 
@@ -686,7 +686,7 @@ The alarm box's input is connected to the contact of the lift's alarm button.
 - 2
 
 ### Paired to the lift's screen
-The box links to that lift's LiftLine iPad over an encrypted Bluetooth connection, using a passkey printed on the box.
+The box links to that lift's LiftLine screen over an encrypted Bluetooth connection, using a passkey printed on the box.
 
 - 3
 
@@ -711,11 +711,11 @@ Where an alarm box is fitted, an estate can hide the on-screen button. If the bo
 
 Q: Can LiftLine connect to the lift's existing alarm button?
 
-Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine iPad over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The iPad checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
+Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine screen over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The screen checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
 
 Q: How does the LiftLine emergency intercom work?
 
-A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the iPad places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.
+A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the screen places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.
 
 Q: What happens to the emergency call if the internet is down?
 
@@ -767,23 +767,23 @@ Yes. LiftLine is multi-estate and multi-tenant: an organisation such as a managi
 
 Q: How do you pair a LiftLine screen to a building?
 
-Open LiftLine on the iPad and it shows a six-character code. Sign in to app.myliftline.com, choose Pair a display, type the code and pick the building and lift. The screen picks up its building within seconds and starts showing that estate's content.
+Switch on the screen and LiftLine shows a six-character code. Sign in to app.myliftline.com, choose Pair a display, type the code and pick the building and lift. The screen picks up its building within seconds and starts showing that estate's content.
 
 ---
 
 URL: https://myliftline.com/features/hardware
 
 # Screens built for a lift car and a lobby
-In the lift, a wall-mounted portrait iPad. In the lobby, a large portrait digital totem. Both show the same estate content, both pair remotely, and both recover by themselves when the connection drops.
+In the lift, a wall-mounted portrait screen. In the lobby, a large portrait digital totem. Both show the same estate content, both pair remotely, and both recover by themselves when the connection drops.
 
-### Lift iPad
-A portrait iPad, wall-mounted in the lift car and always on. Its microphone, speaker and front camera are used by the emergency intercom.
+### Lift screen
+A portrait screen, wall-mounted in the lift car and always on. Its microphone, speaker and front camera are used by the emergency intercom.
 
 ### Locked to LiftLine
-Screens are supervised and locked to the LiftLine app through Apple device management, so passengers cannot leave the app or change settings.
+Screens are centrally managed and locked to LiftLine, so passengers cannot leave it or change settings.
 
 ### Lobby totem
-A native Android app for large portrait digital totems (for example 43 or 55 inch) in lobbies and receptions. The standard totem is not a touchscreen and has no emergency call.
+Large portrait digital totems (for example 43 or 55 inch) in lobbies and receptions. The standard totem is not a touchscreen and has no emergency call.
 
 ### Remote pairing
 A new screen shows a six-character code. A manager types it into the console; nothing is typed on the screen itself, which matters when it is high on a lobby wall.
@@ -804,11 +804,11 @@ The lobby totem also works on its own: a freestanding portrait screen for the re
 
 Q: What hardware does LiftLine use?
 
-In the lift car, LiftLine runs on a wall-mounted iPad in portrait orientation, locked to the LiftLine app through Apple device management so passengers cannot leave the app. For lobbies and receptions there is a native Android app for large portrait digital totems, showing the same content. The optional alarm box links the lift's alarm button to the iPad.
+In the lift car, LiftLine runs on a wall-mounted portrait screen, centrally managed and locked to LiftLine so passengers cannot leave it or change its settings. For lobbies and receptions there is a large portrait digital totem showing the same content. The optional alarm box links the lift's alarm button to the lift screen.
 
 Q: How is LiftLine installed?
 
-A wall-mounted iPad is fitted in the lift car with power and a network connection (usually the building's Wi-Fi). The screen is then paired remotely: it shows a short code, and a manager types that code into the console. Nothing is typed on the screen itself. The alarm box, if used, is connected to the lift's alarm button by your lift contractor.
+A wall-mounted screen is fitted in the lift car with power and an internet connection. We survey the internet connectivity at each building and provide a suitable solution to run the technology. The screen is then paired remotely: it shows a short code, and a manager types that code into the console. Nothing is typed on the screen itself. The alarm box, if used, is connected to the lift's alarm button by your lift contractor.
 
 Q: What happens if the screen loses its internet connection?
 
@@ -816,7 +816,7 @@ The screen keeps the last good content and, after three failed attempts in a row
 
 Q: Does LiftLine work on lobby screens as well as in lifts?
 
-Yes. LiftLine has a native Android app for large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car.
+Yes. LiftLine runs on large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car.
 
 Q: Can LiftLine provide Wi-Fi or CCTV in the lift?
 
@@ -834,7 +834,7 @@ Straight answers about LiftLine's information screens, advertising, emergency in
 
 Q: What is LiftLine?
 
-LiftLine is a connected screen for the lifts of residential buildings, made by Thinking Fish Ltd in London. A wall-mounted iPad in the lift car shows live local information (news, weather, Tube status and departures) and the building's own notices, can carry adverts that earn income for the building, and doubles as a two-way emergency intercom that calls a nominated phone number over the internet. Everything is managed from a web console at app.myliftline.com.
+LiftLine is a connected screen for the lifts of residential buildings, made by Thinking Fish Ltd in London. A wall-mounted screen in the lift car shows live local information (news, weather, Tube status and departures) and the building's own notices, can carry adverts that earn income for the building, and doubles as a two-way emergency intercom that calls a nominated phone number over the internet. Everything is managed from a web console at app.myliftline.com.
 
 Q: Who is LiftLine for?
 
@@ -846,15 +846,15 @@ Pricing available on request. It depends on the number of lifts and which featur
 
 Q: How is LiftLine installed?
 
-A wall-mounted iPad is fitted in the lift car with power and a network connection (usually the building's Wi-Fi). The screen is then paired remotely: it shows a short code, and a manager types that code into the console. Nothing is typed on the screen itself. The alarm box, if used, is connected to the lift's alarm button by your lift contractor.
+A wall-mounted screen is fitted in the lift car with power and an internet connection. We survey the internet connectivity at each building and provide a suitable solution to run the technology. The screen is then paired remotely: it shows a short code, and a manager types that code into the console. Nothing is typed on the screen itself. The alarm box, if used, is connected to the lift's alarm button by your lift contractor.
 
 Q: What hardware does LiftLine use?
 
-In the lift car, LiftLine runs on a wall-mounted iPad in portrait orientation, locked to the LiftLine app through Apple device management so passengers cannot leave the app. For lobbies and receptions there is a native Android app for large portrait digital totems, showing the same content. The optional alarm box links the lift's alarm button to the iPad.
+In the lift car, LiftLine runs on a wall-mounted portrait screen, centrally managed and locked to LiftLine so passengers cannot leave it or change its settings. For lobbies and receptions there is a large portrait digital totem showing the same content. The optional alarm box links the lift's alarm button to the lift screen.
 
 Q: Does LiftLine work on lobby screens as well as in lifts?
 
-Yes. LiftLine has a native Android app for large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car.
+Yes. LiftLine runs on large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car.
 
 Q: Can LiftLine provide Wi-Fi or CCTV in the lift?
 
@@ -868,7 +868,7 @@ BT and Openreach are switching off the old analogue (copper) telephone network, 
 
 Q: How does the LiftLine emergency intercom work?
 
-A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the iPad places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.
+A passenger presses the red emergency button on the LiftLine screen, or the lift's own alarm button if a LiftLine alarm box is fitted. The screen plays a short spoken instruction and asks them to confirm, either by tapping Confirm or by pressing and holding the button for at least five seconds. Once confirmed, the screen places a two-way voice call over the internet to the phone number you nominated (with a backup number if nobody answers) and sends an urgent email to your alert list.
 
 Q: How do you know the LiftLine emergency intercom is working?
 
@@ -904,7 +904,7 @@ Yes. We can provide customised lift signage on request, for example notices expl
 
 Q: Can LiftLine connect to the lift's existing alarm button?
 
-Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine iPad over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The iPad checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
+Yes, with the LiftLine alarm box. Your lift contractor connects the box to the alarm button's contact, and the box links to the lift's LiftLine screen over an encrypted Bluetooth connection. A press of the alarm button starts the same emergency flow as the on-screen button; holding it for five seconds calls straight away. The screen checks the box's heartbeat every few seconds and LiftLine is alerted if a box goes offline.
 
 Q: Can we test the LiftLine emergency call without alarming anyone?
 
@@ -968,7 +968,7 @@ Yes. LiftLine is multi-estate and multi-tenant: an organisation such as a managi
 
 Q: How do you pair a LiftLine screen to a building?
 
-Open LiftLine on the iPad and it shows a six-character code. Sign in to app.myliftline.com, choose Pair a display, type the code and pick the building and lift. The screen picks up its building within seconds and starts showing that estate's content.
+Switch on the screen and LiftLine shows a six-character code. Sign in to app.myliftline.com, choose Pair a display, type the code and pick the building and lift. The screen picks up its building within seconds and starts showing that estate's content.
 
 ---
 
@@ -976,7 +976,7 @@ URL: https://myliftline.com/guides/lift-emergency-phone-line-analogue-switch-off
 
 # What to do about your lift emergency phone line when the analogue line is switched off
 
-By LiftLine · Updated 29 November 2026 · 5 min read
+By LiftLine · Updated 29 November 2026 · 6 min read
 
 Short answer
 If your lift's emergency phone or autodialler runs over a traditional copper phone line, it needs a new way to connect before that line is withdrawn. The three usual routes are: move the existing equipment onto a digital line with a suitable adaptor, fit a mobile-network (GSM or 4G) autodialler, or use an intercom that runs over the building's internet connection. Whichever you choose, test it from inside the lift car and make sure someone is told when it stops working.
@@ -1023,7 +1023,7 @@ A GSM or 4G autodialler uses a SIM card instead of a fixed line. It removes the 
 
 ### Use an intercom over the building's internet connection
 
-An internet-based intercom carries the call over the building's broadband or Wi-Fi, so it does not depend on a phone line or on mobile signal inside the car. LiftLine's emergency intercom works this way: the screen in the lift becomes a two-way intercom that calls a number you choose, with a backup number if there is no answer, and sends an urgent email with photos to your team. Because it relies on the building's connection and power, it is worth checking how resilient both are in each building.
+An internet-based intercom carries the call over the building's broadband or Wi-Fi, so it does not depend on a phone line or on mobile signal inside the car. LiftLine's emergency intercom works this way, and we survey each building's internet connectivity and provide a suitable solution: the screen in the lift becomes a two-way intercom that calls a number you choose, with a backup number if there is no answer, and sends an urgent email with photos to your team. Because it relies on the building's connection and power, it is worth checking how resilient both are in each building.
 
 ## Step 3: decide who answers, and test it
 
@@ -1118,7 +1118,7 @@ Keep a register of every SIM: the network, who pays for it, the contract end dat
 
 ## What to do if the signal is not good enough
 
-If testing shows weak or unreliable signal, the options include moving the antenna, trying a different network, fitting an external antenna, or using a connection that does not depend on mobile signal in the shaft at all. An intercom that runs over the building's internet connection, such as LiftLine's emergency intercom, avoids the mobile-signal question entirely by using the building's broadband or Wi-Fi to the lift instead, so the practical check becomes whether the lift car has a reliable network connection.
+If testing shows weak or unreliable signal, the options include moving the antenna, trying a different network, fitting an external antenna, or using a connection that does not depend on mobile signal in the shaft at all. An intercom that runs over the building's internet connection, such as LiftLine's emergency intercom, avoids the mobile-signal question by running over an internet connection instead; LiftLine surveys each building's connectivity and provides a suitable solution for the lift car.
 
 ## Monitoring, not just installing
 
@@ -1460,7 +1460,7 @@ A screen in the car needs power, which in a lift usually means bringing a supply
 
 ## Connectivity
 
-Almost every useful feature of a lift screen depends on a network connection: live transport, weather, news, notices and adverts, and any emergency intercom. The usual options are the building's Wi-Fi reaching the car, a dedicated access point serving the lift, or a wired connection via the travelling cable. Test the connection with the car at the top, the bottom and in between, since signal in a shaft can vary along its length. Some providers can extend Wi-Fi into the lift car as part of the installation; LiftLine offers lift Wi-Fi as an optional extra.
+Almost every useful feature of a lift screen depends on a network connection: live transport, weather, news, notices and adverts, and any emergency intercom. Test the connection with the car at the top, the bottom and in between, since signal in a shaft can vary along its length. Some providers include this in the installation; LiftLine surveys each building's internet connectivity and provides a suitable solution, and offers lift Wi-Fi for residents as an optional extra.
 
 ## Mounting and the device
 
@@ -1470,7 +1470,7 @@ Almost every useful feature of a lift screen depends on a network connection: li
 
 - Security: a lockable mount so the device cannot be removed.
 
-- Locked to one app: LiftLine iPads are supervised and locked to the LiftLine app through Apple device management, so passengers cannot leave the app or change settings.
+- Locked to one app: LiftLine screens are centrally managed and locked to LiftLine, so passengers cannot leave it or change settings.
 
 ## Content that looks after itself
 
@@ -1506,7 +1506,7 @@ Power to the lift car, a reliable network connection in the car, a secure mount,
 
 Q: How do lift screens connect to the internet?
 
-Usually through the building's Wi-Fi reaching the lift car, a dedicated access point for the lift, or a wired connection. Test the connection at the top and bottom of the shaft.
+It needs a reliable internet connection in the lift car, tested at the top and bottom of the shaft. LiftLine surveys the internet connectivity at each building and provides a suitable solution to run the screens.
 
 Q: What happens if a LiftLine screen loses its connection?
 
@@ -1514,7 +1514,7 @@ It keeps the last good content, shows a clean We will be back soon card after th
 
 Q: Can passengers tamper with a LiftLine screen?
 
-LiftLine iPads are locked to the LiftLine app through Apple device management, so passengers cannot leave the app or change its settings.
+LiftLine screens are centrally managed and locked to LiftLine, so passengers cannot leave it or change its settings.
 
 ## Related
 - LiftLine screens and hardware
