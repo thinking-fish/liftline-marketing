@@ -3,7 +3,7 @@
 Account: Liftline 196-952-0970 (lobelandrew@gmail.com). Tag AW-18607983646, conversion "Submit lead form" (contact/demo form, consent-gated, live on myliftline.com 2 Dec 2026).
 Auto-setup Performance Max "Campaign #1" (£30.95/day) PAUSED 2 Dec 02:15, £0 spent; to be removed.
 
-All three: Search network only (no Display, no Search Partners), UK, English, presence-only location targeting, Maximise clicks with max CPC cap £3.00 for the first 2 weeks (switch to Maximise conversions once 15+ conversions), Mon-Fri 07:00-19:00 + Sat 09:00-13:00, sitelinks: Emergency intercom / Information screens / Lift advertising / Visitor access / Book a demo; call asset 020 7100 2222; callouts: UK support, Centrally managed, Works after the BT switch-off, No upfront hardware cost (only if true: CHECK with Andrew).
+All three: Search network only (no Display, no Search Partners), UK, English, presence-only location targeting, Maximise clicks with max CPC cap £3.00 for the first 2 weeks (switch to Maximise conversions once 15+ conversions), 24/7 (Andrew 2 Dec), sitelinks: Emergency intercom / Information screens / Lift advertising / Visitor access / Book a demo; call asset 020 7100 2222; callouts: UK support, Centrally managed, Works after the BT switch-off  (NOT 'no upfront hardware cost': untrue, Andrew 2 Dec).
 
 ## 1. Emergency intercom (£4/day) -> /lift-emergency-intercom
 Keywords (phrase/exact):
