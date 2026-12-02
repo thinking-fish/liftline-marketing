@@ -38,9 +38,9 @@ TESTIMONIAL = None  # e.g. {"quote": "...", "name": "...", "role": "...", "org":
 # still works. Fill these from Google Ads > Goals > Conversions > (action) >
 # Tag setup > "Use Google tag": the ID is "AW-123456789" and each send_to
 # is "AW-123456789/AbCdEfGhIjK" (one conversion action per kind, or reuse one).
-GOOGLE_ADS_ID = ""
+GOOGLE_ADS_ID = "AW-18607983646"   # LiftLine Ads account 196-952-0970 (2 Dec 2026)
 GOOGLE_ADS_CONVERSIONS = {
-    "form": "",   # contact / demo form sent successfully
+    "form": "AW-18607983646/431fCKrLsMMdEJ6Y_ahF",   # "Submit lead form" (Website conversion action)
     "phone": "",  # click on a tel: link
     "email": "",  # click on a mailto: link
 }
