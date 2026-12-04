@@ -40,9 +40,9 @@ TESTIMONIAL = None  # e.g. {"quote": "...", "name": "...", "role": "...", "org":
 # is "AW-123456789/AbCdEfGhIjK" (one conversion action per kind, or reuse one).
 GOOGLE_ADS_ID = "AW-18607983646"   # LiftLine Ads account 196-952-0970 (2 Dec 2026)
 GOOGLE_ADS_CONVERSIONS = {
-    "form": "AW-18607983646/431fCKrLsMMdEJ6Y_ahF",   # "Submit lead form" (Website conversion action)
-    "phone": "",  # click on a tel: link
-    "email": "",  # click on a mailto: link
+    "form": "AW-18607983646/431fCKrLsMMdEJ6Y_ahF",   # "Demo request (form)" (renamed from "Submit lead form" 4 Dec 2026)
+    "phone": "AW-18607983646/yUJtCKWpksUdEJ6Y_ahF",  # "Phone number click (website)": click on a tel: link (4 Dec 2026)
+    "email": "AW-18607983646/LKsACKipksUdEJ6Y_ahF",  # "Email click (website)": click on a mailto: link (4 Dec 2026)
 }
 # False (default, UK ICO-friendly "basic" consent mode): gtag.js is loaded only
 # AFTER the visitor accepts. True ("advanced" mode): loaded on every page with
