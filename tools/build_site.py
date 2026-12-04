@@ -47,6 +47,11 @@ GOOGLE_ADS_CONVERSIONS = {
 # False (default, UK ICO-friendly "basic" consent mode): gtag.js is loaded only
 # AFTER the visitor accepts. True ("advanced" mode): loaded on every page with
 # all consent denied, sending cookieless pings until they accept.
+# Google forwarding number (website call tracking, Andrew 4 Dec 2026): for visitors
+# who came from an ad AND accepted cookies, gtag hands us a forwarding number and
+# llSwapPhone() puts it in place of PHONE_DISPLAY in the text and in every tel: link.
+# Without consent gtag never loads, so everyone else sees the real number.
+GOOGLE_ADS_CALL = {"to": "AW-18607983646/VZa2CIvQj8UdEJ6Y_ahF", "number": "020 7100 2222"}  # "Calls from website" (60 s+, One)
 GOOGLE_TAG_BEFORE_CONSENT = False
 CONSENT_DAYS = 182  # remember the choice for about 6 months
 # IndexNow (Bing, and search engines that share it): key file served at /<key>.txt
@@ -292,7 +297,7 @@ def enquiry_form(id_prefix, topic=""):
 <div class="form__ok" data-ok hidden role="status">{icon("check")}<h3>Thank you, your enquiry has arrived.</h3><p>We will be in touch shortly to arrange a demo.</p></div>'''
 
 
-ADS_CFG = json.dumps({"id": GOOGLE_ADS_ID, "conv": GOOGLE_ADS_CONVERSIONS, "early": GOOGLE_TAG_BEFORE_CONSENT, "days": CONSENT_DAYS})
+ADS_CFG = json.dumps({"id": GOOGLE_ADS_ID, "conv": GOOGLE_ADS_CONVERSIONS, "call": GOOGLE_ADS_CALL, "early": GOOGLE_TAG_BEFORE_CONSENT, "days": CONSENT_DAYS})
 
 # Runs in <head> BEFORE any tag: Consent Mode v2 defaults to everything denied,
 # then re-applies a stored choice so a returning visitor who accepted is
@@ -308,7 +313,14 @@ CONSENT_HEAD = '<script>' + (
     "if(c==='granted'){gtag('consent','update',{ad_storage:'granted',ad_user_data:'granted',ad_personalization:'granted',analytics_storage:'granted'});gtag('set','ads_data_redaction',false);}"
     "window.llLoadGtag=function(){var A=window.LL_ADS;if(!A.id||window.llGtagLoaded)return;window.llGtagLoaded=1;"
     "var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id='+encodeURIComponent(A.id);"
-    "document.head.appendChild(s);gtag('js',new Date());gtag('config',A.id);};"
+    "document.head.appendChild(s);gtag('js',new Date());gtag('config',A.id);"
+    "if(A.call&&A.call.to)gtag('config',A.call.to,{phone_conversion_number:A.call.number,phone_conversion_callback:function(f,m){llSwapPhone(f,m);}});};"
+    # Swap the shown number and tel: links for the Google forwarding number (runs once the DOM is ready).
+    "window.llSwapPhone=function(f,m){var A=window.LL_ADS,from=A.call.number;if(!f)return;var tel='tel:'+String(m||f).replace(/[^0-9+]/g,'');"
+    "var go=function(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n,l=[];while(n=w.nextNode())if(n.nodeValue.indexOf(from)>-1)l.push(n);"
+    "l.forEach(function(n){n.nodeValue=n.nodeValue.split(from).join(f);});"
+    "document.querySelectorAll('a[href^=\"tel:\"]').forEach(function(a){a.setAttribute('href',tel);});window.LL_GFN=f;};"
+    "if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();};"
     "if(LL_ADS.id&&(c==='granted'||LL_ADS.early))llLoadGtag();})();"
 ) + '</script>'
 
