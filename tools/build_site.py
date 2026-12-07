@@ -675,10 +675,10 @@ READER_HOME = f'''<section class="section section--paper" id="lift-reader"><div 
 APP_HOME = f'''<section class="section" id="resident-app"><div class="wrap">
   <div class="split split--rev">
     <div>
-      <p class="eyebrow">The resident app</p>
+      <p class="eyebrow">The LiftLine resident app</p>
       <h2>A resident app for your estate, as LiftLine or in your own brand</h2>
       <p>Residents join by scanning a QR code held by the concierge, and the estate approves each one. Once approved, they create guest QR passes and delivery PINs, send them by iMessage, WhatsApp or email, and guests can add them to Apple Wallet or Google Wallet.</p>
-      <div class="btn-row"><a class="btn btn--primary" href="/resident-app">The resident app</a><a class="btn btn--ghost" href="/contact" data-enquiry data-topic="Resident app">Ask about it</a></div>
+      <div class="btn-row"><a class="btn btn--primary" href="/resident-app">The LiftLine resident app</a><a class="btn btn--ghost" href="/contact" data-enquiry data-topic="Resident app">Ask about it</a></div>
     </div>
     <div class="phones phones--pair">{app_shot("home", "Avantgarde Place app home screen: lift access with guest and delivery codes, resident ID, concierge and emergency information")}{app_shot("guest-pass", "Avantgarde Place app: a guest code with QR code, Add to Apple Wallet and Send to your guest")}</div>
   </div>
@@ -1055,7 +1055,7 @@ body = f'''{bc_html}
 </div></section>
 
 <section class="section"><div class="wrap">
-  <div class="section__head"><p class="eyebrow">The resident app</p><h2>Visitor passes in a few taps</h2>
+  <div class="section__head"><p class="eyebrow">The LiftLine resident app</p><h2>Visitor passes in a few taps</h2>
   <p class="lede">Residents control who can reach their floor and when. They send passes by iMessage, WhatsApp, email or any messaging app, guests can add them to Apple Wallet or Google Wallet, and every pass can be cancelled at once from the app.</p></div>
   <div class="phones">{phone_shot("create", "Resident app: creating a single-use visitor pass for Floor 12, valid today 14:00 to 18:00")}{phone_shot("pass", "Resident app: a visitor pass showing a QR code and a six-digit PIN")}{phone_shot("delivery", "Resident app: a 30-minute delivery PIN for a food delivery rider")}</div>
   <div class="split" style="margin-top:56px">
@@ -1230,7 +1230,7 @@ faq_html, faq_ld = faq_block(["app_what", "app_enrol", "app_share", "app_brand",
 body = f"""{bc_html}
 <section class="hero hero--pillar"><div class="wrap hero__grid">
   <div>
-    <p class="eyebrow">The resident app</p>
+    <p class="eyebrow">The LiftLine resident app</p>
     <h1>A resident app for your estate, as LiftLine or in your own brand</h1>
     <p class="hero__sub">The resident app is how lift access works day to day. The estate decides who joins. Approved residents create guest QR passes and delivery PINs for their own floor, send them by iMessage, WhatsApp or email, and their guests can keep them in Apple Wallet or Google Wallet.</p>
     <div class="btn-row"><a class="btn btn--primary" href="/contact" data-enquiry data-topic="Resident app">Ask about the resident app</a><a class="btn btn--ghost" href="#example">See an example</a></div>
