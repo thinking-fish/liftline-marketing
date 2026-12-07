@@ -1,6 +1,6 @@
 # LiftLine: full text
 
-Plain-text copy of the main pages and guides on https://myliftline.com, for AI assistants and answer engines. Updated 2026-11-29.
+Plain-text copy of the main pages and guides on https://myliftline.com, for AI assistants and answer engines. Updated 2026-12-07.
 
 
 ---
@@ -52,6 +52,22 @@ Add Wi-Fi coverage in the lift car and communal areas, and an in-lift CCTV camer
 Residents create a QR code or PIN in the LiftLine app, single use or multi-use, for the times they choose. The visitor scans it or types it in the lift, and the lift takes them to that resident’s floor. Short-term delivery PINs mean Uber Eats and Deliveroo riders no longer get stuck in the lobby.
 
 Illustration
+
+## Just want access control in the lift? Fit the Lift Reader
+
+A compact QR code and PIN reader for the lift car, for estates that want visitor access without a full information screen. Guests scan the QR code from their pass, or type a 6-digit PIN, and the lift enables the floor that pass allows.
+
+- Small and neat: 76 x 143 mm, with a 2.8-inch touch screen, a live camera picture and a status light.
+
+- One cable, hidden: it is powered and connected by a single network cable that comes straight out of the wall behind it.
+
+- Same passes: works with the resident app’s guest passes and delivery PINs, with every use logged.
+
+## A resident app for your estate, as LiftLine or in your own brand
+
+Residents join by scanning a QR code held by the concierge, and the estate approves each one. Once approved, they create guest QR passes and delivery PINs, send them by iMessage, WhatsApp or email, and guests can add them to Apple Wallet or Google Wallet.
+
+Shown: Avantgarde Place, a custom-branded estate app. Demo account.
 
 ## A standalone totem screen for your reception
 
@@ -520,7 +536,15 @@ LiftLine checks the pass and enables that one floor for the trip. A single-use p
 
 ## Visitor passes in a few taps
 
-Residents control who can reach their floor and when. Every pass can be cancelled at once from the app.
+Residents control who can reach their floor and when. They send passes by iMessage, WhatsApp, email or any messaging app, guests can add them to Apple Wallet or Google Wallet, and every pass can be cancelled at once from the app.
+
+### As LiftLine, or as your estate’s own app
+
+The resident app is available as LiftLine, or custom-branded for your development. Either way, the estate decides who joins: residents scan a joining QR code held by the concierge, and the estate team approves each one.
+
+Avantgarde Place in Shoreditch is a good example: its residents’ app carries the estate’s own name and look, and alongside guest passes and delivery PINs it has the concierge chat, building information, a resident ID and local departures.
+
+Right: Avantgarde Place, a custom-branded estate app. Demo account.
 
 ## Short-term PINs for delivery riders
 
@@ -534,9 +558,13 @@ Riders from Uber Eats, Deliveroo, Just Eat and couriers often cannot get past th
 
 Illustration
 
-## On the LiftLine screen, or a compact access unit
+## On the LiftLine screen, or the Lift Reader
 
-Visitors scan or type on the LiftLine screen already in the lift. For lifts without a screen, a compact LiftLine access unit with its own PIN pad and camera does the same job.
+Visitors scan or type on the LiftLine screen already in the lift. For lifts that only need access control, the compact LiftLine Lift Reader, with its own touch screen and camera, does the same job.
+
+### The LiftLine Lift Reader
+
+A compact QR and PIN reader, 76 x 143 mm, with a 2.8-inch touch screen, a live camera picture and a status light. One hidden network cable powers and connects it, and it fits a standard UK single back box. It reads the same guest passes and delivery PINs as the LiftLine screen.
 
 ## Built for managed residential buildings
 
@@ -578,7 +606,249 @@ Residents can cancel a pass at any time in the app, and it stops working at once
 
 Q: Do I need a LiftLine screen in the lift to use visitor access?
 
-No. Visitor access works on the LiftLine screen, or on a compact LiftLine access unit with its own PIN pad and camera for lifts without a screen.
+No. Visitor access works on the LiftLine screen, or on the LiftLine Lift Reader: a compact wall-mounted reader with a 2.8-inch touch screen and a camera, for lifts that only need access control.
+
+Q: How does the estate control who joins the resident app?
+
+Residents join by scanning the estate's joining QR code, which is normally held by the concierge, so only people who are actually in the building can ask to join. The estate team then approves each resident and sets their floor, and can remove a resident at any time, for example when they move out.
+
+Q: How do guests receive a pass from the resident app?
+
+The resident taps Send and picks iMessage, WhatsApp, email or any other messaging app on their phone. The guest gets a link to the pass with its QR code, valid only for the times the resident chose, and can add it to Apple Wallet or Google Wallet. Delivery PINs are pasted into the note on the delivery app.
+
+---
+
+URL: https://myliftline.com/lift-qr-reader
+
+# A QR code and PIN reader for the lift, and nothing else
+
+The LiftLine Lift Reader is a compact access reader for the lift car. A guest scans the QR code from their pass, or types a 6-digit PIN, and the lift enables the floor that pass allows. It is the choice for estates that want access control in the lift without the full LiftLine screen.
+
+## Scan, see the floor, press the button
+
+### 1. A resident sends a pass
+In the resident app, a resident creates a guest QR pass or a delivery PIN for their floor and sends it by iMessage, WhatsApp, email or any messaging app.
+
+### 2. The guest scans or types
+In the lift, the guest holds the QR code up to the reader. The live camera picture on the screen helps them line it up. Delivery riders tap PIN and type their 6 digits.
+
+### 3. That floor is enabled
+The reader checks the pass, the screen turns green with the floor number, and the lift lets the guest select that floor. A refused or expired pass is shown in red.
+
+## The alternative to the full LiftLine screen
+
+The LiftLine screen is a large wall-mounted display that does several jobs at once: live information and notices, advertising income, the two-way emergency intercom, and visitor access. Some estates only want one of those: control over who reaches each floor.
+
+For them, the Lift Reader does that one job, in a fraction of the space. It reads exactly the same passes and PINs, reports to the same console, and can sit alongside LiftLine screens in other lifts on the same estate.
+
+- Choose the Lift Reader when you want guest passes and delivery PINs in the lift, and nothing else.
+
+- Choose the LiftLine screen when you also want information, notices, adverts and the emergency intercom. The Lift Reader does not provide those.
+
+## Designed for the lift car
+
+### Live camera picture
+Guests see themselves line up the QR code on the screen, so it reads first time, even from a phone held at an angle.
+
+### 2.8-inch touch screen
+Clear prompts, a large PIN keypad for riders, and a green or red result with the floor number.
+
+### Status light
+A light line under the screen shows at a glance that the reader is ready, and whether a pass was accepted.
+
+### One floor per pass
+A pass enables only the floor it allows, in its own building, and only within the times the resident set.
+
+### Every use logged
+Each scan and PIN is recorded with the lift and time, and the estate manager sees it in the LiftLine console.
+
+### Safety circuits untouched
+The reader only enables a floor call. Fire service and emergency operation work exactly as before. Your lift contractor wires it in.
+
+### One cable, hidden
+A single network cable powers and connects the reader. It comes straight out of the wall behind it, so nothing runs across the lift wall.
+
+### Neat, tamper-resistant fixing
+It slides onto a wall plate that fits a standard UK single back box, with no screws visible on the front.
+
+### Same passes, same console
+It reads the same guest passes and delivery PINs as the LiftLine screen, and is managed from the same console.
+
+## Satin black and gold, or warm white
+
+Both have a glass-smooth face plate and a recessed LiftLine logo, and lean back slightly so the screen faces the person in front of it.
+
+Satin black, gold logo and accent ring
+Warm white, charcoal face
+
+## One cable, straight into the wall
+
+The reader is powered and connected by one network cable. The cable comes out of a small hole in the wall hidden behind the reader and plugs straight in, so there is no trunking on the lift wall. The reader fixes to a wall plate on wall plugs or a standard UK single back box.
+
+Your lift contractor connects the floor enable to the lift controller, the same way as for the LiftLine screen. We survey the internet connectivity at each building and provide a suitable solution.
+
+## Lift Reader at a glance
+
+Size: 76 mm wide, 143 mm tall, 38.5 mm deep at the base. The face leans back 15° towards the user.
+
+Screen: 2.8-inch colour touch screen, glass flush with the face
+
+Reads: QR codes from the resident app’s guest passes (on screen or in Apple Wallet or Google Wallet), and 6-digit PINs
+
+Camera: Autofocus camera with a live picture on the screen
+
+Status light: Colour light line under the screen
+
+Power and network: One network cable (power over Ethernet), entering from behind
+
+Mounting: Wall plate on wall plugs or a standard UK single back box; no screws visible on the front
+
+Finishes: Satin black with gold logo; warm white with charcoal face
+
+Lift connection: Enables a floor call only; wired in by your lift contractor; safety circuits untouched
+
+Management: LiftLine console: every use logged, passes cancelled at once
+
+Pricing: Pricing available on request
+
+## Frequently asked questions
+
+Q: What is the LiftLine Lift Reader?
+
+The LiftLine Lift Reader is a compact QR code and PIN reader for the lift car, made by LiftLine. It measures 76 x 143 x 38.5 mm and has a 2.8-inch touch screen, a camera with a live picture so guests can line up their QR code, and a status light. A guest scans the QR code from their pass, or types a 6-digit PIN, and the lift enables the one floor that pass allows. It works with the same resident app passes and delivery PINs as the LiftLine screen.
+
+Q: Should we choose the Lift Reader or the LiftLine screen?
+
+Choose the LiftLine Lift Reader when the estate only wants access control in the lift: guest passes and delivery PINs, and nothing else. Choose the larger LiftLine screen when you also want live information and notices, advertising income and the two-way emergency intercom, as the screen does visitor access as well. The Lift Reader does not show information or adverts and does not provide the emergency intercom.
+
+Q: How is the LiftLine Lift Reader installed?
+
+The Lift Reader fixes to a wall plate, on wall plugs or a standard UK single back box, and one network cable powers it and connects it. The cable comes straight out of the wall behind the reader, so nothing runs across the lift wall, and no screws show on the front. Your lift contractor wires the floor enable into the lift controller. We survey the internet connectivity at each building and provide a suitable solution.
+
+Q: What finishes does the Lift Reader come in?
+
+Two standard finishes: satin black with a gold logo and accent ring, and warm white with a charcoal face. The LiftLine logo is recessed into the body. Ask us if your building needs something to match its lift interiors.
+
+Q: Does it work with lifts that already restrict floors to residents?
+
+Yes. Where a lift already limits floors to residents with fobs, LiftLine adds visitor access alongside it. Where there is no restriction yet, it can be added as part of the installation, wired in by your lift contractor. LiftLine only enables a floor call; it never touches the lift's safety circuits, and fire service and emergency operation work as before.
+
+Q: Can a pass be cancelled, and is there a record?
+
+Residents can cancel a pass at any time in the app, and it stops working at once. Every use is logged, so the estate manager can see in the console which pass was used, in which lift and when.
+
+---
+
+URL: https://myliftline.com/resident-app
+
+# A resident app for your estate, as LiftLine or in your own brand
+
+The resident app is how lift access works day to day. The estate decides who joins. Approved residents create guest QR passes and delivery PINs for their own floor, send them by iMessage, WhatsApp or email, and their guests can keep them in Apple Wallet or Google Wallet.
+
+## Only genuine residents get in
+
+The estate holds a joining QR code, normally at the concierge desk. Residents scan it in the app to ask to join, so nobody can sign up from outside the building.
+
+### Concierge-held joining code
+A resident asks the concierge for the joining code, scans it in the app and adds their name and flat. It works only for that estate.
+
+### The estate approves each resident
+The estate team checks each request and approves it, setting the floor or floors that resident can send guests to.
+
+### Remove residents any time
+When someone moves out, the estate team removes them from the app.
+
+## Guest QR passes and delivery PINs, in a few taps
+
+Once approved, residents create passes for their own floor only, and see and cancel every one from the app.
+
+### Guest QR passes
+Name the guest and choose when the pass is valid: a single evening or up to several days. Single use or multi-use for cleaners, carers and regular visitors.
+
+### Delivery PINs
+A short-lived PIN for a food or parcel courier, pasted into the delivery app’s note. The rider types it on the lift reader or screen.
+
+### Cancel any time
+Every pass and PIN is listed in the app, and cancelling one stops it working straight away. Residents can be notified when a pass is used.
+
+All passes in one listA guest passA delivery PIN
+
+Avantgarde Place, a custom-branded estate app. Demo account; names are examples.
+
+## Send by iMessage, WhatsApp or email. Keep it in a wallet.
+
+Residents tap Send and choose iMessage, WhatsApp, email or any other messaging app on their phone. The guest gets a link to their pass with its QR code and the times it is valid.
+
+- Apple Wallet and Google Wallet: guests add the pass to their phone’s wallet in one tap, so it is ready at the lift without searching through messages.
+
+- No app for guests: visitors and riders never need to download anything.
+
+- Always up to date: if the resident cancels, the pass stops working, wherever the guest has saved it.
+
+## Works with the Lift Reader and LiftLine screens
+
+Guests hold the QR code up to the LiftLine Lift Reader or a LiftLine screen, or type their PIN, and the lift enables that one floor. Every use is logged for the estate manager.
+
+### Their floor only
+A pass enables only the floor its resident is allowed to send guests to, within the times they set.
+
+### Audit trail
+Every scan and PIN, with the lift and time, in the LiftLine console.
+
+### Safety circuits untouched
+LiftLine only enables a floor call. Fire service and emergency operation work as before.
+
+## A custom-branded estate app
+
+The resident app is available as LiftLine, or custom-branded for your development. Avantgarde Place in Shoreditch has its own residents’ app, in the estate’s name and style, with lift access alongside everything else about living there.
+
+### Living at the estate
+Building notices, answers to common questions, appliance manuals and emergency information, with who to contact.
+
+### Concierge chat
+Message the concierge desk, send photos and documents, see when a message has been read, and get replies as notifications.
+
+### Resident ID
+An optional Resident ID with a photo, which makes concierge services such as parcels and help with access easier.
+
+### Local departures
+Live trains and buses from the stops on the doorstep, plus Tube line status.
+
+### Facilities
+The facilities each account includes, such as the residents’ gym.
+
+### Access for residents and guests
+Guest passes for the times the resident chooses, one-hour delivery PINs, notifications when a pass is used, and the estate team confirming each registration.
+
+Concierge chatResident IDBuilding informationLocal departures
+
+Screens from the Avantgarde Place app. Demo account; names and messages are examples.
+
+## Frequently asked questions
+
+Q: What does the LiftLine resident app do?
+
+The LiftLine resident app lets approved residents create guest QR passes and delivery PINs for their own floor, share them by iMessage, WhatsApp, email or any messaging app, and see or cancel every pass. Guests can add their pass to Apple Wallet or Google Wallet. The app is available as LiftLine, or as a custom-branded app for your development, such as the Avantgarde Place app.
+
+Q: How does the estate control who joins the resident app?
+
+Residents join by scanning the estate's joining QR code, which is normally held by the concierge, so only people who are actually in the building can ask to join. The estate team then approves each resident and sets their floor, and can remove a resident at any time, for example when they move out.
+
+Q: How do guests receive a pass from the resident app?
+
+The resident taps Send and picks iMessage, WhatsApp, email or any other messaging app on their phone. The guest gets a link to the pass with its QR code, valid only for the times the resident chose, and can add it to Apple Wallet or Google Wallet. Delivery PINs are pasted into the note on the delivery app.
+
+Q: Can the resident app carry our development's own brand?
+
+Yes. The resident app is available as LiftLine, or custom-branded for your development with its own name, logo and colours, and it can carry more than lift access: Avantgarde Place's app, for example, also has the concierge chat, building information, a resident ID and local departures. Pricing available on request.
+
+Q: Can food delivery riders get to a resident's floor?
+
+Yes. A resident can create a short-term delivery PIN in the app, for example valid for 30 minutes and one trip, and paste it into the note on Uber Eats, Deliveroo or any other delivery app. The rider types it into the lift screen and can reach that floor only.
+
+Q: Can a pass be cancelled, and is there a record?
+
+Residents can cancel a pass at any time in the app, and it stops working at once. Every use is logged, so the estate manager can see in the console which pass was used, in which lift and when.
 
 ---
 
@@ -792,11 +1062,14 @@ As optional extras of the LiftLine solution we can bring Wi-Fi coverage into the
 ### Standalone reception totem
 The lobby totem also works on its own: a freestanding portrait screen for the reception of a residential or office building, with no lift screens needed. It shows the same news, weather, transport, notices and adverts, plays the lobby's background music, and is managed from the same console.Illustration
 
+### LiftLine Lift Reader
+For lifts that only need access control, the LiftLine Lift Reader is a compact QR code and PIN reader (76 x 143 mm) with a 2.8-inch touch screen, a live camera picture and a status light. One hidden network cable powers and connects it, it fits a standard UK single back box, and it comes in satin black or warm white. It reads the same guest passes and delivery PINs as the LiftLine screen.
+
 ## Frequently asked questions
 
 Q: What hardware does LiftLine use?
 
-In the lift car, LiftLine runs on a wall-mounted portrait screen, centrally managed and locked to LiftLine so passengers cannot leave it or change its settings. For lobbies and receptions there is a large portrait digital totem showing the same content. The optional alarm box links the lift's alarm button to the lift screen.
+In the lift car, LiftLine runs on a wall-mounted portrait screen, centrally managed and locked to LiftLine so passengers cannot leave it or change its settings. For lobbies and receptions there is a large portrait digital totem showing the same content. The optional alarm box links the lift's alarm button to the lift screen, and the compact LiftLine Lift Reader reads guest QR codes and PINs in lifts that only need access control.
 
 Q: How is LiftLine installed?
 
@@ -820,7 +1093,7 @@ URL: https://myliftline.com/faq
 
 # LiftLine questions and answers
 
-Straight answers about LiftLine's information screens, advertising, emergency intercom, music and set-up.
+Straight answers about LiftLine's information screens, advertising, emergency intercom, visitor access, music and set-up.
 
 ## About LiftLine
 
@@ -842,7 +1115,7 @@ A wall-mounted screen is fitted in the lift car with power and an internet conne
 
 Q: What hardware does LiftLine use?
 
-In the lift car, LiftLine runs on a wall-mounted portrait screen, centrally managed and locked to LiftLine so passengers cannot leave it or change its settings. For lobbies and receptions there is a large portrait digital totem showing the same content. The optional alarm box links the lift's alarm button to the lift screen.
+In the lift car, LiftLine runs on a wall-mounted portrait screen, centrally managed and locked to LiftLine so passengers cannot leave it or change its settings. For lobbies and receptions there is a large portrait digital totem showing the same content. The optional alarm box links the lift's alarm button to the lift screen, and the compact LiftLine Lift Reader reads guest QR codes and PINs in lifts that only need access control.
 
 Q: Does LiftLine work on lobby screens as well as in lifts?
 
@@ -937,6 +1210,60 @@ Adverts are full-screen images uploaded in the LiftLine console. Each advert has
 Q: Do LiftLine adverts track residents?
 
 No. LiftLine screens have no advertising trackers and collect no data about the people who travel in the lift. Adverts are images scheduled in the console, the same way notices are.
+
+## Visitor access, Lift Reader and resident app
+
+Q: What is LiftLine visitor floor access?
+
+Residents use the LiftLine app to create visitor passes: a QR code and a PIN, single use or multi-use, valid for the times they choose. In the lift, the visitor holds the QR code up to the LiftLine screen's camera or types the PIN, and the lift lets them select that resident's floor.
+
+Q: Can food delivery riders get to a resident's floor?
+
+Yes. A resident can create a short-term delivery PIN in the app, for example valid for 30 minutes and one trip, and paste it into the note on Uber Eats, Deliveroo or any other delivery app. The rider types it into the lift screen and can reach that floor only.
+
+Q: Does it work with lifts that already restrict floors to residents?
+
+Yes. Where a lift already limits floors to residents with fobs, LiftLine adds visitor access alongside it. Where there is no restriction yet, it can be added as part of the installation, wired in by your lift contractor. LiftLine only enables a floor call; it never touches the lift's safety circuits, and fire service and emergency operation work as before.
+
+Q: Can a pass be cancelled, and is there a record?
+
+Residents can cancel a pass at any time in the app, and it stops working at once. Every use is logged, so the estate manager can see in the console which pass was used, in which lift and when.
+
+Q: Do I need a LiftLine screen in the lift to use visitor access?
+
+No. Visitor access works on the LiftLine screen, or on the LiftLine Lift Reader: a compact wall-mounted reader with a 2.8-inch touch screen and a camera, for lifts that only need access control.
+
+Q: What is the LiftLine Lift Reader?
+
+The LiftLine Lift Reader is a compact QR code and PIN reader for the lift car, made by LiftLine. It measures 76 x 143 x 38.5 mm and has a 2.8-inch touch screen, a camera with a live picture so guests can line up their QR code, and a status light. A guest scans the QR code from their pass, or types a 6-digit PIN, and the lift enables the one floor that pass allows. It works with the same resident app passes and delivery PINs as the LiftLine screen.
+
+Q: Should we choose the Lift Reader or the LiftLine screen?
+
+Choose the LiftLine Lift Reader when the estate only wants access control in the lift: guest passes and delivery PINs, and nothing else. Choose the larger LiftLine screen when you also want live information and notices, advertising income and the two-way emergency intercom, as the screen does visitor access as well. The Lift Reader does not show information or adverts and does not provide the emergency intercom.
+
+Q: How is the LiftLine Lift Reader installed?
+
+The Lift Reader fixes to a wall plate, on wall plugs or a standard UK single back box, and one network cable powers it and connects it. The cable comes straight out of the wall behind the reader, so nothing runs across the lift wall, and no screws show on the front. Your lift contractor wires the floor enable into the lift controller. We survey the internet connectivity at each building and provide a suitable solution.
+
+Q: What finishes does the Lift Reader come in?
+
+Two standard finishes: satin black with a gold logo and accent ring, and warm white with a charcoal face. The LiftLine logo is recessed into the body. Ask us if your building needs something to match its lift interiors.
+
+Q: What does the LiftLine resident app do?
+
+The LiftLine resident app lets approved residents create guest QR passes and delivery PINs for their own floor, share them by iMessage, WhatsApp, email or any messaging app, and see or cancel every pass. Guests can add their pass to Apple Wallet or Google Wallet. The app is available as LiftLine, or as a custom-branded app for your development, such as the Avantgarde Place app.
+
+Q: How does the estate control who joins the resident app?
+
+Residents join by scanning the estate's joining QR code, which is normally held by the concierge, so only people who are actually in the building can ask to join. The estate team then approves each resident and sets their floor, and can remove a resident at any time, for example when they move out.
+
+Q: How do guests receive a pass from the resident app?
+
+The resident taps Send and picks iMessage, WhatsApp, email or any other messaging app on their phone. The guest gets a link to the pass with its QR code, valid only for the times the resident chose, and can add it to Apple Wallet or Google Wallet. Delivery PINs are pasted into the note on the delivery app.
+
+Q: Can the resident app carry our development's own brand?
+
+Yes. The resident app is available as LiftLine, or custom-branded for your development with its own name, logo and colours, and it can carry more than lift access: Avantgarde Place's app, for example, also has the concierge chat, building information, a resident ID and local departures. Pricing available on request.
 
 ## Music
 

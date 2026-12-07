@@ -70,12 +70,47 @@ body{margin:0;background:#fff}
 .tabs .on{color:#2E80E0}
 .tabs b{display:block;width:24px;height:24px;margin:0 auto 4px;border-radius:7px;background:currentColor;opacity:.35}
 .tabs .on b{opacity:1}
+/* join + share (7 Dec 2026) */
+.vf{position:relative;margin:14px 16px;border-radius:22px;overflow:hidden;background:radial-gradient(120% 90% at 50% 40%,#3a4656,#121a24);height:330px}
+.vf .card2{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-4deg);width:190px;background:#fff;border-radius:14px;padding:14px;text-align:center;box-shadow:0 14px 30px rgba(0,0,0,.5)}
+.vf .card2 img{width:150px;height:150px}
+.vf .card2 b{display:block;font:800 13px Manrope;color:#0A1929;margin-bottom:6px}
+.vf .card2 small{display:block;font:600 11px Manrope;color:#5B6B82;margin-top:4px}
+.vf .br{position:absolute;inset:40px 70px;}
+.vf .br:before,.vf .br:after{content:"";position:absolute;width:40px;height:40px;border:5px solid #3ee0d6}
+.vf .br:before{top:0;left:0;border-right:0;border-bottom:0;border-radius:12px 0 0 0}
+.vf .br:after{bottom:0;right:0;border-left:0;border-top:0;border-radius:0 0 12px 0}
+.vf .cap{position:absolute;left:0;right:0;bottom:0;padding:12px;background:linear-gradient(transparent,rgba(0,0,0,.7));color:#fff;font:600 14px Manrope;text-align:center}
+.steps3{margin:6px 16px;padding:0;list-style:none}
+.steps3 li{display:flex;gap:12px;align-items:flex-start;padding:9px 0;font-size:14.5px;color:#1F3354;line-height:1.4}
+.steps3 li i{flex:none;font-style:normal;width:24px;height:24px;border-radius:50%;background:#E8F2FD;color:#1e63b8;font:800 13px Manrope;display:flex;align-items:center;justify-content:center}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:22px 22px 0 0;box-shadow:0 -8px 30px rgba(10,25,41,.18);padding:12px 18px 26px}
+.sheet .grab{width:40px;height:5px;border-radius:3px;background:#D5DBE3;margin:0 auto 12px}
+.sheet h3{margin:0 0 2px;font:800 17px Manrope}
+.sheet p{margin:0 0 14px;font-size:13px;color:#5B6B82}
+.apps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center;font:600 12px Manrope;color:#1F3354}
+.apps b{display:block;width:56px;height:56px;border-radius:15px;margin:0 auto 6px;display:flex;align-items:center;justify-content:center;color:#fff;font:800 22px Manrope}
+.wal{display:flex;align-items:center;gap:10px;background:#0A1929;color:#fff;border-radius:12px;padding:12px 14px;font:700 15px Manrope;margin-top:10px}
+.wal span{width:28px;height:20px;border-radius:4px;background:linear-gradient(180deg,#3ee0d6 0 33%,#2E80E0 33% 66%,#f2b84b 66%)}
+.dim{position:absolute;inset:0;background:rgba(10,25,41,.35)}
 </style></head><body>
 <script>
 const MARK='<svg class="ll-mark" viewBox="0 0 64 64"><defs><linearGradient id="llg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1e63b8"/><stop offset="1" stop-color="#3ee0d6"/></linearGradient></defs><rect x="6" y="34" width="11" height="24" rx="3" fill="url(#llg)" opacity=".55"/><rect x="20" y="22" width="11" height="36" rx="3" fill="url(#llg)" opacity=".8"/><rect x="34" y="12" width="11" height="46" rx="3" fill="url(#llg)"/><rect x="48" y="4" width="11" height="54" rx="3" fill="url(#llg)" opacity=".9"/></svg>';
 const HEAD=`<div class="ll-header"><div class="ll-header__brand">${MARK}<span class="ll-header__wordmark">LiftLine</span><span class="ll-header__sep"></span><span class="ll-header__building">Riverside Court</span></div><div class="ll-header__time"><div class="ll-header__clock">14:32</div><div class="ll-header__date">Tuesday 1 December</div></div></div>`;
 const KEY='<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#0FB5AA" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 18h4"/></svg>';
 const V={
+guest:`<div class="phone"><div class="ph-top"><span>9:41</span><span>●●● ▮</span></div><div class="ph-hd"><h2>Your lift pass</h2></div><div class="ph-sub">From Alex · Riverside Court</div>
+<div class="card"><div class="row"><span>Guest</span><b>Sam Taylor</b></div><div class="row"><span>Lift to</span><b>Floor 12</b></div><div class="row"><span>Valid</span><b>Sat 18:00 to 23:30</b></div></div>
+<div class="card qr" style="padding:14px"><img src="qr.svg" style="width:190px;height:190px"><div style="font-size:13px;color:#5B6B82;margin-top:6px">Hold this up to the lift reader</div></div>
+<div style="margin:0 16px"><div class="wal"><span></span>Add to Apple Wallet</div><div class="wal" style="background:#1F3354"><span></span>Add to Google Wallet</div></div></div>`,
+join:`<div class="phone"><div class="ph-top"><span>9:41</span><span>●●● ▮</span></div><div class="ph-hd"><h2>Join your building</h2></div><div class="ph-sub">Scan the joining code held at the concierge desk</div>
+<div class="vf"><div class="card2"><b>Riverside Court</b><img src="qr.svg"><small>Residents: scan to join</small></div><div class="br"></div><div class="cap">Line the code up inside the frame</div></div>
+<ol class="steps3"><li><i>1</i><span>Ask the concierge for the building&rsquo;s joining code and scan it.</span></li><li><i>2</i><span>Add your name and flat number.</span></li><li><i>3</i><span>The estate team approves you, and your floor is set.</span></li></ol>
+<a class="btn">Scan joining code</a></div>`,
+share:`<div class="phone"><div class="ph-top"><span>9:41</span><span>●●● ▮</span></div><div class="ph-hd"><span class="back">‹</span><h2>Sam’s pass</h2></div><div class="ph-sub">Floor 12 · Saturday 18:00 to 23:30</div>
+<div class="card qr"><img src="qr.svg" style="width:200px;height:200px"><span class="pill">Upcoming</span></div><div class="dim"></div>
+<div class="sheet"><div class="grab"></div><h3>Send Sam the pass</h3><p>Sam gets a link to the pass, with the QR code and a button to add it to a phone wallet.</p>
+<div class="apps"><div><b style="background:#34C759">✉</b>Messages</div><div><b style="background:#25D366">✆</b>WhatsApp</div><div><b style="background:#2E80E0">@</b>Mail</div><div><b style="background:#8995A6">···</b>More</div></div></div></div></div>`,
 ipad:`<div class="stage"><div class="ll-screen">${HEAD}<div class="acc"><span class="tag">Visitor access</span><h1>Going to a resident’s floor?</h1><p class="lede">Hold your visitor QR code up to the camera, or type the PIN you were sent.</p>
 <div class="cols"><div class="cam"><span class="live">CAMERA</span><div class="hand"><div class="scr"><img src="qr.svg"><small>Visitor pass · Floor 12</small></div></div><div class="bracket"></div><div class="cap">Line the code up inside the frame</div></div>
 <div class="pin"><div class="lbl">Or enter your PIN</div><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><div class="keys"><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b><b>9</b><b class="k3">Clear</b><b>0</b><b class="k2">Go</b></div></div></div>

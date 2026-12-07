@@ -24,7 +24,7 @@ EMAIL = "hello@myliftline.com"
 PHONE_DISPLAY = "020 7100 2222"
 PHONE_TEL = "+442071002222"
 CONSOLE = "https://app.myliftline.com/"
-UPDATED = "2026-11-29"
+UPDATED = "2026-12-07"
 
 # Real lift photos: Andrew will supply them. Until then each slot renders a
 # clearly marked dashed placeholder (set False to hide every slot instead).
@@ -174,7 +174,7 @@ FAQ = {
     "pairing": ("How do you pair a LiftLine screen to a building?",
                 "Switch on the screen and LiftLine shows a six-character code. Sign in to app.myliftline.com, choose Pair a display, type the code and pick the building and lift. The screen picks up its building within seconds and starts showing that estate's content."),
     "hardware": ("What hardware does LiftLine use?",
-                 "In the lift car, LiftLine runs on a wall-mounted portrait screen, centrally managed and locked to LiftLine so passengers cannot leave it or change its settings. For lobbies and receptions there is a large portrait digital totem showing the same content. The optional alarm box links the lift's alarm button to the lift screen."),
+                 "In the lift car, LiftLine runs on a wall-mounted portrait screen, centrally managed and locked to LiftLine so passengers cannot leave it or change its settings. For lobbies and receptions there is a large portrait digital totem showing the same content. The optional alarm box links the lift's alarm button to the lift screen, and the compact LiftLine Lift Reader reads guest QR codes and PINs in lifts that only need access control."),
     "console": ("What can I do in the LiftLine console?",
                 "The console at app.myliftline.com is where you manage organisations, estates, lifts and screens; write notices with pictures; schedule adverts; choose the weather location, nearest station and bus stops; set how long each screen stays up; set up the emergency call, alert emails and music; pair new screens; see which screens are online and any warnings; and read the audit log of emergency presses."),
     "multi": ("Can one company manage many buildings in LiftLine?",
@@ -188,7 +188,23 @@ FAQ = {
     "va_control": ("Can a pass be cancelled, and is there a record?",
                 "Residents can cancel a pass at any time in the app, and it stops working at once. Every use is logged, so the estate manager can see in the console which pass was used, in which lift and when."),
     "va_unit": ("Do I need a LiftLine screen in the lift to use visitor access?",
-                "No. Visitor access works on the LiftLine screen, or on a compact LiftLine access unit with its own PIN pad and camera for lifts without a screen."),
+                "No. Visitor access works on the LiftLine screen, or on the LiftLine Lift Reader: a compact wall-mounted reader with a 2.8-inch touch screen and a camera, for lifts that only need access control."),
+    "rd_what": ("What is the LiftLine Lift Reader?",
+                "The LiftLine Lift Reader is a compact QR code and PIN reader for the lift car, made by LiftLine. It measures 76 x 143 x 38.5 mm and has a 2.8-inch touch screen, a camera with a live picture so guests can line up their QR code, and a status light. A guest scans the QR code from their pass, or types a 6-digit PIN, and the lift enables the one floor that pass allows. It works with the same resident app passes and delivery PINs as the LiftLine screen."),
+    "rd_vs_screen": ("Should we choose the Lift Reader or the LiftLine screen?",
+                "Choose the LiftLine Lift Reader when the estate only wants access control in the lift: guest passes and delivery PINs, and nothing else. Choose the larger LiftLine screen when you also want live information and notices, advertising income and the two-way emergency intercom, as the screen does visitor access as well. The Lift Reader does not show information or adverts and does not provide the emergency intercom."),
+    "rd_install": ("How is the LiftLine Lift Reader installed?",
+                "The Lift Reader fixes to a wall plate, on wall plugs or a standard UK single back box, and one network cable powers it and connects it. The cable comes straight out of the wall behind the reader, so nothing runs across the lift wall, and no screws show on the front. Your lift contractor wires the floor enable into the lift controller. We survey the internet connectivity at each building and provide a suitable solution."),
+    "rd_finish": ("What finishes does the Lift Reader come in?",
+                "Two standard finishes: satin black with a gold logo and accent ring, and warm white with a charcoal face. The LiftLine logo is recessed into the body. Ask us if your building needs something to match its lift interiors."),
+    "app_what": ("What does the LiftLine resident app do?",
+                "The LiftLine resident app lets approved residents create guest QR passes and delivery PINs for their own floor, share them by iMessage, WhatsApp, email or any messaging app, and see or cancel every pass. Guests can add their pass to Apple Wallet or Google Wallet. The app is available as LiftLine, or as a custom-branded app for your development, such as the Avantgarde Place app."),
+    "app_enrol": ("How does the estate control who joins the resident app?",
+                "Residents join by scanning the estate's joining QR code, which is normally held by the concierge, so only people who are actually in the building can ask to join. The estate team then approves each resident and sets their floor, and can remove a resident at any time, for example when they move out."),
+    "app_share": ("How do guests receive a pass from the resident app?",
+                "The resident taps Send and picks iMessage, WhatsApp, email or any other messaging app on their phone. The guest gets a link to the pass with its QR code, valid only for the times the resident chose, and can add it to Apple Wallet or Google Wallet. Delivery PINs are pasted into the note on the delivery app."),
+    "app_brand": ("Can the resident app carry our development's own brand?",
+                "Yes. The resident app is available as LiftLine, or custom-branded for your development with its own name, logo and colours, and it can carry more than lift access: Avantgarde Place's app, for example, also has the concierge chat, building information, a resident ID and local departures. Pricing available on request."),
     "totem": ("Does LiftLine work on lobby screens as well as in lifts?",
               "Yes. LiftLine runs on large portrait digital totems in lobbies and receptions. It shows the same news, weather, transport, notices and adverts as the lift screens and can play the estate's background music. The standard totem is not a touchscreen and does not have the emergency call, which is designed for the lift car."),
     "cost": ("How much does LiftLine cost?",
@@ -253,6 +269,8 @@ FOOTER = f'''<footer class="site-footer">
         <li><a href="/lift-advertising-screens">Lift advertising</a></li>
         <li><a href="/lift-emergency-intercom">Emergency intercom</a></li>
         <li><a href="/lift-visitor-access">Visitor floor access</a></li>
+        <li><a href="/lift-qr-reader">Lift Reader (QR and PIN)</a></li>
+        <li><a href="/resident-app">Resident app</a></li>
         <li><a href="/features">All features</a></li>
       </ul></div>
       <div><h2>Features</h2><ul>
@@ -278,7 +296,7 @@ FOOTER = f'''<footer class="site-footer">
 
 
 def enquiry_form(id_prefix, topic=""):
-    opts = ["", "Digital information screen", "Advertising income", "Emergency intercom", "Background music", "Alarm button link", "Everything"]
+    opts = ["", "Digital information screen", "Advertising income", "Emergency intercom", "Visitor access", "Lift Reader", "Resident app", "Background music", "Alarm button link", "Everything"]
     o = "".join(f'<option value="{x}"{" selected" if x == topic else ""}>{x or "Choose one (optional)"}</option>' for x in opts)
     return f'''<form class="form" data-enquiry-form novalidate>
   <div class="form__row">
@@ -615,6 +633,57 @@ VISITOR_HOME = f'''<section class="section" id="visitor-access"><div class="wrap
     <figure class="totem-fig"><img src="/assets/access/lift-scan.webp" srcset="/assets/access/lift-scan-800.webp 800w, /assets/access/lift-scan.webp 1536w" sizes="(max-width: 900px) 100vw, 560px" width="1536" height="1024" loading="lazy" alt="Illustration: a visitor scanning a QR code on the LiftLine screen in a lift"><figcaption>Illustration</figcaption></figure>
   </div>
 </div></section>'''
+
+# ── Lift Reader + resident app (Andrew, 7 Dec 2026) ──
+def reader_img(name, alt, cap="", eager=False):
+    """CAD product render of the LiftLine Lift Reader (public/assets/reader/: 4:3 at 1536 + 800, or *-sq square at 1000 + 600)."""
+    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    fc = f"<figcaption>{cap}</figcaption>" if cap else ""
+    big, small, w, h = (1000, 600, 1000, 1000) if name.endswith("-sq") else (1536, 800, 1536, 1152)
+    return (f'<figure class="totem-fig"><img src="/assets/reader/{name}.webp" srcset="/assets/reader/{name}-800.webp {small}w, /assets/reader/{name}.webp {big}w" '
+            f'sizes="(max-width: 900px) 100vw, 560px" width="{w}" height="{h}" {load} decoding="async" alt="{alt}">{fc}</figure>')
+
+
+def app_shot(name, alt, cap=""):
+    """Avantgarde Place app screenshot (approved App Store shots, demo resident only) in a phone frame."""
+    fc = f"<figcaption>{cap}</figcaption>" if cap else ""
+    return f'<figure class="phone-fig phone-fig--app"><img src="/assets/app/ag-{name}.webp" width="600" height="1304" loading="lazy" decoding="async" alt="{alt}">{fc}</figure>'
+
+
+def mock_phone(name, alt, cap=""):
+    fc = f"<figcaption>{cap}</figcaption>" if cap else ""
+    return f'<figure class="phone-fig phone-fig--app"><img src="/assets/access/{name}.webp" width="780" height="1688" loading="lazy" decoding="async" alt="{alt}">{fc}</figure>'
+
+
+READER_HOME = f'''<section class="section section--paper" id="lift-reader"><div class="wrap">
+  <div class="split">
+    <div>
+      <p class="eyebrow">LiftLine Lift Reader</p>
+      <h2>Just want access control in the lift? Fit the Lift Reader</h2>
+      <p>A compact QR code and PIN reader for the lift car, for estates that want visitor access without a full information screen. Guests scan the QR code from their pass, or type a 6-digit PIN, and the lift enables the floor that pass allows.</p>
+      <ul class="checks">
+        <li><strong>Small and neat:</strong> 76 x 143 mm, with a 2.8-inch touch screen, a live camera picture and a status light.</li>
+        <li><strong>One cable, hidden:</strong> it is powered and connected by a single network cable that comes straight out of the wall behind it.</li>
+        <li><strong>Same passes:</strong> works with the resident app&rsquo;s guest passes and delivery PINs, with every use logged.</li>
+      </ul>
+      <div class="btn-row"><a class="btn btn--primary" href="/lift-qr-reader">The Lift Reader</a><a class="btn btn--ghost" href="/contact" data-enquiry data-topic="Lift Reader">Ask about it</a></div>
+    </div>
+    {reader_img("reader-black-sq", "The LiftLine Lift Reader in satin black and gold, mounted on a lift wall, showing a live camera picture of a guest QR code")}
+  </div>
+</div></section>'''
+
+APP_HOME = f'''<section class="section" id="resident-app"><div class="wrap">
+  <div class="split split--rev">
+    <div>
+      <p class="eyebrow">The resident app</p>
+      <h2>A resident app for your estate, as LiftLine or in your own brand</h2>
+      <p>Residents join by scanning a QR code held by the concierge, and the estate approves each one. Once approved, they create guest QR passes and delivery PINs, send them by iMessage, WhatsApp or email, and guests can add them to Apple Wallet or Google Wallet.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="/resident-app">The resident app</a><a class="btn btn--ghost" href="/contact" data-enquiry data-topic="Resident app">Ask about it</a></div>
+    </div>
+    <div class="phones phones--pair">{app_shot("home", "Avantgarde Place app home screen: lift access with guest and delivery codes, resident ID, concierge and emergency information")}{app_shot("guest-pass", "Avantgarde Place app: a guest code with QR code, Add to Apple Wallet and Send to your guest")}</div>
+  </div>
+  <p class="fig-note">Shown: Avantgarde Place, a custom-branded estate app. Demo account.</p>
+</div></section>'''
 faq_html, faq_ld = faq_block(["what", "who", "how_call", "switchoff", "info", "ads_income", "music", "install", "extras", "cost"])
 PHOTO_STRIP = "" if not SHOW_PHOTO_PLACEHOLDERS else f'''<section class="section section--tight"><div class="wrap">
   <div class="section__head"><p class="eyebrow">In real buildings</p><h2>LiftLine in the lift car</h2></div>
@@ -659,6 +728,8 @@ home = f'''
 </div></section>
 
 {VISITOR_HOME}
+{READER_HOME}
+{APP_HOME}
 {totem_section(paper=True)}
 {PHOTO_STRIP}
 {testimonial_block()}
@@ -961,7 +1032,7 @@ def photo(name, alt, eager=False):
 
 P = "/lift-visitor-access"
 bc_html, bc_ld = breadcrumbs([("/", "Home"), (P, "Visitor access")])
-faq_html, faq_ld = faq_block(["va_what", "va_delivery", "va_existing", "va_control", "va_unit"])
+faq_html, faq_ld = faq_block(["va_what", "va_delivery", "va_existing", "va_control", "va_unit", "app_enrol", "app_share"])
 body = f'''{bc_html}
 <section class="hero hero--pillar"><div class="wrap hero__grid">
   <div>
@@ -985,8 +1056,18 @@ body = f'''{bc_html}
 
 <section class="section"><div class="wrap">
   <div class="section__head"><p class="eyebrow">The resident app</p><h2>Visitor passes in a few taps</h2>
-  <p class="lede">Residents control who can reach their floor and when. Every pass can be cancelled at once from the app.</p></div>
+  <p class="lede">Residents control who can reach their floor and when. They send passes by iMessage, WhatsApp, email or any messaging app, guests can add them to Apple Wallet or Google Wallet, and every pass can be cancelled at once from the app.</p></div>
   <div class="phones">{phone_shot("create", "Resident app: creating a single-use visitor pass for Floor 12, valid today 14:00 to 18:00")}{phone_shot("pass", "Resident app: a visitor pass showing a QR code and a six-digit PIN")}{phone_shot("delivery", "Resident app: a 30-minute delivery PIN for a food delivery rider")}</div>
+  <div class="split" style="margin-top:56px">
+    <div>
+      <h3 style="font-size:1.4rem">As LiftLine, or as your estate&rsquo;s own app</h3>
+      <p>The resident app is available as LiftLine, or custom-branded for your development. Either way, the estate decides who joins: residents scan a joining QR code held by the concierge, and the estate team approves each one.</p>
+      <p>Avantgarde Place in Shoreditch is a good example: its residents&rsquo; app carries the estate&rsquo;s own name and look, and alongside guest passes and delivery PINs it has the concierge chat, building information, a resident ID and local departures.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="/resident-app">See the resident app</a></div>
+    </div>
+    <div class="phones phones--pair">{app_shot("access-guests", "Avantgarde Place app: guests and deliveries, with a New guest code button and upcoming guest passes")}{app_shot("delivery-pin", "Avantgarde Place app: a delivery code with a six-digit PIN and Send to the driver")}</div>
+  </div>
+  <p class="fig-note">Right: Avantgarde Place, a custom-branded estate app. Demo account.</p>
 </div></section>
 
 <section class="section section--paper"><div class="wrap">
@@ -1006,12 +1087,20 @@ body = f'''{bc_html}
 </div></section>
 
 <section class="section"><div class="wrap">
-  <div class="section__head"><p class="eyebrow">In the lift</p><h2>On the LiftLine screen, or a compact access unit</h2>
-  <p class="lede">Visitors scan or type on the LiftLine screen already in the lift. For lifts without a screen, a compact LiftLine access unit with its own PIN pad and camera does the same job.</p></div>
+  <div class="section__head"><p class="eyebrow">In the lift</p><h2>On the LiftLine screen, or the Lift Reader</h2>
+  <p class="lede">Visitors scan or type on the LiftLine screen already in the lift. For lifts that only need access control, the compact LiftLine Lift Reader, with its own touch screen and camera, does the same job.</p></div>
   <div class="device-row">
     <figure><div class="device"><img src="/assets/access/lift-screen.webp" width="600" height="800" loading="lazy" decoding="async" alt="LiftLine lift screen: scan a visitor QR code or enter a PIN"></div><figcaption>Scan a QR code or enter a PIN<span>Live camera picture to line the code up</span></figcaption></figure>
     <figure><div class="device"><img src="/assets/access/pinpad.webp" width="600" height="800" loading="lazy" decoding="async" alt="LiftLine lift screen: large PIN keypad for delivery riders"></div><figcaption>Large keypad for PINs<span>Easy with gloves or full hands</span></figcaption></figure>
     <figure><div class="device"><img src="/assets/access/granted.webp" width="600" height="800" loading="lazy" decoding="async" alt="LiftLine lift screen: access granted, press floor 12"></div><figcaption>Access granted<span>Shows the floor and who the pass is from</span></figcaption></figure>
+  </div>
+  <div class="split" style="margin-top:56px">
+    <div>
+      <h3 style="font-size:1.4rem">The LiftLine Lift Reader</h3>
+      <p>A compact QR and PIN reader, 76 x 143 mm, with a 2.8-inch touch screen, a live camera picture and a status light. One hidden network cable powers and connects it, and it fits a standard UK single back box. It reads the same guest passes and delivery PINs as the LiftLine screen.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="/lift-qr-reader">The Lift Reader</a></div>
+    </div>
+    {reader_img("reader-phone", "A guest holding a phone with a lift pass QR code up to the LiftLine Lift Reader")}
   </div>
 </div></section>
 
@@ -1032,6 +1121,199 @@ body = f'''{bc_html}
 pages.append((page(P, "Lift visitor access: QR codes and PINs for residents' floors | LiftLine",
                    "Residents send visitors a QR code or PIN from the LiftLine app, single use or multi-use, and the lift takes them to that floor. Short-term delivery PINs for food delivery riders.",
                    body, [bc_ld, faq_ld, service_ld(P, "LiftLine visitor floor access", "Visitor passes created by residents in the LiftLine app (QR code and PIN, single use or multi-use, time-limited) that let a visitor or delivery rider select the resident's floor in an access-controlled lift.", "Lift access control")]), "0.9", "monthly"))
+
+
+# ═══════════════════════════════ LIFT READER (Andrew, 7 Dec 2026) ═══════════════════════════════
+P = "/lift-qr-reader"
+bc_html, bc_ld = breadcrumbs([("/", "Home"), ("/lift-visitor-access", "Visitor access"), (P, "Lift Reader")])
+faq_html, faq_ld = faq_block(["rd_what", "rd_vs_screen", "rd_install", "rd_finish", "va_existing", "va_control"])
+body = f"""{bc_html}
+<section class="hero hero--pillar"><div class="wrap hero__grid">
+  <div>
+    <p class="eyebrow">LiftLine Lift Reader</p>
+    <h1>A QR code and PIN reader for the lift, and nothing else</h1>
+    <p class="hero__sub">The LiftLine Lift Reader is a compact access reader for the lift car. A guest scans the QR code from their pass, or types a 6-digit PIN, and the lift enables the floor that pass allows. It is the choice for estates that want access control in the lift without the full LiftLine screen.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="/contact" data-enquiry data-topic="Lift Reader">Ask about the Lift Reader</a><a class="btn btn--ghost" href="#how">How it works</a></div>
+    {trust(["Scan a QR or type a PIN", "One floor per pass", "One hidden cable", "Every use logged"])}
+  </div>
+  <div class="hero__media">{reader_img("reader-black-sq", "The LiftLine Lift Reader in satin black with a gold logo, mounted in a lift, showing a live camera picture of a guest QR code", eager=True)}</div>
+</div></section>
+
+<section class="section section--paper" id="how"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">How it works</p><h2>Scan, see the floor, press the button</h2></div>
+  <div class="grid grid--3">
+    {card("users", "1. A resident sends a pass", "In the resident app, a resident creates a guest QR pass or a delivery PIN for their floor and sends it by iMessage, WhatsApp, email or any messaging app.")}
+    {card("camera", "2. The guest scans or types", "In the lift, the guest holds the QR code up to the reader. The live camera picture on the screen helps them line it up. Delivery riders tap PIN and type their 6 digits.")}
+    {card("check", "3. That floor is enabled", "The reader checks the pass, the screen turns green with the floor number, and the lift lets the guest select that floor. A refused or expired pass is shown in red.")}
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="split">
+    <div>
+      <p class="eyebrow">Reader or screen?</p>
+      <h2>The alternative to the full LiftLine screen</h2>
+      <p>The LiftLine screen is a large wall-mounted display that does several jobs at once: live information and notices, advertising income, the two-way emergency intercom, and visitor access. Some estates only want one of those: control over who reaches each floor.</p>
+      <p>For them, the Lift Reader does that one job, in a fraction of the space. It reads exactly the same passes and PINs, reports to the same console, and can sit alongside LiftLine screens in other lifts on the same estate.</p>
+      <ul class="checks">
+        <li><strong>Choose the Lift Reader</strong> when you want guest passes and delivery PINs in the lift, and nothing else.</li>
+        <li><strong>Choose the <a href="/digital-information-screen">LiftLine screen</a></strong> when you also want information, notices, adverts and the <a href="/lift-emergency-intercom">emergency intercom</a>. The Lift Reader does not provide those.</li>
+      </ul>
+    </div>
+    {reader_img("reader-front", "Front of the LiftLine Lift Reader: camera, 2.8-inch touch screen, status light and recessed logo, 76 mm wide and 143 mm tall")}
+  </div>
+</div></section>
+
+<section class="section section--paper"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">Features and benefits</p><h2>Designed for the lift car</h2></div>
+  <div class="grid grid--3">
+    {card("camera", "Live camera picture", "Guests see themselves line up the QR code on the screen, so it reads first time, even from a phone held at an angle.")}
+    {card("tablet", "2.8-inch touch screen", "Clear prompts, a large PIN keypad for riders, and a green or red result with the floor number.")}
+    {card("signal", "Status light", "A light line under the screen shows at a glance that the reader is ready, and whether a pass was accepted.")}
+    {card("lock", "One floor per pass", "A pass enables only the floor it allows, in its own building, and only within the times the resident set.")}
+    {card("list", "Every use logged", "Each scan and PIN is recorded with the lift and time, and the estate manager sees it in the LiftLine console.")}
+    {card("shield", "Safety circuits untouched", "The reader only enables a floor call. Fire service and emergency operation work exactly as before. Your lift contractor wires it in.")}
+    {card("wifi", "One cable, hidden", "A single network cable powers and connects the reader. It comes straight out of the wall behind it, so nothing runs across the lift wall.")}
+    {card("check", "Neat, tamper-resistant fixing", "It slides onto a wall plate that fits a standard UK single back box, with no screws visible on the front.")}
+    {card("refresh", "Same passes, same console", "It reads the same guest passes and delivery PINs as the LiftLine screen, and is managed from the same console.")}
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">Two finishes</p><h2>Satin black and gold, or warm white</h2>
+  <p class="lede">Both have a glass-smooth face plate and a recessed LiftLine logo, and lean back slightly so the screen faces the person in front of it.</p></div>
+  <div class="grid grid--2">
+    {reader_img("reader-black-sq", "LiftLine Lift Reader in satin black with a gold logo and camera ring", cap="Satin black, gold logo and accent ring")}
+    {reader_img("reader-white-sq", "LiftLine Lift Reader in warm white with a charcoal face, showing Welcome, Floor 18 available", cap="Warm white, charcoal face")}
+  </div>
+</div></section>
+
+<section class="section section--paper"><div class="wrap">
+  <div class="split">
+    <div>
+      <p class="eyebrow">Installation</p>
+      <h2>One cable, straight into the wall</h2>
+      <p>The reader is powered and connected by one network cable. The cable comes out of a small hole in the wall hidden behind the reader and plugs straight in, so there is no trunking on the lift wall. The reader fixes to a wall plate on wall plugs or a standard UK single back box.</p>
+      <p>Your lift contractor connects the floor enable to the lift controller, the same way as for the LiftLine screen. We survey the internet connectivity at each building and provide a suitable solution.</p>
+    </div>
+    {reader_img("reader-wall", "Seen from behind the wall: the network cable runs up inside the wall and plugs straight into the back of the Lift Reader through a hidden hole")}
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap narrow">
+  <div class="section__head"><p class="eyebrow">Specification</p><h2>Lift Reader at a glance</h2></div>
+  <table class="facts">
+    <tr><th>Size</th><td>76 mm wide, 143 mm tall, 38.5 mm deep at the base. The face leans back 15&deg; towards the user.</td></tr>
+    <tr><th>Screen</th><td>2.8-inch colour touch screen, glass flush with the face</td></tr>
+    <tr><th>Reads</th><td>QR codes from the resident app&rsquo;s guest passes (on screen or in Apple Wallet or Google Wallet), and 6-digit PINs</td></tr>
+    <tr><th>Camera</th><td>Autofocus camera with a live picture on the screen</td></tr>
+    <tr><th>Status light</th><td>Colour light line under the screen</td></tr>
+    <tr><th>Power and network</th><td>One network cable (power over Ethernet), entering from behind</td></tr>
+    <tr><th>Mounting</th><td>Wall plate on wall plugs or a standard UK single back box; no screws visible on the front</td></tr>
+    <tr><th>Finishes</th><td>Satin black with gold logo; warm white with charcoal face</td></tr>
+    <tr><th>Lift connection</th><td>Enables a floor call only; wired in by your lift contractor; safety circuits untouched</td></tr>
+    <tr><th>Management</th><td>LiftLine console: every use logged, passes cancelled at once</td></tr>
+    <tr><th>Pricing</th><td>Pricing available on request</td></tr>
+  </table>
+</div></section>
+{faq_html}
+{cta("Add guest access to your lifts", "Book a demo and we will show you the Lift Reader, the resident app and a guest pass working end to end, and talk through your building&rsquo;s lifts.", topic="Lift Reader")}
+"""
+pages.append((page(P, "Lift QR code and PIN reader for guest floor access | LiftLine Lift Reader",
+                   "The LiftLine Lift Reader is a compact QR code and PIN reader for the lift car: guests scan their pass or type a PIN and the lift enables their host's floor. One hidden cable, two finishes.",
+                   body, [bc_ld, faq_ld]), "0.9", "monthly"))
+
+# ═══════════════════════════════ RESIDENT APP (Andrew, 7 Dec 2026) ═══════════════════════════════
+P = "/resident-app"
+bc_html, bc_ld = breadcrumbs([("/", "Home"), ("/lift-visitor-access", "Visitor access"), (P, "Resident app")])
+faq_html, faq_ld = faq_block(["app_what", "app_enrol", "app_share", "app_brand", "va_delivery", "va_control"])
+body = f"""{bc_html}
+<section class="hero hero--pillar"><div class="wrap hero__grid">
+  <div>
+    <p class="eyebrow">The resident app</p>
+    <h1>A resident app for your estate, as LiftLine or in your own brand</h1>
+    <p class="hero__sub">The resident app is how lift access works day to day. The estate decides who joins. Approved residents create guest QR passes and delivery PINs for their own floor, send them by iMessage, WhatsApp or email, and their guests can keep them in Apple Wallet or Google Wallet.</p>
+    <div class="btn-row"><a class="btn btn--primary" href="/contact" data-enquiry data-topic="Resident app">Ask about the resident app</a><a class="btn btn--ghost" href="#example">See an example</a></div>
+    {trust(["Estate approves every resident", "Guest passes and delivery PINs", "Apple Wallet and Google Wallet", "Your brand, or LiftLine"])}
+  </div>
+  <div class="hero__media"><div class="phones phones--pair">{app_shot("home", "Avantgarde Place app home screen: lift access with 2 guest codes and 1 delivery code active, resident ID, concierge and emergency information")}{app_shot("guest-pass", "Avantgarde Place app: guest code for Sam Taylor, tomorrow 18:00 to 23:30, lift to floor 18, with QR code and Add to Apple Wallet")}</div>
+  <p class="fig-note">Avantgarde Place, a custom-branded estate app. Demo account.</p></div>
+</div></section>
+
+<section class="section section--paper"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">1 · Joining</p><h2>Only genuine residents get in</h2>
+  <p class="lede">The estate holds a joining QR code, normally at the concierge desk. Residents scan it in the app to ask to join, so nobody can sign up from outside the building.</p></div>
+  <div class="split">
+    <div class="grid" style="gap:16px">
+      {card("camera", "Concierge-held joining code", "A resident asks the concierge for the joining code, scans it in the app and adds their name and flat. It works only for that estate.")}
+      {card("check", "The estate approves each resident", "The estate team checks each request and approves it, setting the floor or floors that resident can send guests to.")}
+      {card("users", "Remove residents any time", "When someone moves out, the estate team removes them from the app.")}
+    </div>
+    <div class="phones phones--pair">{mock_phone("join", "Resident app: Join your building, scanning the joining QR code held at the concierge desk")}</div>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">2 · Guests and deliveries</p><h2>Guest QR passes and delivery PINs, in a few taps</h2>
+  <p class="lede">Once approved, residents create passes for their own floor only, and see and cancel every one from the app.</p></div>
+  <div class="grid grid--3">
+    {card("calendar", "Guest QR passes", "Name the guest and choose when the pass is valid: a single evening or up to several days. Single use or multi-use for cleaners, carers and regular visitors.")}
+    {card("bell", "Delivery PINs", "A short-lived PIN for a food or parcel courier, pasted into the delivery app&rsquo;s note. The rider types it on the lift reader or screen.")}
+    {card("refresh", "Cancel any time", "Every pass and PIN is listed in the app, and cancelling one stops it working straight away. Residents can be notified when a pass is used.")}
+  </div>
+  <div class="phones" style="margin-top:40px">{app_shot("access-guests", "Avantgarde Place app: guests and deliveries list with New guest code and two upcoming guest passes", cap="All passes in one list")}{app_shot("guest-pass", "Avantgarde Place app: guest code with QR code, Add to Apple Wallet, Send to your guest and Cancel code", cap="A guest pass")}{app_shot("delivery-pin", "Avantgarde Place app: delivery code for a courier with PIN 356-213, Send to the driver and Cancel code", cap="A delivery PIN")}</div>
+  <p class="fig-note">Avantgarde Place, a custom-branded estate app. Demo account; names are examples.</p>
+</div></section>
+
+<section class="section section--paper"><div class="wrap">
+  <div class="split">
+    <div>
+      <p class="eyebrow">3 · Sharing</p>
+      <h2>Send by iMessage, WhatsApp or email. Keep it in a wallet.</h2>
+      <p>Residents tap Send and choose iMessage, WhatsApp, email or any other messaging app on their phone. The guest gets a link to their pass with its QR code and the times it is valid.</p>
+      <ul class="checks">
+        <li><strong>Apple Wallet and Google Wallet:</strong> guests add the pass to their phone&rsquo;s wallet in one tap, so it is ready at the lift without searching through messages.</li>
+        <li><strong>No app for guests:</strong> visitors and riders never need to download anything.</li>
+        <li><strong>Always up to date:</strong> if the resident cancels, the pass stops working, wherever the guest has saved it.</li>
+      </ul>
+    </div>
+    <div class="phones phones--pair">{mock_phone("share", "Resident app: sending a guest pass by Messages, WhatsApp or Mail")}{mock_phone("guest", "The guest's lift pass with QR code and Add to Apple Wallet and Add to Google Wallet buttons")}</div>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">4 · In the lift</p><h2>Works with the Lift Reader and LiftLine screens</h2>
+  <p class="lede">Guests hold the QR code up to the <a href="/lift-qr-reader">LiftLine Lift Reader</a> or a <a href="/lift-visitor-access">LiftLine screen</a>, or type their PIN, and the lift enables that one floor. Every use is logged for the estate manager.</p></div>
+  <div class="split">
+    {reader_img("reader-phone", "A guest pass on a phone next to the LiftLine Lift Reader in a lift")}
+    <div class="grid" style="gap:16px">
+      {card("lock", "Their floor only", "A pass enables only the floor its resident is allowed to send guests to, within the times they set.")}
+      {card("list", "Audit trail", "Every scan and PIN, with the lift and time, in the LiftLine console.")}
+      {card("shield", "Safety circuits untouched", "LiftLine only enables a floor call. Fire service and emergency operation work as before.")}
+    </div>
+  </div>
+</div></section>
+
+<section class="section section--paper" id="example"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">Example: Avantgarde Place</p><h2>A custom-branded estate app</h2>
+  <p class="lede">The resident app is available as LiftLine, or custom-branded for your development. Avantgarde Place in Shoreditch has its own residents&rsquo; app, in the estate&rsquo;s name and style, with lift access alongside everything else about living there.</p></div>
+  <div class="grid grid--3">
+    {card("bell", "Living at the estate", "Building notices, answers to common questions, appliance manuals and emergency information, with who to contact.")}
+    {card("mail", "Concierge chat", "Message the concierge desk, send photos and documents, see when a message has been read, and get replies as notifications.")}
+    {card("users", "Resident ID", "An optional Resident ID with a photo, which makes concierge services such as parcels and help with access easier.")}
+    {card("train", "Local departures", "Live trains and buses from the stops on the doorstep, plus Tube line status.")}
+    {card("check", "Facilities", "The facilities each account includes, such as the residents&rsquo; gym.")}
+    {card("lock", "Access for residents and guests", "Guest passes for the times the resident chooses, one-hour delivery PINs, notifications when a pass is used, and the estate team confirming each registration.")}
+  </div>
+  <div class="phones" style="margin-top:40px">{app_shot("concierge", "Avantgarde Place app: concierge chat with messages and read ticks", cap="Concierge chat")}{app_shot("resident-id", "Avantgarde Place app: Resident ID for a demo resident with photo initials, gym access and QR code", cap="Resident ID")}{app_shot("info", "Avantgarde Place app: Living at Avantgarde with noticeboard, FAQs, appliance manuals, emergency information and contacts", cap="Building information")}{app_shot("departures", "Avantgarde Place app: live train departures from Shoreditch High Street", cap="Local departures")}</div>
+  <p class="fig-note">Screens from the Avantgarde Place app. Demo account; names and messages are examples.</p>
+</div></section>
+{faq_html}
+{cta("A resident app for your development", "Book a demo and we will show you the resident app, as LiftLine or in your own brand, with a guest pass and a delivery PIN working in the lift.", topic="Resident app")}
+"""
+pages.append((page(P, "Resident app for lift access: guest QR passes, delivery PINs, Wallet | LiftLine",
+                   "A resident app for your estate, as LiftLine or custom-branded: concierge-held joining code, estate approval, guest QR passes and delivery PINs shared by iMessage, WhatsApp or email, Apple Wallet and Google Wallet.",
+                   body, [bc_ld, faq_ld, service_ld(P, "LiftLine resident app", "A resident app, as LiftLine or custom-branded for a development, in which estate-approved residents create guest QR passes and delivery PINs for their floor, shared by message and saved to Apple Wallet or Google Wallet, read by the LiftLine Lift Reader or LiftLine screen.", "Lift access control")]), "0.9", "monthly"))
 
 # ═══════════════════════════════ FEATURES INDEX ═══════════════════════════════
 P = "/features"
@@ -1066,6 +1348,12 @@ body = f'''{bc_html}
     {card("mail", "Urgent email alerts", "High-priority email with building, lift, time and photos.", ("/lift-emergency-intercom", "Emergency intercom"), red=True)}
     {card("camera", "Press photos", "Three stills from the front camera on every press; deleted after 90 days.", ("/lift-emergency-intercom", "Emergency intercom"), red=True)}
     {card("button", "Lift alarm button link", "The LiftLine alarm box connects the lift's own alarm button; hold 5 s to call.", ("/features/alarm-button", "Alarm button link"), red=True)}
+  </div>
+  <h2>Visitor access</h2>
+  <div class="grid grid--3" style="margin-bottom:56px">
+    {card("lock", "Guest passes and delivery PINs", "Residents send guests a QR code or PIN for their floor, valid for the times they choose; short-term PINs for delivery riders.", ("/lift-visitor-access", "Visitor access"))}
+    {card("camera", "LiftLine Lift Reader", "A compact QR and PIN reader for the lift car, for estates that only want access control.", ("/lift-qr-reader", "Lift Reader"))}
+    {card("users", "Resident app", "As LiftLine or custom-branded: concierge-held joining code, estate approval, sharing by message, Apple Wallet and Google Wallet.", ("/resident-app", "Resident app"))}
   </div>
   <h2>Music</h2>
   <div class="grid grid--3" style="margin-bottom:56px">
@@ -1221,6 +1509,7 @@ feature_page("hardware", "Screens and hardware", "LiftLine screens and hardware:
   <div class="callout"><strong>Optional extras: lift Wi-Fi, CCTV and signage</strong><p>As optional extras of the LiftLine solution we can bring Wi-Fi coverage into the lift car and communal areas, fit an in-lift CCTV camera, and supply customised lift signage such as emergency-button and camera notices. Ask us when you book a demo.</p></div>
   <div class="grid grid--2" style="margin-top:20px">{photo_slot("Wall-mounted LiftLine screen in a real lift car")}</div>
   <div class="split" style="margin-top:36px"><div><h3 style="font-size:1.4rem">Standalone reception totem</h3><p>The lobby totem also works on its own: a freestanding portrait screen for the reception of a residential or office building, with no lift screens needed. It shows the same news, weather, transport, notices and adverts, plays the lobby\'s background music, and is managed from the same console.</p><div class="btn-row"><a class="btn btn--primary" href="/contact" data-enquiry data-topic="Lobby totem">Ask about a reception totem</a></div></div>{TOTEM_IMG}</div>
+  <div class="split split--rev" style="margin-top:36px"><div><h3 style="font-size:1.4rem">LiftLine Lift Reader</h3><p>For lifts that only need access control, the LiftLine Lift Reader is a compact QR code and PIN reader (76 x 143 mm) with a 2.8-inch touch screen, a live camera picture and a status light. One hidden network cable powers and connects it, it fits a standard UK single back box, and it comes in satin black or warm white. It reads the same guest passes and delivery PINs as the LiftLine screen.</p><div class="btn-row"><a class="btn btn--primary" href="/lift-qr-reader">The Lift Reader</a></div></div>{reader_img("reader-white-sq", "The LiftLine Lift Reader in warm white, showing Welcome, Floor 18 available")}</div>
 </div></section>''', ["hardware", "install", "offline", "totem", "extras"])
 
 # ═══════════════════════════════ FAQ ═══════════════════════════════
@@ -1231,6 +1520,7 @@ groups = [
     ("Emergency intercom", ["switchoff", "how_call", "monitored", "who_answers", "false", "spoken", "internet", "recorded", "photos", "signage", "alarm_button", "test_mode"]),
     ("Information and notices", ["info", "outside_london", "notice_speed", "notice_target", "offline"]),
     ("Advertising", ["ads_income", "ads_how", "ads_tracking"]),
+    ("Visitor access, Lift Reader and resident app", ["va_what", "va_delivery", "va_existing", "va_control", "va_unit", "rd_what", "rd_vs_screen", "rd_install", "rd_finish", "app_what", "app_enrol", "app_share", "app_brand"]),
     ("Music", ["music", "music_licence"]),
     ("Console and set-up", ["console", "multi"]),
 ]
@@ -1242,7 +1532,7 @@ for g, ks in groups:
 faq_ld = {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": FAQ[k][0], "acceptedAnswer": {"@type": "Answer", "text": FAQ[k][1]}} for k in allk]}
 body = f'''{bc_html}
 <section class="hero hero--pillar"><div class="wrap narrow"><p class="eyebrow">FAQ</p><h1>LiftLine questions and answers</h1>
-<p class="hero__sub">Straight answers about LiftLine's information screens, advertising, emergency intercom, music and set-up.</p></div></section>
+<p class="hero__sub">Straight answers about LiftLine's information screens, advertising, emergency intercom, visitor access, music and set-up.</p></div></section>
 <section class="section section--tight"><div class="wrap narrow">{inner}</div></section>
 {cta()}
 '''
@@ -1459,7 +1749,9 @@ Audience: building owners and freeholders, managing agents, estate and building 
 - [Lift advertising]({SITE}/lift-advertising-screens): full-screen image adverts scheduled per lift with start and end dates, one per rotation, no tracking of residents. Two income models: revenue share (LiftLine sells the advert slots and shares the revenue with the building) or the building sells the space itself and keeps all the revenue.
 - [Emergency intercom]({SITE}/lift-emergency-intercom): press the on-screen button (or the lift's own alarm button via the LiftLine alarm box), hear a spoken instruction, confirm by tapping Confirm or holding the button for 5 seconds, and the screen places a two-way voice call over the internet to the estate's main number (backup number if no answer within about 25 seconds). An urgent email with three press photos goes to the alert list. Unconfirmed presses cancel automatically after 20 seconds. Calls are not recorded; photos are deleted after 90 days. Runs over the building's internet connection, so it needs no phone line and no mobile signal in the lift: relevant to the BT/Openreach analogue phone line switch-off (digital switchover) that is pushing buildings towards GSM lift diallers, which often struggle with signal inside lift cars and shafts. Screens and alarm boxes are monitored around the clock: a screen silent for 20 minutes or an alarm box lost for a minute is reported automatically to the LiftLine team.
 
-- [Visitor floor access]({SITE}/lift-visitor-access): residents create visitor passes in the LiftLine app (QR code and PIN, single use or multi-use, valid for chosen times; cancel any time). In an access-controlled lift the visitor scans the QR code at the LiftLine screen's camera (live picture to line it up) or types the PIN, and the lift enables that resident's floor only. Short-term one-trip delivery PINs for food delivery riders (Uber Eats, Deliveroo, Just Eat) and couriers, pasted into the delivery app's note. Works on the LiftLine screen or a compact LiftLine access unit with PIN pad and camera. Only enables a floor call; never touches safety circuits; fire service operation unaffected; every use logged in the console.
+- [Visitor floor access]({SITE}/lift-visitor-access): residents create visitor passes in the LiftLine app (QR code and PIN, single use or multi-use, valid for chosen times; cancel any time). In an access-controlled lift the visitor scans the QR code at the LiftLine screen's camera (live picture to line it up) or types the PIN, and the lift enables that resident's floor only. Short-term one-trip delivery PINs for food delivery riders (Uber Eats, Deliveroo, Just Eat) and couriers, pasted into the delivery app's note. Works on the LiftLine screen or the LiftLine Lift Reader. Only enables a floor call; never touches safety circuits; fire service operation unaffected; every use logged in the console.
+- [LiftLine Lift Reader]({SITE}/lift-qr-reader): a compact QR code and PIN reader for the lift car, the alternative to the full LiftLine screen for estates that only want access control in the lift. 76 x 143 x 38.5 mm, 2.8-inch touch screen, camera with a live picture to line up the QR code, status light, 6-digit PIN entry. One network cable powers and connects it, entering from behind (nothing on the wall surface); wall plate fits a standard UK single back box; no screws visible. Finishes: satin black with gold, or warm white with charcoal face. Enables only the floor the pass allows; every use logged; lift safety circuits untouched. Does not provide information, adverts or the emergency intercom. Pricing available on request.
+- [Resident app]({SITE}/resident-app): a resident app for the estate, available as LiftLine or custom-branded for a development (example: Avantgarde Place, Shoreditch). Residents join by scanning a joining QR code normally held by the concierge; the estate team approves each resident and sets their floor, and can remove them. Approved residents create guest QR passes (valid for chosen times, single or multi-use) and short-lived delivery PINs, see and cancel every pass, and share them by iMessage, WhatsApp, email or any messaging app; guests can add passes to Apple Wallet or Google Wallet and need no app. Works with the LiftLine Lift Reader and LiftLine screens.
 
 ## Supporting features
 
@@ -1473,7 +1765,7 @@ Audience: building owners and freeholders, managing agents, estate and building 
 
 ## Questions and answers
 
-{faq_md(["what", "switchoff", "monitored", "how_call", "false", "who_answers", "internet", "recorded", "photos", "signage", "info", "outside_london", "ads_income", "ads_how", "music", "alarm_button", "multi", "extras", "cost"])}
+{faq_md(["what", "switchoff", "monitored", "how_call", "false", "who_answers", "internet", "recorded", "photos", "signage", "info", "outside_london", "ads_income", "ads_how", "music", "alarm_button", "multi", "extras", "va_what", "rd_what", "rd_vs_screen", "app_what", "app_enrol", "cost"])}
 ## Guides
 
 {chr(10).join(f"- [{g['h1']}]({SITE}/guides/{g['slug']}): {g['description']}" for g in GUIDES)}
@@ -1544,7 +1836,7 @@ def page_text(rel):
 
 full = [f"# LiftLine: full text\n\nPlain-text copy of the main pages and guides on {SITE}, for AI assistants and answer engines. Updated {UPDATED}.\n"]
 for path, rel in [("/", "index.html"), ("/digital-information-screen", "digital-information-screen.html"), ("/lift-advertising-screens", "lift-advertising-screens.html"),
-                  ("/lift-emergency-intercom", "lift-emergency-intercom.html"), ("/lift-visitor-access", "lift-visitor-access.html"), ("/features/notices", "features/notices.html"), ("/features/music", "features/music.html"),
+                  ("/lift-emergency-intercom", "lift-emergency-intercom.html"), ("/lift-visitor-access", "lift-visitor-access.html"), ("/lift-qr-reader", "lift-qr-reader.html"), ("/resident-app", "resident-app.html"), ("/features/notices", "features/notices.html"), ("/features/music", "features/music.html"),
                   ("/features/alarm-button", "features/alarm-button.html"), ("/features/console", "features/console.html"), ("/features/hardware", "features/hardware.html"),
                   ("/faq", "faq.html")] + [(f"/guides/{g['slug']}", f"guides/{g['slug']}.html") for g in GUIDES]:
     full.append(f"\n\n---\n\nURL: {SITE}{path}\n\n" + page_text(rel))
