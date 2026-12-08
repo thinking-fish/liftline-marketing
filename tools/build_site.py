@@ -183,8 +183,12 @@ FAQ = {
                 "Residents use the LiftLine app to create visitor passes: a QR code and a PIN, single use or multi-use, valid for the times they choose. In the lift, the visitor holds the QR code up to the LiftLine screen's camera or types the PIN, and the lift lets them select that resident's floor."),
     "va_delivery": ("Can food delivery riders get to a resident's floor?",
                 "Yes. A resident can create a short-term delivery PIN in the app, for example valid for 30 minutes and one trip, and paste it into the note on Uber Eats, Deliveroo or any other delivery app. The rider types it into the lift screen and can reach that floor only."),
+    "va_problem": ("Why do residents' guests need a pass for the lift?",
+                "In many modern buildings the lift is access-controlled, so it only goes to a floor when a resident presents their fob. That means a resident has to come down to collect each guest, or the concierge has to walk the guest to the lift and present a fob to select the right floor. With LiftLine, residents issue guest passes from the app instead, so guests arrive on their own, seamlessly and without fuss, and the concierge stays free for everyone else."),
+    "va_estate": ("Can a guest pass open the building's doors as well as the lift?",
+                "In some installations, yes. LiftLine implementations have gone as far as estate-wide access: the same guest pass lets the guest in through the entrance doors, through internal doors and into the lift, straight to the resident's apartment, and the resident gets an in-app and push notification at each point. What is possible depends on the building's existing access control, which we survey first."),
     "va_existing": ("Does it work with lifts that already restrict floors to residents?",
-                "Yes. Where a lift already limits floors to residents with fobs, LiftLine adds visitor access alongside it. Where there is no restriction yet, it can be added as part of the installation, wired in by your lift contractor. LiftLine only enables a floor call; it never touches the lift's safety circuits, and fire service and emergency operation work as before."),
+                "Yes. Where a lift already limits floors to residents with fobs, LiftLine adds guest passes alongside it. Where there is no restriction yet, it can be added as part of the installation, wired in by your lift contractor. LiftLine only enables a floor call; it never touches the lift's safety circuits, and fire service and emergency operation work as before."),
     "va_control": ("Can a pass be cancelled, and is there a record?",
                 "Residents can cancel a pass at any time in the app, and it stops working at once. Every use is logged, so the estate manager can see in the console which pass was used, in which lift and when."),
     "va_unit": ("Do I need a LiftLine screen in the lift to use visitor access?",
@@ -210,7 +214,9 @@ FAQ = {
     "cost": ("How much does LiftLine cost?",
              "Pricing available on request. It depends on the number of lifts and which features you use, so book a demo or send an enquiry and we will quote for your building."),
     "switchoff": ("Our lift phone line is being switched off. What are the options?",
-                  "BT and Openreach are switching off the old analogue (copper) telephone network, so lift emergency diallers that depend on a landline need a new way to connect. The usual options are: move the existing dialler onto a digital line, fit a mobile-network (GSM or 4G) autodialler, or use an internet-based intercom such as LiftLine. If you choose a mobile autodialler, check the signal inside the lift car and the shaft first, as it is often weak or absent, especially in tall buildings. LiftLine's two-way intercom runs over the building's internet connection from the screen in the lift, and its screens and alarm boxes are checked automatically around the clock, so a fault is reported to us rather than discovered when someone is trapped."),
+                  "BT and Openreach are switching off the old analogue (copper) telephone network, so lift emergency diallers that depend on a landline need a new way to connect. The usual options are: move the existing dialler onto a digital line, fit a mobile-network (GSM or 4G) autodialler with a SIM card, or use an internet-based intercom such as LiftLine. If you choose a mobile autodialler, check the signal inside the lift car and the shaft first, as it is often weak or absent, especially in tall buildings, and remember that the SIM and its contract then have to be maintained, renewed and monitored. LiftLine does not use SIM cards: its two-way intercom uses Voice over IP over the building's internet connection from the screen in the lift, with high-quality audio, and its screens and alarm boxes are monitored 24/7, so a fault is reported to us rather than discovered when someone is trapped."),
+    "no_sim": ("Does the LiftLine emergency intercom use a SIM card?",
+                "No. LiftLine does not use SIM cards. A SIM in a lift has to be maintained, its contract renewed and its signal monitored, signal inside a lift car and shaft is often weak or absent, and local mobile network problems and outages are outside anyone's control. LiftLine's emergency intercom uses Voice over IP over the building's internet connection instead, for a dependable, always-on connection, high-quality two-way audio, and monitoring 24/7: if a screen or alarm box stops reporting, our team is alerted automatically."),
     "monitored": ("How do you know the LiftLine emergency intercom is working?",
                   "Automated checks run around the clock. Every LiftLine screen reports in regularly; if one stops reporting for 20 minutes (screen off, app closed or no internet connection), our team is alerted automatically, and again when it comes back. A LiftLine alarm box sends a heartbeat every five seconds; if it is lost for a minute, the screen reports it and we are emailed. The console also shows each screen's last contact and warns if its volume is low or its microphone or camera is blocked, which would stop the call working properly."),
     "extras": ("Can LiftLine provide Wi-Fi or CCTV in the lift?",
@@ -480,7 +486,7 @@ PRODUCT_LD = {
     "operatingSystem": "Supplied LiftLine screens; web console in any modern browser",
     "description": "LiftLine is a connected screen for the lifts of residential buildings: a digital information screen (news, weather, TfL status and departures, building notices), full-screen advertising that earns income for the building, and a two-way emergency intercom over the internet with spoken guidance, false-alarm protection, press photos and urgent email alerts. Optional background radio and a link to the lift's own alarm button. Managed from a multi-estate web console.",
     "featureList": [
-        "Two-way emergency intercom over the internet to a nominated phone number, with backup number; no phone line or GSM signal needed",
+        "Two-way emergency intercom using Voice over IP to a nominated phone number, with backup number; no SIM cards, phone line or GSM signal needed",
         "Around-the-clock monitoring: alerts when a screen stops reporting or an alarm box goes offline",
         "Spoken guidance and false-alarm protection: confirm by tapping Confirm or holding the button for 5 seconds; unconfirmed presses cancel after 20 seconds",
         "Three still photos from the front camera on every emergency press, attached to an urgent email",
@@ -625,9 +631,9 @@ pages = []  # (path, priority, changefreq)
 VISITOR_HOME = f'''<section class="section" id="visitor-access"><div class="wrap">
   <div class="split split--rev">
     <div>
-      <p class="eyebrow">New · Visitor floor access</p>
-      <h2>Visitors, cleaners and delivery riders, straight to the right floor</h2>
-      <p>Residents create a QR code or PIN in the LiftLine app, single use or multi-use, for the times they choose. The visitor scans it or types it in the lift, and the lift takes them to that resident&rsquo;s floor. Short-term delivery PINs mean Uber Eats and Deliveroo riders no longer get stuck in the lobby.</p>
+      <p class="eyebrow">New · Guest passes</p>
+      <h2>Guests straight to the right floor, without anyone coming down</h2>
+      <p>In access-controlled lifts, residents usually have to come down to collect guests, or the concierge walks them to the lift and presents a fob. With LiftLine, residents issue guest passes from the app: the guest scans a QR code or types a PIN in the lift and goes straight up. In some installations the same pass opens the entrance and internal doors too, and the resident is notified at each point. Short-term delivery PINs mean riders no longer get stuck in the lobby.</p>
       <div class="btn-row"><a class="btn btn--primary" href="/lift-visitor-access">Visitor access</a><a class="btn btn--ghost" href="/contact" data-enquiry data-topic="Visitor access">Ask about it</a></div>
     </div>
     <figure class="totem-fig"><img src="/assets/access/lift-scan.webp" srcset="/assets/access/lift-scan-800.webp 800w, /assets/access/lift-scan.webp 1536w" sizes="(max-width: 900px) 100vw, 560px" width="1536" height="1024" loading="lazy" alt="Illustration: a visitor scanning a QR code on the LiftLine screen in a lift"><figcaption>Illustration</figcaption></figure>
@@ -710,7 +716,7 @@ home = f'''
     <a class="pillar" href="/lift-advertising-screens"><div class="pillar__media" style="background:var(--navy-2);padding:18px">{ADMOCK.replace('class="admock"', 'class="admock" style="box-shadow:none;padding:0;max-width:220px"')}</div>
       <div class="pillar__body"><div class="pillar__num">02 · INCOME</div><h3>Advertising revenue for the building</h3><p>Full-screen adverts turn lift journeys into income. Let LiftLine sell the slots and share the revenue, or sell the space yourself and keep it all.</p><span class="pillar__more">Lift advertising &rarr;</span></div></a>
     <a class="pillar" href="/lift-emergency-intercom"><div class="pillar__media" style="background:#1a0b0b;padding:18px"><div style="width:220px">{EC_MINI}</div></div>
-      <div class="pillar__body"><div class="pillar__num">03 · SAFETY</div><h3>Two-way emergency intercom</h3><p>Press, confirm, and the screen calls your chosen number over the internet: no phone line or mobile signal needed, and monitored around the clock. Urgent email with photos, spoken guidance and false-alarm protection.</p><span class="pillar__more">Emergency intercom &rarr;</span></div></a>
+      <div class="pillar__body"><div class="pillar__num">03 · SAFETY</div><h3>Two-way emergency intercom</h3><p>Press, confirm, and the screen calls your chosen number using Voice over IP: no SIM cards, no phone line and no mobile signal needed, and monitored around the clock. Urgent email with photos, spoken guidance and false-alarm protection.</p><span class="pillar__more">Emergency intercom &rarr;</span></div></a>
   </div>
 </div></section>
 
@@ -919,15 +925,15 @@ pages.append((page(P, "Lift advertising screens: income for your building | Lift
 # ═══════════════════════════════ PILLAR 3: EMERGENCY ═══════════════════════════════
 P = "/lift-emergency-intercom"
 bc_html, bc_ld = breadcrumbs([("/", "Home"), (P, "Emergency intercom")])
-faq_html, faq_ld = faq_block(["switchoff", "how_call", "monitored", "who_answers", "false", "spoken", "internet", "recorded", "photos", "signage", "alarm_button", "test_mode", "cost"])
+faq_html, faq_ld = faq_block(["no_sim", "switchoff", "how_call", "monitored", "who_answers", "false", "spoken", "internet", "recorded", "photos", "signage", "alarm_button", "test_mode", "cost"])
 body = f'''{bc_html}
 <section class="hero hero--pillar"><div class="wrap hero__grid">
   <div>
     <p class="eyebrow">Pillar 03 · Emergency intercom</p>
     <h1>A two-way emergency intercom in the lift, over the internet</h1>
-    <p class="hero__sub">A passenger presses the emergency button on the LiftLine screen, or the lift's own alarm button, confirms, and is put through by voice to the number you choose. At the same moment an urgent email with photos goes to your team.</p>
+    <p class="hero__sub">A passenger presses the emergency button on the LiftLine screen, or the lift's own alarm button, confirms, and is put through by voice to the number you choose. No SIM cards and no mobile signal: the call uses Voice over IP over the building's connection. At the same moment an urgent email with photos goes to your team.</p>
     <div class="btn-row"><a class="btn btn--primary" href="/contact" data-enquiry data-topic="Emergency intercom">Book a demo</a><a class="btn btn--ghost" href="#flow">How a call works</a></div>
-    {trust(["No phone line or GSM signal needed", "Monitored around the clock", "Spoken guidance", "False-alarm protection"])}
+    {trust(["No SIM cards", "No phone line needed", "Voice over IP, high-quality audio", "Monitored 24/7", "False-alarm protection"])}
   </div>
   <div class="hero__media"><div style="max-width:380px;margin:0 auto">{EC_CONFIRM}</div></div>
 </div></section>
@@ -936,12 +942,24 @@ body = f'''{bc_html}
   <div class="section__head"><p class="eyebrow">Benefits</p><h2>Why add an emergency intercom to the lift screen?</h2></div>
   <div class="grid grid--3">
     {card("phone", "Speak to a real person", "A two-way voice call from the lift to the number you nominate: concierge, managing agent, lift company or monitoring centre. A backup number is tried if nobody answers.", red=True)}
-    {card("wifi", "Works over the internet", "The call goes over the building's internet connection from the screen already in the lift. No extra phone line to the lift car.", red=True)}
+    {card("wifi", "Voice over IP, no SIM card", "The call uses Voice over IP over the building's internet connection from the screen already in the lift: high-quality audio, no SIM card and no extra phone line to the lift car.", red=True)}
     {card("voice", "Spoken guidance", "A calm spoken instruction tells the passenger exactly what to do, and a second message confirms the call is being made.", red=True)}
     {card("shield", "False-alarm protection", "One press calls nobody. The passenger confirms by tapping Confirm or holding the button for five seconds; unconfirmed presses cancel after 20 seconds.", red=True)}
     {card("mail", "Urgent email alerts", "A high-priority email names the building, lift and time, who is being called, and attaches the photos from the press.", red=True)}
     {card("camera", "Press photos and signage", "Three still photos from the screen's front camera on every press, so you can see what is happening and trace misuse. We can supply customised lift signage on request, such as emergency-button and camera notices.", red=True)}
   </div>
+</div></section>
+
+<section class="section" id="no-sim"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">No SIM cards</p><h2>Why we don&rsquo;t use SIM cards</h2>
+  <p class="lede">Many lift emergency diallers rely on a SIM card and the mobile network. LiftLine deliberately does not, because a SIM in a lift brings problems that nobody in the building can fix.</p></div>
+  <div class="grid grid--3">
+    {card("refresh", "SIMs need looking after", "A SIM and its contract have to be maintained and renewed, and someone has to monitor that it still works. When a contract lapses or a SIM is deactivated, the dialler can fail silently.", red=True)}
+    {card("signal", "Weak or no signal in lifts", "A lift car is a metal box in a concrete shaft. Mobile signal there is often weak or absent, and it can change as the car moves between floors.", red=True)}
+    {card("shield", "Outages outside anyone&rsquo;s control", "Local mobile network problems, mast faults and outages are outside the building&rsquo;s control, and ours, and they rarely announce themselves.", red=True)}
+  </div>
+  <div class="callout"><strong>What LiftLine uses instead: Voice over IP</strong>
+  <p>The emergency call uses Voice over IP over the building&rsquo;s internet connection to the lift, from the LiftLine screen already in the car. That gives a dependable, always-on connection, high-quality two-way audio, and monitoring 24/7: every screen and alarm box reports in automatically, and our team is alerted if one goes quiet.</p></div>
 </div></section>
 
 <section class="section section--navy" id="switch-off"><div class="wrap">
@@ -951,12 +969,12 @@ body = f'''{bc_html}
   <div class="grid grid--3">
     <div class="card"><h3>Mobile signal and lifts don't mix well</h3><p>Mobile autodiallers have proved unreliable in practice. A lift car is a metal box in a concrete shaft, and signal there is often weak or absent, especially in tall buildings and even in some smaller ones.</p></div>
     <div class="card"><h3>Fitted and forgotten</h3><p>An autodialler is often installed and then left. In our surveys we have found that the existing emergency diallers in buildings where LiftLine has been fitted were unmonitored and unmanaged, and some had not worked since they were installed.</p></div>
-    <div class="card"><h3>Faults found before they matter</h3><p>LiftLine's two-way intercom runs over the building's internet connection, and we have tested it end to end and found it effective and reliable. Its screens and alarm boxes are checked automatically around the clock, so a fault is reported to us rather than discovered when someone is trapped.</p></div>
+    <div class="card"><h3>Faults found before they matter</h3><p>LiftLine's two-way intercom uses Voice over IP over the building's internet connection, with no SIM card, and we have tested it end to end and found it effective and reliable. Its screens and alarm boxes are checked automatically around the clock, so a fault is reported to us rather than discovered when someone is trapped.</p></div>
   </div>
   <div class="split" style="margin-top:44px;align-items:start">
     <div>
       <h3 style="font-size:1.4rem">Looking for a lift autodialler replacement?</h3>
-      <p>LiftLine puts a two-way emergency intercom on the screen already in the lift, so it does not depend on a phone line or on mobile signal inside the lift car. It works anywhere the building has an internet connection to the lift.</p>
+      <p>LiftLine puts a two-way emergency intercom on the screen already in the lift. There is no SIM card to maintain and no dependence on a phone line or on mobile signal inside the lift car: the call uses Voice over IP, with high-quality audio, anywhere the building has an internet connection to the lift.</p>
       <div class="btn-row"><a class="btn btn--light" href="/contact" data-enquiry data-topic="Emergency intercom">Ask about the switchover</a></div>
     </div>
     <div>
@@ -995,7 +1013,8 @@ body = f'''{bc_html}
 <section class="section section--paper"><div class="wrap narrow">
   <h2>LiftLine emergency intercom: the facts</h2>
   <table class="facts">
-    <tr><th scope="row">How the call travels</th><td>Two-way voice over the internet from the lift's LiftLine screen (its microphone and speaker) to an ordinary UK phone number.</td></tr>
+    <tr><th scope="row">How the call travels</th><td>Two-way Voice over IP from the lift's LiftLine screen (its microphone and speaker) to an ordinary UK phone number, with high-quality audio.</td></tr>
+    <tr><th scope="row">SIM card</th><td>None. LiftLine does not use SIM cards, so there is no SIM or mobile contract to maintain, renew or monitor, and no reliance on mobile signal in the lift.</td></tr>
     <tr><th scope="row">Who is called</th><td>A main number and an optional backup, set per estate. UK mobiles and landlines; premium-rate numbers are refused.</td></tr>
     <tr><th scope="row">Starting a call</th><td>On-screen emergency button, or the lift's alarm button via the LiftLine alarm box.</td></tr>
     <tr><th scope="row">Confirming</th><td>Tap Confirm, or hold the button for at least five seconds. Unconfirmed presses cancel automatically after 20 seconds.</td></tr>
@@ -1005,9 +1024,9 @@ body = f'''{bc_html}
     <tr><th scope="row">Signage</th><td>Customised lift signage on request, for example how to use the emergency button and a notice that the camera takes photos when it is pressed.</td></tr>
     <tr><th scope="row">Recording</th><td>Calls are not recorded. Presses, confirmations and call outcomes are kept in an audit log.</td></tr>
     <tr><th scope="row">Music</th><td>Any background music stops the moment the button is pressed and resumes a few seconds after the emergency ends.</td></tr>
-    <tr><th scope="row">Monitoring</th><td>Automated checks around the clock: our team is alerted if a screen stops reporting for 20 minutes or an alarm box is lost for a minute, and again when it recovers.</td></tr>
+    <tr><th scope="row">Monitoring</th><td>Automated checks 24/7: our team is alerted if a screen stops reporting for 20 minutes or an alarm box is lost for a minute, and again when it recovers.</td></tr>
     <tr><th scope="row">Health checks</th><td>The console warns if a screen's volume is low, or its microphone or camera is blocked, and shows each alarm box's status.</td></tr>
-    <tr><th scope="row">Phone line</th><td>None needed. The call runs over the building's internet connection, so it does not depend on the analogue phone network or on mobile signal in the lift.</td></tr>
+    <tr><th scope="row">Phone line</th><td>None needed. The call runs over the building's internet connection, so it does not depend on the analogue phone network, a SIM card or mobile signal in the lift.</td></tr>
     <tr><th scope="row">Testing</th><td>Test mode marks calls and emails as a test. The on-screen button can be hidden where an alarm box is fitted.</td></tr>
   </table>
   <div class="grid grid--2" style="margin:28px 0">{photo_slot("Emergency button on a real lift screen")}{photo_slot("Lift alarm button with LiftLine signage")}</div>
@@ -1018,7 +1037,7 @@ body = f'''{bc_html}
 {cta("Add a way to call for help to every lift", "Book a demo and we will place a test call from a LiftLine screen, show you the alert email and photos, and talk through who should answer for your building.", topic="Emergency intercom")}
 '''
 pages.append((page(P, "Lift emergency intercom over the internet | LiftLine",
-                   "A two-way lift emergency intercom over the internet, monitored around the clock: no phone line or GSM signal needed. Spoken guidance, false-alarm protection, urgent alerts with photos.",
+                   "A two-way lift emergency intercom using Voice over IP, monitored 24/7: no SIM cards, no phone line, no reliance on mobile signal. High-quality audio, spoken guidance, false-alarm protection, urgent alerts with photos.",
                    body, [bc_ld, faq_ld, service_ld(P, "LiftLine emergency intercom", "A two-way emergency voice call over the internet from the lift's LiftLine screen to a nominated UK phone number, with backup number, spoken guidance, confirmation to prevent false alarms, press photos and urgent email alerts.", "Lift emergency communication")],
                    og_image="og-emergency.jpg"), "0.9", "monthly"))
 
@@ -1032,29 +1051,50 @@ def photo(name, alt, eager=False):
 
 P = "/lift-visitor-access"
 bc_html, bc_ld = breadcrumbs([("/", "Home"), (P, "Visitor access")])
-faq_html, faq_ld = faq_block(["va_what", "va_delivery", "va_existing", "va_control", "va_unit", "app_enrol", "app_share"])
+faq_html, faq_ld = faq_block(["va_problem", "va_what", "va_estate", "va_delivery", "va_existing", "va_control", "va_unit", "app_enrol", "app_share"])
 body = f'''{bc_html}
 <section class="hero hero--pillar"><div class="wrap hero__grid">
   <div>
-    <p class="eyebrow">New · Visitor floor access</p>
-    <h1>Let visitors reach a resident&rsquo;s floor, without a fob</h1>
-    <p class="hero__sub">In buildings where the lift only takes residents to their own floors, guests, cleaners and delivery riders get stuck in the lobby. With LiftLine, residents send a visitor a QR code or PIN from their phone. The visitor scans it or types it in the lift, and the lift takes them to that floor.</p>
+    <p class="eyebrow">New · Guest passes</p>
+    <h1>Guests straight to the right floor, without anyone coming down</h1>
+    <p class="hero__sub">In modern buildings with access control in the lift, residents have to come down to collect their guests, or the concierge has to walk each guest to the lift and present a fob for the right floor. With LiftLine, residents issue guest passes from the app: a QR code or PIN that takes the guest up to their floor, for a seamless, frictionless arrival.</p>
     <div class="btn-row"><a class="btn btn--primary" href="/contact" data-enquiry data-topic="Visitor access">Ask about visitor access</a><a class="btn btn--ghost" href="#how">How it works</a></div>
-    {trust(["QR code or PIN", "Single use or multi-use", "Short-term delivery PINs", "Cancel any time"])}
+    {trust(["Guest passes from the app", "QR code or PIN", "Short-term delivery PINs", "Estate-wide access in some installations"])}
   </div>
   <div class="hero__media">{photo("lift-scan", "Illustration: a visitor holding a QR code on her phone up to the LiftLine screen in a lift", eager=True)}</div>
 </div></section>
 
-<section class="section section--paper" id="how"><div class="wrap">
-  <div class="section__head"><p class="eyebrow">How it works</p><h2>Three steps, no fob, no waiting in reception</h2></div>
+<section class="section section--paper" id="problem"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">The problem</p><h2>Access-controlled lifts make every guest a job for someone</h2>
+  <p class="lede">Lifts that only go to a floor when a resident presents a fob keep buildings secure, but they leave guests stuck in the lobby.</p></div>
   <div class="grid grid--3">
-    {card("users", "1. The resident creates a pass", "In the LiftLine app the resident names the visitor, chooses single use or multi-use and the times it is valid, and shares it by message. The pass carries a QR code and a PIN.")}
+    {card("users", "Residents come down", "A resident expecting a guest has to go down to the lobby, collect them and ride back up with them, every time.")}
+    {card("lock", "The concierge walks them up", "Or the concierge leaves the desk, walks the guest to the lift and presents a fob to select the right floor.")}
+    {card("check", "Guest passes fix it", "Residents issue a guest pass from the app. The guest scans it or types the PIN in the lift and goes straight up: seamless and frictionless for everyone.")}
+  </div>
+</div></section>
+
+<section class="section" id="how"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">How it works</p><h2>Three steps, nobody waiting in reception</h2></div>
+  <div class="grid grid--3">
+    {card("users", "1. The resident issues a guest pass", "In the LiftLine app the resident names the guest, chooses single use or multi-use and the times it is valid, and shares it by message. The pass carries a QR code and a PIN.")}
     {card("camera", "2. The visitor scans or types", "In the lift, the visitor holds the QR code up to the screen&rsquo;s camera, with a live picture to line it up, or types the PIN on the keypad.")}
     {card("check", "3. The lift goes to that floor", "LiftLine checks the pass and enables that one floor for the trip. A single-use pass then stops working; a multi-use pass works until it expires.")}
   </div>
 </div></section>
 
-<section class="section"><div class="wrap">
+<section class="section section--navy" id="estate-wide"><div class="wrap">
+  <div class="section__head"><p class="eyebrow">Estate-wide access</p><h2>From the front door to the apartment, on one guest pass</h2>
+  <p class="lede">Our implementations have gone as far as estate-wide access. In some installations the same guest pass lets the guest in through the entrance doors, through internal doors and into the lift, straight to the resident&rsquo;s apartment.</p></div>
+  <div class="grid grid--3">
+    <div class="card"><h3>Entrance doors</h3><p>The guest scans their pass at the building entrance and the door opens for them, within the times the resident chose.</p></div>
+    <div class="card"><h3>Internal doors and lifts</h3><p>The same pass opens the internal doors on the way and enables the lift to the resident&rsquo;s floor, and nowhere else.</p></div>
+    <div class="card"><h3>The resident is notified</h3><p>At each point the resident gets an in-app and push notification, so they know exactly when their guest has arrived and where they are.</p></div>
+  </div>
+  <p class="fig-note" style="margin-top:20px;color:#B8C7DA">What is possible depends on each building&rsquo;s existing doors and access control, which we survey first.</p>
+</div></section>
+
+<section class="section section--paper"><div class="wrap">
   <div class="section__head"><p class="eyebrow">The LiftLine resident app</p><h2>Visitor passes in a few taps</h2>
   <p class="lede">Residents control who can reach their floor and when. They send passes by iMessage, WhatsApp, email or any messaging app, guests can add them to Apple Wallet or Google Wallet, and every pass can be cancelled at once from the app.</p></div>
   <div class="phones">{phone_shot("create", "Resident app: creating a single-use visitor pass for Floor 12, valid today 14:00 to 18:00")}{phone_shot("pass", "Resident app: a visitor pass showing a QR code and a six-digit PIN")}{phone_shot("delivery", "Resident app: a 30-minute delivery PIN for a food delivery rider")}</div>
@@ -1070,7 +1110,7 @@ body = f'''{bc_html}
   <p class="fig-note">Right: Avantgarde Place, a custom-branded estate app. Demo account.</p>
 </div></section>
 
-<section class="section section--paper"><div class="wrap">
+<section class="section"><div class="wrap">
   <div class="split">
     <div>
       <p class="eyebrow">Food and parcel deliveries</p>
@@ -1086,7 +1126,7 @@ body = f'''{bc_html}
   </div>
 </div></section>
 
-<section class="section"><div class="wrap">
+<section class="section section--paper"><div class="wrap">
   <div class="section__head"><p class="eyebrow">In the lift</p><h2>On the LiftLine screen, or the Lift Reader</h2>
   <p class="lede">Visitors scan or type on the LiftLine screen already in the lift. For lifts that only need access control, the compact LiftLine Lift Reader, with its own touch screen and camera, does the same job.</p></div>
   <div class="device-row">
@@ -1104,7 +1144,7 @@ body = f'''{bc_html}
   </div>
 </div></section>
 
-<section class="section section--paper"><div class="wrap">
+<section class="section"><div class="wrap">
   <div class="section__head"><p class="eyebrow">Control and safety</p><h2>Built for managed residential buildings</h2></div>
   <div class="grid grid--3">
     {card("calendar", "Time windows", "Passes are valid only between the times the resident sets. Multi-use passes suit cleaners, carers and regular visitors.")}
@@ -1112,14 +1152,14 @@ body = f'''{bc_html}
     {card("refresh", "Cancel instantly", "Residents cancel a pass in the app and it stops working straight away.")}
     {card("list", "Full audit trail", "Every scan and PIN is logged with the lift and time, visible to the estate manager in the LiftLine console.")}
     {card("shield", "Safety circuits untouched", "LiftLine only enables a floor call. Fire service and emergency operation work exactly as before. Your lift contractor wires it in.")}
-    {card("users", "Works with resident fobs", "Where floors are already restricted to residents, visitor access runs alongside the existing fobs.")}
+    {card("users", "Works with resident fobs", "Where floors are already restricted to residents, guest passes run alongside the existing fobs, so residents keep using theirs.")}
   </div>
 </div></section>
 {faq_html}
-{cta("Give your residents visitor access to their floor", "Book a demo and we will show you the resident app, a visitor pass and a delivery PIN working in the lift, and talk through your building&rsquo;s lifts and access control.", topic="Visitor access")}
+{cta("Let residents issue guest passes", "Book a demo and we will show you the resident app, a guest pass and a delivery PIN working in the lift, and talk through your building&rsquo;s lifts and access control.", topic="Visitor access")}
 '''
 pages.append((page(P, "Lift visitor access: QR codes and PINs for residents' floors | LiftLine",
-                   "Residents send visitors a QR code or PIN from the LiftLine app, single use or multi-use, and the lift takes them to that floor. Short-term delivery PINs for food delivery riders.",
+                   "No more coming down to collect guests: residents issue guest passes from the LiftLine app and the lift takes the guest to their floor. Estate-wide door and lift access in some installations. Delivery PINs too.",
                    body, [bc_ld, faq_ld, service_ld(P, "LiftLine visitor floor access", "Visitor passes created by residents in the LiftLine app (QR code and PIN, single use or multi-use, time-limited) that let a visitor or delivery rider select the resident's floor in an access-controlled lift.", "Lift access control")]), "0.9", "monthly"))
 
 
@@ -1232,7 +1272,7 @@ body = f"""{bc_html}
   <div>
     <p class="eyebrow">The LiftLine resident app</p>
     <h1>A resident app for your estate, as LiftLine or in your own brand</h1>
-    <p class="hero__sub">The resident app is how lift access works day to day. The estate decides who joins. Approved residents create guest QR passes and delivery PINs for their own floor, send them by iMessage, WhatsApp or email, and their guests can keep them in Apple Wallet or Google Wallet.</p>
+    <p class="hero__sub">No more coming down to collect guests, or asking the concierge to walk them to the lift. The resident app is how lift access works day to day. The estate decides who joins. Approved residents create guest QR passes and delivery PINs for their own floor, send them by iMessage, WhatsApp or email, and their guests can keep them in Apple Wallet or Google Wallet.</p>
     <div class="btn-row"><a class="btn btn--primary" href="/contact" data-enquiry data-topic="Resident app">Ask about the resident app</a><a class="btn btn--ghost" href="#example">See an example</a></div>
     {trust(["Estate approves every resident", "Guest passes and delivery PINs", "Apple Wallet and Google Wallet", "Your brand, or LiftLine"])}
   </div>
@@ -1517,10 +1557,10 @@ P = "/faq"
 bc_html, bc_ld = breadcrumbs([("/", "Home"), (P, "FAQ")])
 groups = [
     ("About LiftLine", ["what", "who", "cost", "install", "hardware", "totem", "extras"]),
-    ("Emergency intercom", ["switchoff", "how_call", "monitored", "who_answers", "false", "spoken", "internet", "recorded", "photos", "signage", "alarm_button", "test_mode"]),
+    ("Emergency intercom", ["no_sim", "switchoff", "how_call", "monitored", "who_answers", "false", "spoken", "internet", "recorded", "photos", "signage", "alarm_button", "test_mode"]),
     ("Information and notices", ["info", "outside_london", "notice_speed", "notice_target", "offline"]),
     ("Advertising", ["ads_income", "ads_how", "ads_tracking"]),
-    ("Visitor access, Lift Reader and resident app", ["va_what", "va_delivery", "va_existing", "va_control", "va_unit", "rd_what", "rd_vs_screen", "rd_install", "rd_finish", "app_what", "app_enrol", "app_share", "app_brand"]),
+    ("Visitor access, Lift Reader and resident app", ["va_problem", "va_what", "va_estate", "va_delivery", "va_existing", "va_control", "va_unit", "rd_what", "rd_vs_screen", "rd_install", "rd_finish", "app_what", "app_enrol", "app_share", "app_brand"]),
     ("Music", ["music", "music_licence"]),
     ("Console and set-up", ["console", "multi"]),
 ]
@@ -1747,9 +1787,9 @@ Audience: building owners and freeholders, managing agents, estate and building 
 
 - [Digital information screen]({SITE}/digital-information-screen): live news with a scrolling ticker, weather with a seven-day forecast, London Underground/Overground/Elizabeth line/DLR status, live train and bus departures, and building notices, in a cloud-controlled rotation.
 - [Lift advertising]({SITE}/lift-advertising-screens): full-screen image adverts scheduled per lift with start and end dates, one per rotation, no tracking of residents. Two income models: revenue share (LiftLine sells the advert slots and shares the revenue with the building) or the building sells the space itself and keeps all the revenue.
-- [Emergency intercom]({SITE}/lift-emergency-intercom): press the on-screen button (or the lift's own alarm button via the LiftLine alarm box), hear a spoken instruction, confirm by tapping Confirm or holding the button for 5 seconds, and the screen places a two-way voice call over the internet to the estate's main number (backup number if no answer within about 25 seconds). An urgent email with three press photos goes to the alert list. Unconfirmed presses cancel automatically after 20 seconds. Calls are not recorded; photos are deleted after 90 days. Runs over the building's internet connection, so it needs no phone line and no mobile signal in the lift: relevant to the BT/Openreach analogue phone line switch-off (digital switchover) that is pushing buildings towards GSM lift diallers, which often struggle with signal inside lift cars and shafts. Screens and alarm boxes are monitored around the clock: a screen silent for 20 minutes or an alarm box lost for a minute is reported automatically to the LiftLine team.
+- [Emergency intercom]({SITE}/lift-emergency-intercom): press the on-screen button (or the lift's own alarm button via the LiftLine alarm box), hear a spoken instruction, confirm by tapping Confirm or holding the button for 5 seconds, and the screen places a two-way voice call over the internet to the estate's main number (backup number if no answer within about 25 seconds). An urgent email with three press photos goes to the alert list. Unconfirmed presses cancel automatically after 20 seconds. Calls are not recorded; photos are deleted after 90 days. Runs over the building's internet connection, so it needs no SIM card, no phone line and no mobile signal in the lift: relevant to the BT/Openreach analogue phone line switch-off (digital switchover) that is pushing buildings towards GSM lift diallers, which often struggle with signal inside lift cars and shafts. Screens and alarm boxes are monitored around the clock: a screen silent for 20 minutes or an alarm box lost for a minute is reported automatically to the LiftLine team.
 
-- [Visitor floor access]({SITE}/lift-visitor-access): residents create visitor passes in the LiftLine app (QR code and PIN, single use or multi-use, valid for chosen times; cancel any time). In an access-controlled lift the visitor scans the QR code at the LiftLine screen's camera (live picture to line it up) or types the PIN, and the lift enables that resident's floor only. Short-term one-trip delivery PINs for food delivery riders (Uber Eats, Deliveroo, Just Eat) and couriers, pasted into the delivery app's note. Works on the LiftLine screen or the LiftLine Lift Reader. Only enables a floor call; never touches safety circuits; fire service operation unaffected; every use logged in the console.
+- [Visitor floor access]({SITE}/lift-visitor-access): residents create visitor passes in the LiftLine app (QR code and PIN, single use or multi-use, valid for chosen times; cancel any time). In an access-controlled lift the visitor scans the QR code at the LiftLine screen's camera (live picture to line it up) or types the PIN, and the lift enables that resident's floor only. Solves the problem of residents having to come down to collect guests, or the concierge walking guests to the lift to present a fob. In some installations the same guest pass gives estate-wide access (entrance doors, internal doors and lift, straight to the apartment) with an in-app and push notification to the resident at each point. Short-term one-trip delivery PINs for food delivery riders (Uber Eats, Deliveroo, Just Eat) and couriers, pasted into the delivery app's note. Works on the LiftLine screen or the LiftLine Lift Reader. Only enables a floor call; never touches safety circuits; fire service operation unaffected; every use logged in the console.
 - [LiftLine Lift Reader]({SITE}/lift-qr-reader): a compact QR code and PIN reader for the lift car, the alternative to the full LiftLine screen for estates that only want access control in the lift. 76 x 143 x 38.5 mm, 2.8-inch touch screen, camera with a live picture to line up the QR code, status light, 6-digit PIN entry. One network cable powers and connects it, entering from behind (nothing on the wall surface); wall plate fits a standard UK single back box; no screws visible. Finishes: satin black with gold, or warm white with charcoal face. Enables only the floor the pass allows; every use logged; lift safety circuits untouched. Does not provide information, adverts or the emergency intercom. Pricing available on request.
 - [Resident app]({SITE}/resident-app): a resident app for the estate, available as LiftLine or custom-branded for a development (example: Avantgarde Place, Shoreditch). Residents join by scanning a joining QR code normally held by the concierge; the estate team approves each resident and sets their floor, and can remove them. Approved residents create guest QR passes (valid for chosen times, single or multi-use) and short-lived delivery PINs, see and cancel every pass, and share them by iMessage, WhatsApp, email or any messaging app; guests can add passes to Apple Wallet or Google Wallet and need no app. Works with the LiftLine Lift Reader and LiftLine screens.
 

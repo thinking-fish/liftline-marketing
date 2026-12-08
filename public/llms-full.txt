@@ -22,7 +22,7 @@ News, weather, Tube status and live departures, with the estate manager's notice
 Full-screen adverts turn lift journeys into income. Let LiftLine sell the slots and share the revenue, or sell the space yourself and keep it all.
 
 ### Two-way emergency intercom
-Press, confirm, and the screen calls your chosen number over the internet: no phone line or mobile signal needed, and monitored around the clock. Urgent email with photos, spoken guidance and false-alarm protection.
+Press, confirm, and the screen calls your chosen number using Voice over IP: no SIM cards, no phone line and no mobile signal needed, and monitored around the clock. Urgent email with photos, spoken guidance and false-alarm protection.
 
 ## Everything else a lift screen should do
 
@@ -47,9 +47,9 @@ Screen order, timings, stations and settings are changed centrally and reach eve
 Optional extras: lift Wi-Fi and CCTV
 Add Wi-Fi coverage in the lift car and communal areas, and an in-lift CCTV camera, as part of your LiftLine installation. We can also supply customised lift signage, such as emergency-button and camera notices.
 
-## Visitors, cleaners and delivery riders, straight to the right floor
+## Guests straight to the right floor, without anyone coming down
 
-Residents create a QR code or PIN in the LiftLine app, single use or multi-use, for the times they choose. The visitor scans it or types it in the lift, and the lift takes them to that resident’s floor. Short-term delivery PINs mean Uber Eats and Deliveroo riders no longer get stuck in the lobby.
+In access-controlled lifts, residents usually have to come down to collect guests, or the concierge walks them to the lift and presents a fob. With LiftLine, residents issue guest passes from the app: the guest scans a QR code or types a PIN in the lift and goes straight up. In some installations the same pass opens the entrance and internal doors too, and the resident is notified at each point. Short-term delivery PINs mean riders no longer get stuck in the lobby.
 
 Illustration
 
@@ -127,7 +127,7 @@ A passenger presses the red emergency button on the LiftLine screen, or the lift
 
 Q: Our lift phone line is being switched off. What are the options?
 
-BT and Openreach are switching off the old analogue (copper) telephone network, so lift emergency diallers that depend on a landline need a new way to connect. The usual options are: move the existing dialler onto a digital line, fit a mobile-network (GSM or 4G) autodialler, or use an internet-based intercom such as LiftLine. If you choose a mobile autodialler, check the signal inside the lift car and the shaft first, as it is often weak or absent, especially in tall buildings. LiftLine's two-way intercom runs over the building's internet connection from the screen in the lift, and its screens and alarm boxes are checked automatically around the clock, so a fault is reported to us rather than discovered when someone is trapped.
+BT and Openreach are switching off the old analogue (copper) telephone network, so lift emergency diallers that depend on a landline need a new way to connect. The usual options are: move the existing dialler onto a digital line, fit a mobile-network (GSM or 4G) autodialler with a SIM card, or use an internet-based intercom such as LiftLine. If you choose a mobile autodialler, check the signal inside the lift car and the shaft first, as it is often weak or absent, especially in tall buildings, and remember that the SIM and its contract then have to be maintained, renewed and monitored. LiftLine does not use SIM cards: its two-way intercom uses Voice over IP over the building's internet connection from the screen in the lift, with high-quality audio, and its screens and alarm boxes are monitored 24/7, so a fault is reported to us rather than discovered when someone is trapped.
 
 Q: What information does a LiftLine screen show?
 
@@ -353,15 +353,15 @@ URL: https://myliftline.com/lift-emergency-intercom
 
 # A two-way emergency intercom in the lift, over the internet
 
-A passenger presses the emergency button on the LiftLine screen, or the lift's own alarm button, confirms, and is put through by voice to the number you choose. At the same moment an urgent email with photos goes to your team.
+A passenger presses the emergency button on the LiftLine screen, or the lift's own alarm button, confirms, and is put through by voice to the number you choose. No SIM cards and no mobile signal: the call uses Voice over IP over the building's connection. At the same moment an urgent email with photos goes to your team.
 
 ## Why add an emergency intercom to the lift screen?
 
 ### Speak to a real person
 A two-way voice call from the lift to the number you nominate: concierge, managing agent, lift company or monitoring centre. A backup number is tried if nobody answers.
 
-### Works over the internet
-The call goes over the building's internet connection from the screen already in the lift. No extra phone line to the lift car.
+### Voice over IP, no SIM card
+The call uses Voice over IP over the building's internet connection from the screen already in the lift: high-quality audio, no SIM card and no extra phone line to the lift car.
 
 ### Spoken guidance
 A calm spoken instruction tells the passenger exactly what to do, and a second message confirms the call is being made.
@@ -375,6 +375,23 @@ A high-priority email names the building, lift and time, who is being called, an
 ### Press photos and signage
 Three still photos from the screen's front camera on every press, so you can see what is happening and trace misuse. We can supply customised lift signage on request, such as emergency-button and camera notices.
 
+## Why we don’t use SIM cards
+
+Many lift emergency diallers rely on a SIM card and the mobile network. LiftLine deliberately does not, because a SIM in a lift brings problems that nobody in the building can fix.
+
+### SIMs need looking after
+A SIM and its contract have to be maintained and renewed, and someone has to monitor that it still works. When a contract lapses or a SIM is deactivated, the dialler can fail silently.
+
+### Weak or no signal in lifts
+A lift car is a metal box in a concrete shaft. Mobile signal there is often weak or absent, and it can change as the car moves between floors.
+
+### Outages outside anyone’s control
+Local mobile network problems, mast faults and outages are outside the building’s control, and ours, and they rarely announce themselves.
+
+What LiftLine uses instead: Voice over IP
+
+The emergency call uses Voice over IP over the building’s internet connection to the lift, from the LiftLine screen already in the car. That gives a dependable, always-on connection, high-quality two-way audio, and monitoring 24/7: every screen and alarm box reports in automatically, and our team is alerted if one goes quiet.
+
 ## Lift phone line switch-off: why a GSM lift dialler is not always the answer
 
 BT and Openreach are switching off the old analogue (copper) telephone network. Many lift emergency diallers depend on those lines, which has driven a rush to retrofit mobile-network (GSM and 4G) autodiallers into lifts.
@@ -386,11 +403,11 @@ Mobile autodiallers have proved unreliable in practice. A lift car is a metal bo
 An autodialler is often installed and then left. In our surveys we have found that the existing emergency diallers in buildings where LiftLine has been fitted were unmonitored and unmanaged, and some had not worked since they were installed.
 
 ### Faults found before they matter
-LiftLine's two-way intercom runs over the building's internet connection, and we have tested it end to end and found it effective and reliable. Its screens and alarm boxes are checked automatically around the clock, so a fault is reported to us rather than discovered when someone is trapped.
+LiftLine's two-way intercom uses Voice over IP over the building's internet connection, with no SIM card, and we have tested it end to end and found it effective and reliable. Its screens and alarm boxes are checked automatically around the clock, so a fault is reported to us rather than discovered when someone is trapped.
 
 ### Looking for a lift autodialler replacement?
 
-LiftLine puts a two-way emergency intercom on the screen already in the lift, so it does not depend on a phone line or on mobile signal inside the lift car. It works anywhere the building has an internet connection to the lift.
+LiftLine puts a two-way emergency intercom on the screen already in the lift. There is no SIM card to maintain and no dependence on a phone line or on mobile signal inside the lift car: the call uses Voice over IP, with high-quality audio, anywhere the building has an internet connection to the lift.
 
 ### What is monitored, around the clock
 
@@ -429,7 +446,9 @@ If the passenger taps Cancel, or nobody confirms within 20 seconds, the alert st
 
 ## LiftLine emergency intercom: the facts
 
-How the call travels: Two-way voice over the internet from the lift's LiftLine screen (its microphone and speaker) to an ordinary UK phone number.
+How the call travels: Two-way Voice over IP from the lift's LiftLine screen (its microphone and speaker) to an ordinary UK phone number, with high-quality audio.
+
+SIM card: None. LiftLine does not use SIM cards, so there is no SIM or mobile contract to maintain, renew or monitor, and no reliance on mobile signal in the lift.
 
 Who is called: A main number and an optional backup, set per estate. UK mobiles and landlines; premium-rate numbers are refused.
 
@@ -449,11 +468,11 @@ Recording: Calls are not recorded. Presses, confirmations and call outcomes are 
 
 Music: Any background music stops the moment the button is pressed and resumes a few seconds after the emergency ends.
 
-Monitoring: Automated checks around the clock: our team is alerted if a screen stops reporting for 20 minutes or an alarm box is lost for a minute, and again when it recovers.
+Monitoring: Automated checks 24/7: our team is alerted if a screen stops reporting for 20 minutes or an alarm box is lost for a minute, and again when it recovers.
 
 Health checks: The console warns if a screen's volume is low, or its microphone or camera is blocked, and shows each alarm box's status.
 
-Phone line: None needed. The call runs over the building's internet connection, so it does not depend on the analogue phone network or on mobile signal in the lift.
+Phone line: None needed. The call runs over the building's internet connection, so it does not depend on the analogue phone network, a SIM card or mobile signal in the lift.
 
 Testing: Test mode marks calls and emails as a test. The on-screen button can be hidden where an alarm box is fitted.
 
@@ -463,9 +482,13 @@ The call travels over the building's internet connection. Without one, the scree
 
 ## Frequently asked questions
 
+Q: Does the LiftLine emergency intercom use a SIM card?
+
+No. LiftLine does not use SIM cards. A SIM in a lift has to be maintained, its contract renewed and its signal monitored, signal inside a lift car and shaft is often weak or absent, and local mobile network problems and outages are outside anyone's control. LiftLine's emergency intercom uses Voice over IP over the building's internet connection instead, for a dependable, always-on connection, high-quality two-way audio, and monitoring 24/7: if a screen or alarm box stops reporting, our team is alerted automatically.
+
 Q: Our lift phone line is being switched off. What are the options?
 
-BT and Openreach are switching off the old analogue (copper) telephone network, so lift emergency diallers that depend on a landline need a new way to connect. The usual options are: move the existing dialler onto a digital line, fit a mobile-network (GSM or 4G) autodialler, or use an internet-based intercom such as LiftLine. If you choose a mobile autodialler, check the signal inside the lift car and the shaft first, as it is often weak or absent, especially in tall buildings. LiftLine's two-way intercom runs over the building's internet connection from the screen in the lift, and its screens and alarm boxes are checked automatically around the clock, so a fault is reported to us rather than discovered when someone is trapped.
+BT and Openreach are switching off the old analogue (copper) telephone network, so lift emergency diallers that depend on a landline need a new way to connect. The usual options are: move the existing dialler onto a digital line, fit a mobile-network (GSM or 4G) autodialler with a SIM card, or use an internet-based intercom such as LiftLine. If you choose a mobile autodialler, check the signal inside the lift car and the shaft first, as it is often weak or absent, especially in tall buildings, and remember that the SIM and its contract then have to be maintained, renewed and monitored. LiftLine does not use SIM cards: its two-way intercom uses Voice over IP over the building's internet connection from the screen in the lift, with high-quality audio, and its screens and alarm boxes are monitored 24/7, so a fault is reported to us rather than discovered when someone is trapped.
 
 Q: How does the LiftLine emergency intercom work?
 
@@ -519,20 +542,48 @@ Pricing available on request. It depends on the number of lifts and which featur
 
 URL: https://myliftline.com/lift-visitor-access
 
-# Let visitors reach a resident’s floor, without a fob
+# Guests straight to the right floor, without anyone coming down
 
-In buildings where the lift only takes residents to their own floors, guests, cleaners and delivery riders get stuck in the lobby. With LiftLine, residents send a visitor a QR code or PIN from their phone. The visitor scans it or types it in the lift, and the lift takes them to that floor.
+In modern buildings with access control in the lift, residents have to come down to collect their guests, or the concierge has to walk each guest to the lift and present a fob for the right floor. With LiftLine, residents issue guest passes from the app: a QR code or PIN that takes the guest up to their floor, for a seamless, frictionless arrival.
 
-## Three steps, no fob, no waiting in reception
+## Access-controlled lifts make every guest a job for someone
 
-### 1. The resident creates a pass
-In the LiftLine app the resident names the visitor, chooses single use or multi-use and the times it is valid, and shares it by message. The pass carries a QR code and a PIN.
+Lifts that only go to a floor when a resident presents a fob keep buildings secure, but they leave guests stuck in the lobby.
+
+### Residents come down
+A resident expecting a guest has to go down to the lobby, collect them and ride back up with them, every time.
+
+### The concierge walks them up
+Or the concierge leaves the desk, walks the guest to the lift and presents a fob to select the right floor.
+
+### Guest passes fix it
+Residents issue a guest pass from the app. The guest scans it or types the PIN in the lift and goes straight up: seamless and frictionless for everyone.
+
+## Three steps, nobody waiting in reception
+
+### 1. The resident issues a guest pass
+In the LiftLine app the resident names the guest, chooses single use or multi-use and the times it is valid, and shares it by message. The pass carries a QR code and a PIN.
 
 ### 2. The visitor scans or types
 In the lift, the visitor holds the QR code up to the screen’s camera, with a live picture to line it up, or types the PIN on the keypad.
 
 ### 3. The lift goes to that floor
 LiftLine checks the pass and enables that one floor for the trip. A single-use pass then stops working; a multi-use pass works until it expires.
+
+## From the front door to the apartment, on one guest pass
+
+Our implementations have gone as far as estate-wide access. In some installations the same guest pass lets the guest in through the entrance doors, through internal doors and into the lift, straight to the resident’s apartment.
+
+### Entrance doors
+The guest scans their pass at the building entrance and the door opens for them, within the times the resident chose.
+
+### Internal doors and lifts
+The same pass opens the internal doors on the way and enables the lift to the resident’s floor, and nowhere else.
+
+### The resident is notified
+At each point the resident gets an in-app and push notification, so they know exactly when their guest has arrived and where they are.
+
+What is possible depends on each building’s existing doors and access control, which we survey first.
 
 ## Visitor passes in a few taps
 
@@ -584,13 +635,21 @@ Every scan and PIN is logged with the lift and time, visible to the estate manag
 LiftLine only enables a floor call. Fire service and emergency operation work exactly as before. Your lift contractor wires it in.
 
 ### Works with resident fobs
-Where floors are already restricted to residents, visitor access runs alongside the existing fobs.
+Where floors are already restricted to residents, guest passes run alongside the existing fobs, so residents keep using theirs.
 
 ## Frequently asked questions
+
+Q: Why do residents' guests need a pass for the lift?
+
+In many modern buildings the lift is access-controlled, so it only goes to a floor when a resident presents their fob. That means a resident has to come down to collect each guest, or the concierge has to walk the guest to the lift and present a fob to select the right floor. With LiftLine, residents issue guest passes from the app instead, so guests arrive on their own, seamlessly and without fuss, and the concierge stays free for everyone else.
 
 Q: What is LiftLine visitor floor access?
 
 Residents use the LiftLine app to create visitor passes: a QR code and a PIN, single use or multi-use, valid for the times they choose. In the lift, the visitor holds the QR code up to the LiftLine screen's camera or types the PIN, and the lift lets them select that resident's floor.
+
+Q: Can a guest pass open the building's doors as well as the lift?
+
+In some installations, yes. LiftLine implementations have gone as far as estate-wide access: the same guest pass lets the guest in through the entrance doors, through internal doors and into the lift, straight to the resident's apartment, and the resident gets an in-app and push notification at each point. What is possible depends on the building's existing access control, which we survey first.
 
 Q: Can food delivery riders get to a resident's floor?
 
@@ -598,7 +657,7 @@ Yes. A resident can create a short-term delivery PIN in the app, for example val
 
 Q: Does it work with lifts that already restrict floors to residents?
 
-Yes. Where a lift already limits floors to residents with fobs, LiftLine adds visitor access alongside it. Where there is no restriction yet, it can be added as part of the installation, wired in by your lift contractor. LiftLine only enables a floor call; it never touches the lift's safety circuits, and fire service and emergency operation work as before.
+Yes. Where a lift already limits floors to residents with fobs, LiftLine adds guest passes alongside it. Where there is no restriction yet, it can be added as part of the installation, wired in by your lift contractor. LiftLine only enables a floor call; it never touches the lift's safety circuits, and fire service and emergency operation work as before.
 
 Q: Can a pass be cancelled, and is there a record?
 
@@ -731,7 +790,7 @@ Two standard finishes: satin black with a gold logo and accent ring, and warm wh
 
 Q: Does it work with lifts that already restrict floors to residents?
 
-Yes. Where a lift already limits floors to residents with fobs, LiftLine adds visitor access alongside it. Where there is no restriction yet, it can be added as part of the installation, wired in by your lift contractor. LiftLine only enables a floor call; it never touches the lift's safety circuits, and fire service and emergency operation work as before.
+Yes. Where a lift already limits floors to residents with fobs, LiftLine adds guest passes alongside it. Where there is no restriction yet, it can be added as part of the installation, wired in by your lift contractor. LiftLine only enables a floor call; it never touches the lift's safety circuits, and fire service and emergency operation work as before.
 
 Q: Can a pass be cancelled, and is there a record?
 
@@ -743,7 +802,7 @@ URL: https://myliftline.com/resident-app
 
 # A resident app for your estate, as LiftLine or in your own brand
 
-The resident app is how lift access works day to day. The estate decides who joins. Approved residents create guest QR passes and delivery PINs for their own floor, send them by iMessage, WhatsApp or email, and their guests can keep them in Apple Wallet or Google Wallet.
+No more coming down to collect guests, or asking the concierge to walk them to the lift. The resident app is how lift access works day to day. The estate decides who joins. Approved residents create guest QR passes and delivery PINs for their own floor, send them by iMessage, WhatsApp or email, and their guests can keep them in Apple Wallet or Google Wallet.
 
 ## Only genuine residents get in
 
@@ -1127,9 +1186,13 @@ Yes, as optional extras. Alongside the LiftLine screen we can bring Wi-Fi covera
 
 ## Emergency intercom
 
+Q: Does the LiftLine emergency intercom use a SIM card?
+
+No. LiftLine does not use SIM cards. A SIM in a lift has to be maintained, its contract renewed and its signal monitored, signal inside a lift car and shaft is often weak or absent, and local mobile network problems and outages are outside anyone's control. LiftLine's emergency intercom uses Voice over IP over the building's internet connection instead, for a dependable, always-on connection, high-quality two-way audio, and monitoring 24/7: if a screen or alarm box stops reporting, our team is alerted automatically.
+
 Q: Our lift phone line is being switched off. What are the options?
 
-BT and Openreach are switching off the old analogue (copper) telephone network, so lift emergency diallers that depend on a landline need a new way to connect. The usual options are: move the existing dialler onto a digital line, fit a mobile-network (GSM or 4G) autodialler, or use an internet-based intercom such as LiftLine. If you choose a mobile autodialler, check the signal inside the lift car and the shaft first, as it is often weak or absent, especially in tall buildings. LiftLine's two-way intercom runs over the building's internet connection from the screen in the lift, and its screens and alarm boxes are checked automatically around the clock, so a fault is reported to us rather than discovered when someone is trapped.
+BT and Openreach are switching off the old analogue (copper) telephone network, so lift emergency diallers that depend on a landline need a new way to connect. The usual options are: move the existing dialler onto a digital line, fit a mobile-network (GSM or 4G) autodialler with a SIM card, or use an internet-based intercom such as LiftLine. If you choose a mobile autodialler, check the signal inside the lift car and the shaft first, as it is often weak or absent, especially in tall buildings, and remember that the SIM and its contract then have to be maintained, renewed and monitored. LiftLine does not use SIM cards: its two-way intercom uses Voice over IP over the building's internet connection from the screen in the lift, with high-quality audio, and its screens and alarm boxes are monitored 24/7, so a fault is reported to us rather than discovered when someone is trapped.
 
 Q: How does the LiftLine emergency intercom work?
 
@@ -1213,9 +1276,17 @@ No. LiftLine screens have no advertising trackers and collect no data about the 
 
 ## Visitor access, Lift Reader and resident app
 
+Q: Why do residents' guests need a pass for the lift?
+
+In many modern buildings the lift is access-controlled, so it only goes to a floor when a resident presents their fob. That means a resident has to come down to collect each guest, or the concierge has to walk the guest to the lift and present a fob to select the right floor. With LiftLine, residents issue guest passes from the app instead, so guests arrive on their own, seamlessly and without fuss, and the concierge stays free for everyone else.
+
 Q: What is LiftLine visitor floor access?
 
 Residents use the LiftLine app to create visitor passes: a QR code and a PIN, single use or multi-use, valid for the times they choose. In the lift, the visitor holds the QR code up to the LiftLine screen's camera or types the PIN, and the lift lets them select that resident's floor.
+
+Q: Can a guest pass open the building's doors as well as the lift?
+
+In some installations, yes. LiftLine implementations have gone as far as estate-wide access: the same guest pass lets the guest in through the entrance doors, through internal doors and into the lift, straight to the resident's apartment, and the resident gets an in-app and push notification at each point. What is possible depends on the building's existing access control, which we survey first.
 
 Q: Can food delivery riders get to a resident's floor?
 
@@ -1223,7 +1294,7 @@ Yes. A resident can create a short-term delivery PIN in the app, for example val
 
 Q: Does it work with lifts that already restrict floors to residents?
 
-Yes. Where a lift already limits floors to residents with fobs, LiftLine adds visitor access alongside it. Where there is no restriction yet, it can be added as part of the installation, wired in by your lift contractor. LiftLine only enables a floor call; it never touches the lift's safety circuits, and fire service and emergency operation work as before.
+Yes. Where a lift already limits floors to residents with fobs, LiftLine adds guest passes alongside it. Where there is no restriction yet, it can be added as part of the installation, wired in by your lift contractor. LiftLine only enables a floor call; it never touches the lift's safety circuits, and fire service and emergency operation work as before.
 
 Q: Can a pass be cancelled, and is there a record?
 
