@@ -88,9 +88,6 @@ Illustration
 ### We fit the screen
 A wall-mounted screen goes in each lift car, with power and an internet connection. We survey the building's connectivity and provide a suitable solution. Optional alarm box wired to the lift's alarm button by your lift contractor.
 
-### Pair it remotely
-The screen shows a code; a manager types it into the console. Nothing is typed in the lift.
-
 ### Set up the estate
 Weather location, nearest station, bus stops, notices, adverts, emergency numbers and music, all in the console.
 
